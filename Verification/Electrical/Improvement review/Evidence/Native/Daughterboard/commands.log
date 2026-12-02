@@ -1,0 +1,259 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'sch', 'export', 'svg', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_sch']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/Daughterboard.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'sch', 'export', 'pdf', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/schematic.pdf', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_sch']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/schematic.pdf'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Tools/Electrical/native.py', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/geometry.json']
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'F.Cu,F.SilkS,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/front.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/front.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'B.Cu,B.SilkS,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/underside.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/underside.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'F.Fab,F.SilkS,F.Mask,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/assembly-front.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/assembly-front.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'B.Fab,B.SilkS,B.Mask,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/assembly-underside.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/assembly-underside.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'F.Cu,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/F.Cu.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/F.Cu.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'In1.Cu,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/In1.Cu.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/In1.Cu.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'In2.Cu,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/In2.Cu.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/In2.Cu.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--mode-single', '--exclude-drawing-sheet', '--layers', 'B.Cu,Edge.Cuts', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/B.Cu.svg', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/B.Cu.svg'.
+Done.
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'render', '--width', '1400', '--height', '850', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/top-3d.png', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Loading…
+Build board outline
+
+Create layers
+Create tracks and vias
+Create zones
+Build Tech layers
+Build Tech layer 11
+Build Tech layer 9
+Build Tech layer 15
+Build Tech layer 13
+Build Tech layer 7
+Build Tech layer 5
+Build Tech layer 3
+Build Tech layer 1
+Build Tech layer 17
+Build Tech layer 19
+Build Tech layer 21
+Build Tech layer 23
+Build Tech layer 39
+Build Tech layer 41
+Build Tech layer 43
+Build Tech layer 45
+Build Tech layer 47
+Build Tech layer 49
+Build Tech layer 51
+Build Tech layer 53
+Build Tech layer 55
+Build Tech layer 57
+Build Tech layer 59
+Build Tech layer 61
+Build Tech layer 63
+Build Tech layer 65
+Build Tech layer 67
+Build Tech layer 69
+Build Tech layer 71
+Build Tech layer 73
+Build Tech layer 75
+Build Tech layer 77
+Build Tech layer 79
+Build Tech layer 81
+Build Tech layer 83
+Build Tech layer 85
+Build Tech layer 87
+Build Tech layer 89
+Build Tech layer 91
+Build Tech layer 93
+Build Tech layer 95
+Build Tech layer 97
+Build Tech layer 99
+Build Tech layer 101
+Build Tech layer 103
+Build Tech layer 105
+Build Tech layer 107
+Build Tech layer 109
+Build Tech layer 111
+Build Tech layer 113
+Build Tech layer 115
+Build Tech layer 117
+Build Tech layer 119
+Build Tech layer 121
+Build Tech layer 123
+Build Tech layer 125
+Build Tech layer 127
+Simplifying copper layer polygons
+Calculating plated copper
+Simplify holes contours
+Build BVH for holes and vias
+Load Raytracing: board
+Load Raytracing: layers
+Loading 3D models...
+Reload time 0.107 s
+Rendering: 100 %
+Rendering time 0.058 s
+Successfully created 3D render image
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'render', '--width', '1400', '--height', '850', '--side', 'bottom', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/bottom-3d.png', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Loading…
+Build board outline
+
+Create layers
+Create tracks and vias
+Create zones
+Build Tech layers
+Build Tech layer 11
+Build Tech layer 9
+Build Tech layer 15
+Build Tech layer 13
+Build Tech layer 7
+Build Tech layer 5
+Build Tech layer 3
+Build Tech layer 1
+Build Tech layer 17
+Build Tech layer 19
+Build Tech layer 21
+Build Tech layer 23
+Build Tech layer 39
+Build Tech layer 41
+Build Tech layer 43
+Build Tech layer 45
+Build Tech layer 47
+Build Tech layer 49
+Build Tech layer 51
+Build Tech layer 53
+Build Tech layer 55
+Build Tech layer 57
+Build Tech layer 59
+Build Tech layer 61
+Build Tech layer 63
+Build Tech layer 65
+Build Tech layer 67
+Build Tech layer 69
+Build Tech layer 71
+Build Tech layer 73
+Build Tech layer 75
+Build Tech layer 77
+Build Tech layer 79
+Build Tech layer 81
+Build Tech layer 83
+Build Tech layer 85
+Build Tech layer 87
+Build Tech layer 89
+Build Tech layer 91
+Build Tech layer 93
+Build Tech layer 95
+Build Tech layer 97
+Build Tech layer 99
+Build Tech layer 101
+Build Tech layer 103
+Build Tech layer 105
+Build Tech layer 107
+Build Tech layer 109
+Build Tech layer 111
+Build Tech layer 113
+Build Tech layer 115
+Build Tech layer 117
+Build Tech layer 119
+Build Tech layer 121
+Build Tech layer 123
+Build Tech layer 125
+Build Tech layer 127
+Simplifying copper layer polygons
+Calculating plated copper
+Simplify holes contours
+Build BVH for holes and vias
+Load Raytracing: board
+Load Raytracing: layers
+Loading 3D models...
+Reload time 0.108 s
+Rendering: 100 %
+Rendering time 0.052 s
+Successfully created 3D render image
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'render', '--width', '1400', '--height', '850', '--rotate', '35,0,20', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/oblique-3d.png', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Loading…
+Build board outline
+
+Create layers
+Create tracks and vias
+Create zones
+Build Tech layers
+Build Tech layer 11
+Build Tech layer 9
+Build Tech layer 15
+Build Tech layer 13
+Build Tech layer 7
+Build Tech layer 5
+Build Tech layer 3
+Build Tech layer 1
+Build Tech layer 17
+Build Tech layer 19
+Build Tech layer 21
+Build Tech layer 23
+Build Tech layer 39
+Build Tech layer 41
+Build Tech layer 43
+Build Tech layer 45
+Build Tech layer 47
+Build Tech layer 49
+Build Tech layer 51
+Build Tech layer 53
+Build Tech layer 55
+Build Tech layer 57
+Build Tech layer 59
+Build Tech layer 61
+Build Tech layer 63
+Build Tech layer 65
+Build Tech layer 67
+Build Tech layer 69
+Build Tech layer 71
+Build Tech layer 73
+Build Tech layer 75
+Build Tech layer 77
+Build Tech layer 79
+Build Tech layer 81
+Build Tech layer 83
+Build Tech layer 85
+Build Tech layer 87
+Build Tech layer 89
+Build Tech layer 91
+Build Tech layer 93
+Build Tech layer 95
+Build Tech layer 97
+Build Tech layer 99
+Build Tech layer 101
+Build Tech layer 103
+Build Tech layer 105
+Build Tech layer 107
+Build Tech layer 109
+Build Tech layer 111
+Build Tech layer 113
+Build Tech layer 115
+Build Tech layer 117
+Build Tech layer 119
+Build Tech layer 121
+Build Tech layer 123
+Build Tech layer 125
+Build Tech layer 127
+Simplifying copper layer polygons
+Calculating plated copper
+Simplify holes contours
+Build BVH for holes and vias
+Load Raytracing: board
+Load Raytracing: layers
+Loading 3D models...
+Reload time 0.108 s
+Rendering: 100 %
+Rendering time 0.058 s
+Successfully created 3D render image

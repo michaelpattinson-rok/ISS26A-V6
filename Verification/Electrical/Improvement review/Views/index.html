@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V6 electrical improvement review</title><style>body{font:17px/1.55 system-ui,sans-serif;max-width:78rem;margin:auto;padding:2rem;color:#18363b;background:#fcfaf4}a{color:#125962}img{width:100%;height:auto}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:1rem}figure{margin:0}h2{margin-top:2rem}li{margin:.35rem 0}a:focus-visible{outline:3px solid #ad4e00}</style><main><h1>V6 electrical review</h1><p>November 30, 2026. Select a view for the full resolution original. Front and copper layers use the editor view. Underside assembly views are mirrored for an observer looking at the physical back.</p>
+<h2>Bench and assembly locations</h2><section>
+<figure><a href="Station 1 lower.png">Station 1 lower</a><a href="Station 1 lower.png"><img loading="lazy" alt="Station 1 lower" src="Station 1 lower.png"></a></figure>
+<figure><a href="Station 4 access.png">Station 4 access</a><a href="Station 4 access.png"><img loading="lazy" alt="Station 4 access" src="Station 4 access.png"></a></figure>
+<figure><a href="Power observation.png">Power observation</a><a href="Power observation.png"><img loading="lazy" alt="Power observation" src="Power observation.png"></a></figure>
+<figure><a href="ADC endpoint.png">ADC endpoint</a><a href="ADC endpoint.png"><img loading="lazy" alt="ADC endpoint" src="ADC endpoint.png"></a></figure>
+</section>
+<h2>Proposed schematic notes</h2><section>
+<figure><a href="Motherboard note proposal.png">Motherboard note proposal</a><a href="Motherboard note proposal.png"><img loading="lazy" alt="Motherboard note proposal" src="Motherboard note proposal.png"></a></figure>
+<figure><a href="Daughterboard note proposal.png">Daughterboard note proposal</a><a href="Daughterboard note proposal.png"><img loading="lazy" alt="Daughterboard note proposal" src="Daughterboard note proposal.png"></a></figure>
+</section>
+<h2>Motherboard</h2><p><a href="Motherboard/schematic.pdf">Vector schematic</a> · <a href="Motherboard/sheet-1.png">Complete sheet preview</a> · <a href="Motherboard/parts.html">Find a component</a></p><ul>
+<li><a href="Motherboard/ADC-0-input-front.png">ADC-0-input-front</a></li>
+<li><a href="Motherboard/ADC-0-input-underside.png">ADC-0-input-underside</a></li>
+<li><a href="Motherboard/ADC-1-input-front.png">ADC-1-input-front</a></li>
+<li><a href="Motherboard/ADC-1-input-underside.png">ADC-1-input-underside</a></li>
+<li><a href="Motherboard/ADC-2-input-front.png">ADC-2-input-front</a></li>
+<li><a href="Motherboard/ADC-2-input-underside.png">ADC-2-input-underside</a></li>
+<li><a href="Motherboard/ADC-3-input-front.png">ADC-3-input-front</a></li>
+<li><a href="Motherboard/ADC-3-input-underside.png">ADC-3-input-underside</a></li>
+<li><a href="Motherboard/ADC-4-input-front.png">ADC-4-input-front</a></li>
+<li><a href="Motherboard/ADC-4-input-underside.png">ADC-4-input-underside</a></li>
+<li><a href="Motherboard/ADC-5-input-front.png">ADC-5-input-front</a></li>
+<li><a href="Motherboard/ADC-5-input-underside.png">ADC-5-input-underside</a></li>
+<li><a href="Motherboard/ADC-6-input-front.png">ADC-6-input-front</a></li>
+<li><a href="Motherboard/ADC-6-input-underside.png">ADC-6-input-underside</a></li>
+<li><a href="Motherboard/ADC-7-input-front.png">ADC-7-input-front</a></li>
+<li><a href="Motherboard/ADC-7-input-underside.png">ADC-7-input-underside</a></li>
+<li><a href="Motherboard/ADC-reference-front.png">ADC-reference-front</a></li>
+<li><a href="Motherboard/ADC-reference-underside.png">ADC-reference-underside</a></li>
+<li><a href="Motherboard/B.Cu.png">B.Cu</a></li>
+<li><a href="Motherboard/F.Cu.png">F.Cu</a></li>
+<li><a href="Motherboard/In1.Cu.png">In1.Cu</a></li>
+<li><a href="Motherboard/In2.Cu.png">In2.Cu</a></li>
+<li><a href="Motherboard/S1-input-feedback-front.png">S1-input-feedback-front</a></li>
+<li><a href="Motherboard/S1-input-feedback-underside.png">S1-input-feedback-underside</a></li>
+<li><a href="Motherboard/S1-shaper-front.png">S1-shaper-front</a></li>
+<li><a href="Motherboard/S1-shaper-underside.png">S1-shaper-underside</a></li>
+<li><a href="Motherboard/S2-input-feedback-front.png">S2-input-feedback-front</a></li>
+<li><a href="Motherboard/S2-input-feedback-underside.png">S2-input-feedback-underside</a></li>
+<li><a href="Motherboard/S2-shaper-front.png">S2-shaper-front</a></li>
+<li><a href="Motherboard/S2-shaper-underside.png">S2-shaper-underside</a></li>
+<li><a href="Motherboard/S3-input-feedback-front.png">S3-input-feedback-front</a></li>
+<li><a href="Motherboard/S3-input-feedback-underside.png">S3-input-feedback-underside</a></li>
+<li><a href="Motherboard/S3-shaper-front.png">S3-shaper-front</a></li>
+<li><a href="Motherboard/S3-shaper-underside.png">S3-shaper-underside</a></li>
+<li><a href="Motherboard/S4-input-feedback-front.png">S4-input-feedback-front</a></li>
+<li><a href="Motherboard/S4-input-feedback-underside.png">S4-input-feedback-underside</a></li>
+<li><a href="Motherboard/S4-shaper-front.png">S4-shaper-front</a></li>
+<li><a href="Motherboard/S4-shaper-underside.png">S4-shaper-underside</a></li>
+<li><a href="Motherboard/SD-front.png">SD-front</a></li>
+<li><a href="Motherboard/SD-underside.png">SD-underside</a></li>
+<li><a href="Motherboard/assembly-front.png">assembly-front</a></li>
+<li><a href="Motherboard/assembly-underside.png">assembly-underside</a></li>
+<li><a href="Motherboard/bottom-3d.png">bottom-3d</a></li>
+<li><a href="Motherboard/calibration-front.png">calibration-front</a></li>
+<li><a href="Motherboard/calibration-underside.png">calibration-underside</a></li>
+<li><a href="Motherboard/front.png">front</a></li>
+<li><a href="Motherboard/joint-front.png">joint-front</a></li>
+<li><a href="Motherboard/joint-underside.png">joint-underside</a></li>
+<li><a href="Motherboard/oblique-3d.png">oblique-3d</a></li>
+<li><a href="Motherboard/switching-supply-front.png">switching-supply-front</a></li>
+<li><a href="Motherboard/switching-supply-underside.png">switching-supply-underside</a></li>
+<li><a href="Motherboard/top-3d.png">top-3d</a></li>
+<li><a href="Motherboard/underside.png">underside</a></li>
+</ul>
+<h2>Daughterboard</h2><p><a href="Daughterboard/schematic.pdf">Vector schematic</a> · <a href="Daughterboard/sheet-1.png">Complete sheet preview</a> · <a href="Daughterboard/parts.html">Find a component</a></p><ul>
+<li><a href="Daughterboard/B.Cu.png">B.Cu</a></li>
+<li><a href="Daughterboard/F.Cu.png">F.Cu</a></li>
+<li><a href="Daughterboard/In1.Cu.png">In1.Cu</a></li>
+<li><a href="Daughterboard/In2.Cu.png">In2.Cu</a></li>
+<li><a href="Daughterboard/S1-input-feedback-front.png">S1-input-feedback-front</a></li>
+<li><a href="Daughterboard/S1-input-feedback-underside.png">S1-input-feedback-underside</a></li>
+<li><a href="Daughterboard/S2-input-feedback-front.png">S2-input-feedback-front</a></li>
+<li><a href="Daughterboard/S2-input-feedback-underside.png">S2-input-feedback-underside</a></li>
+<li><a href="Daughterboard/S3-input-feedback-front.png">S3-input-feedback-front</a></li>
+<li><a href="Daughterboard/S3-input-feedback-underside.png">S3-input-feedback-underside</a></li>
+<li><a href="Daughterboard/S4-input-feedback-front.png">S4-input-feedback-front</a></li>
+<li><a href="Daughterboard/S4-input-feedback-underside.png">S4-input-feedback-underside</a></li>
+<li><a href="Daughterboard/assembly-front.png">assembly-front</a></li>
+<li><a href="Daughterboard/assembly-underside.png">assembly-underside</a></li>
+<li><a href="Daughterboard/bottom-3d.png">bottom-3d</a></li>
+<li><a href="Daughterboard/calibration-front.png">calibration-front</a></li>
+<li><a href="Daughterboard/calibration-underside.png">calibration-underside</a></li>
+<li><a href="Daughterboard/front.png">front</a></li>
+<li><a href="Daughterboard/joint-front.png">joint-front</a></li>
+<li><a href="Daughterboard/joint-underside.png">joint-underside</a></li>
+<li><a href="Daughterboard/oblique-3d.png">oblique-3d</a></li>
+<li><a href="Daughterboard/top-3d.png">top-3d</a></li>
+<li><a href="Daughterboard/underside.png">underside</a></li>
+</ul>
+<h2>Test evidence</h2><ul>
+<li><a href="../Evidence/Native/report.md">Native checks</a></li>
+<li><a href="../Evidence/Native/simulation/pulse.svg">Signed response</a></li>
+<li><a href="../Evidence/Native/simulation/ac.svg">Frequency response</a></li>
+<li><a href="../Evidence/probes.json">Noise, capture length and ADC view bounds</a></li>
+<li><a href="../Evidence/Studies/recovery.json">Host recovery fault matrix</a></li>
+<li><a href="../Evidence/Presentation/fields-and-nets.json">Presentation equivalence</a></li>
+</ul></main></html>

@@ -1,0 +1,4 @@
+(fp_lib_table (version 7)
+  (lib (name "MotherboardV6")(type "KiCad")(uri "${KIPRJMOD}/MotherboardV6.pretty")(options "")(descr "Hand solder footprints"))
+  (lib (name "AnalogV6")(type "KiCad")(uri "${KIPRJMOD}/AnalogV6.pretty")(options "")(descr "ADC clock"))
+)

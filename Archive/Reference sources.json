@@ -1,0 +1,1348 @@
+[
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ADC_Ref_Clock.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/ADC_Ref_Clock.kicad_sch",
+    "bytes": 252329,
+    "sha256": "12b8f4d76841194f657390e530c7e713760b9c38232335fa991f638cf2674e82"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod",
+    "bytes": 1936,
+    "sha256": "0403382fc4583ed510b461b1fa4a36dfaec6f4c0d9b1a67e6b0027837a54e1b5"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+    "bytes": 1928,
+    "sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+    "bytes": 2030,
+    "sha256": "62775a51fe74ba7f1b572de327bdbd3fc92582721b2abcaa47787865590d89cb"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod",
+    "bytes": 1938,
+    "sha256": "b2e4a08e3aaf40bc587090190c0e3969e962d7ae962c172cce0581ae8327651c"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Capacitor_Tantalum_SMD.pretty/CP_EIA-3528-21_Kemet-B.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Capacitor_Tantalum_SMD.pretty/CP_EIA-3528-21_Kemet-B.kicad_mod",
+    "bytes": 2475,
+    "sha256": "d444beb20a63a356b0aea4afff006b6eb5783c48e78aabbf545f28aabd180532"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Capacitor_Tantalum_SMD.pretty/CP_EIA-7343-31_Kemet-D.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Capacitor_Tantalum_SMD.pretty/CP_EIA-7343-31_Kemet-D.kicad_mod",
+    "bytes": 2479,
+    "sha256": "0905e7446ef34f88377453b2db0b67a5f81e607f668f8b37e0cba58eb07f6557"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Connector.pretty/Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Connector.pretty/Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical.kicad_mod",
+    "bytes": 4448,
+    "sha256": "73227c312fafa8c53e6569852a9b971afedca0dcfa559f94353c4175d37d30b3"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Connector_Hirose.pretty/Hirose_DF12_DF12C3.0-60DS-0.5V_2x30_P0.50mm_Vertical.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Connector_Hirose.pretty/Hirose_DF12_DF12C3.0-60DS-0.5V_2x30_P0.50mm_Vertical.kicad_mod",
+    "bytes": 13392,
+    "sha256": "909a0d06a1866e92411f208a46cbd0536897b0c802286dd88b2fe32aa0ef8816"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Connector_Hirose.pretty/Hirose_DF12_DF12E3.0-60DP-0.5V_2x30_P0.50mm_Vertical.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Connector_Hirose.pretty/Hirose_DF12_DF12E3.0-60DP-0.5V_2x30_P0.50mm_Vertical.kicad_mod",
+    "bytes": 13396,
+    "sha256": "0f7e80e64d14a14c65b2c7775f13c3e28fd2a7402a017c225f9b084dfcdf2f5f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/DetectorLands.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/DetectorLands.kicad_sch",
+    "bytes": 31717,
+    "sha256": "4ceb81e3c3a21362d64e3e1364de2a3c113edafb8f365d6c2fe5e84621ded0fb"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Digital_FAR.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/Digital_FAR.kicad_sch",
+    "bytes": 26638,
+    "sha256": "2f2e8a97549f376517a60eb957c385b6fba3625b614df335006efd6a0c3ce909"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Diode_SMD.pretty/D_SMA.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Diode_SMD.pretty/D_SMA.kicad_mod",
+    "bytes": 4551,
+    "sha256": "f7cba3b52ed8b34dce89170722de58324eac04e9e61a095e0eab37b9ca93cb7f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Diode_SMD.pretty/D_SOD-123F.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Diode_SMD.pretty/D_SOD-123F.kicad_mod",
+    "bytes": 4617,
+    "sha256": "8be1e25f240367187beafa1e339963dfdf4aa4f3e671731970e7f2e8491b6246"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/FrontEnd_A.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/FrontEnd_A.kicad_sch",
+    "bytes": 287219,
+    "sha256": "0ed8016064a6eef8ab8df05a4c136bcabc8bed180289efc3c5d59bd5bd04d8a4"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/FrontEnd_B.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/FrontEnd_B.kicad_sch",
+    "bytes": 218945,
+    "sha256": "93dd19402845a744828b1227e7269d0afc0dabd078050a8079a4afe6ae7ce5c9"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/FrontPeak.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/FrontPeak.kicad_sch",
+    "bytes": 778615,
+    "sha256": "1ffd0c6346e3c382913b7971edfeaf490b89435987ac7f6bc3b9d5863be56de2"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Fuse.pretty/Fuse_1206_3216Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Fuse.pretty/Fuse_1206_3216Metric.kicad_mod",
+    "bytes": 1879,
+    "sha256": "8f4307d8c771db71526ed8ccf7c762824636660adec3635905932cc5e1d02280"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/C_0402.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/C_0402.kicad_mod",
+    "bytes": 2476,
+    "sha256": "fc7ae703e83f7deabb230d8931d0acf9c9e34a1e7efc6b57d65434f3fed9319d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/Four_corner_wirelands.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/Four_corner_wirelands.kicad_mod",
+    "bytes": 4392,
+    "sha256": "a809c0eb6293fdbb62fd6e7fce6696f71cad26c5e9954cd28f81e3e32df6f671"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/L_Abracon_AOTA_B201610_Manual_Toes.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/L_Abracon_AOTA_B201610_Manual_Toes.kicad_mod",
+    "bytes": 4051,
+    "sha256": "7c5aea8751940c78d60f8eecbf8fa207643a34f6e9b3ca5c3ff8742d425b4cf1"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/Motherboard_FAR_Wirelands4.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/Motherboard_FAR_Wirelands4.kicad_mod",
+    "bytes": 2540,
+    "sha256": "4eaac1e1a1747fd437c769b0ce92726b1d4efc75487b932ccad4895467aef495"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/TMP117_DRV0006B_NoEP.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Custom.pretty/TMP117_DRV0006B_NoEP.kicad_mod",
+    "bytes": 5808,
+    "sha256": "65799b85f6d1cba361807ccaf4f665839d96ebb8af3a0a235fc81ae54417ea5b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_D4.kicad_sym",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_D4.kicad_sym",
+    "bytes": 4476,
+    "sha256": "e2a24c7fc3043d487a6865d2ca0416ac1db4b00e169aa704b20d95604566e838"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F81_Mech.pretty/NPTH_Dowel_D1.10_CuFree1.80.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F81_Mech.pretty/NPTH_Dowel_D1.10_CuFree1.80.kicad_mod",
+    "bytes": 1285,
+    "sha256": "3d26b9f574752784288cad591590da98d6a5a7ea1c96002ebf753ae524467d81"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F81_Mech.pretty/NPTH_Post_D1.65_CuFree2.30.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F81_Mech.pretty/NPTH_Post_D1.65_CuFree2.30.kicad_mod",
+    "bytes": 1265,
+    "sha256": "7bfdf7e49b8076c985d2edf909263504f64f4b406ae6a5954cf7dae9c1614770"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/CP_EIA-3528-21_Kemet-B__f98_C1701_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/CP_EIA-3528-21_Kemet-B__f98_C1701_silkfix.kicad_mod",
+    "bytes": 4451,
+    "sha256": "c024a038a599b31a414018f68b9c96fe58ed065169a880346205720d5f32d5d8"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/C_0402_1005Metric__f98_C9220_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/C_0402_1005Metric__f98_C9220_silkfix.kicad_mod",
+    "bytes": 3697,
+    "sha256": "9152fb4d7d73f30576aa18725083c80c702a3d023c5bf2626d7bb1790463a629"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/CardEdge_34pad_2mm_17perSide__f98_J5001_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/CardEdge_34pad_2mm_17perSide__f98_J5001_silkfix.kicad_mod",
+    "bytes": 9405,
+    "sha256": "41475b908ee5717401ce74ec93e95d032cacfcdc2315cd13f67ff4e80217f295"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/D_SOD-123F__f98_D9180_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/D_SOD-123F__f98_D9180_silkfix.kicad_mod",
+    "bytes": 5381,
+    "sha256": "1da4acb08b36e642ec0e0681fd4c90fb8984421792e739428f5fd8b3eb1a1ef8"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U1105_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U1105_silkfix.kicad_mod",
+    "bytes": 6963,
+    "sha256": "36d3edf62658899cbd0a04b34f35fc488fdd0ec13f7b7601204355043ebe07f0"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U1305_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U1305_silkfix.kicad_mod",
+    "bytes": 6962,
+    "sha256": "8d43c18bb5b8aa68867053aab6e7666763b85fad4649d77819d96dc7dd2cefe3"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U1605_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U1605_silkfix.kicad_mod",
+    "bytes": 6964,
+    "sha256": "a845a343ee0697126500df4020b1589261324fd2aed8b1e637b064e1649639c2"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U8011_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23-6__f98_U8011_silkfix.kicad_mod",
+    "bytes": 6779,
+    "sha256": "4efc194cb8ef432e024283ca468424b43dcc71a0d12c567a6ed419257309e36b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23__f98_Q1101_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23__f98_Q1101_silkfix.kicad_mod",
+    "bytes": 7263,
+    "sha256": "5b55a1ce93ac860881e4fd15d6f8e0a3ef0c25c5da07d5eab829098d8074a4b4"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23__f98_Q9180_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-23__f98_Q9180_silkfix.kicad_mod",
+    "bytes": 7069,
+    "sha256": "99446302238c594e1aa6ebf9214ca7e00f650ac4b2af4a832d1a02ce15ce0285"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-353_SC-70-5__f98_U1402_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-353_SC-70-5__f98_U1402_silkfix.kicad_mod",
+    "bytes": 7761,
+    "sha256": "fbb55927ba031907ca93ef22364cb4e053fcc93e1bae64e7bd3b7657aa441c72"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-353_SC-70-5__f98_U1501_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-353_SC-70-5__f98_U1501_silkfix.kicad_mod",
+    "bytes": 7761,
+    "sha256": "494c34322cf24a4ed4e3841cc91e3a3273f02acf5fda8bf5d86e3118aed6413e"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-353_SC-70-5__f98_U1801_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/SOT-353_SC-70-5__f98_U1801_silkfix.kicad_mod",
+    "bytes": 7761,
+    "sha256": "7b08237d8e76a586f340a15014356f88538ae46b8c6826a6a839e19358203f2c"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/VSSOP-8_2.3x2mm_P0.5mm__f98_U8004_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/VSSOP-8_2.3x2mm_P0.5mm__f98_U8004_silkfix.kicad_mod",
+    "bytes": 6662,
+    "sha256": "ca3a93a360556b59a088cb118e0d9513714aa47451bc85bc42b84f625482c455"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm__f98_U8006_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98_SilkFix.pretty/WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm__f98_U8006_silkfix.kicad_mod",
+    "bytes": 11306,
+    "sha256": "09bd6efcee379300cf2be4d80365f1757251583af319601e14600485dea074d5"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_F98b_DNPPaste.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm__f98_U9106_dnp_nopaste.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_F98b_DNPPaste.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm__f98_U9106_dnp_nopaste.kicad_mod",
+    "bytes": 10600,
+    "sha256": "cc45c42ae640acc3d40e7b94937e104561a165a79cc6dabd7eb6193604fca420"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.kicad_sym",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.kicad_sym",
+    "bytes": 99407,
+    "sha256": "b76f3304d616e524ba4e41bb1b5921c65d7eb1b12b7a3474ddae02473dbadc28"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Analog_CP-24-15_LFCSP-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Analog_CP-24-15_LFCSP-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.kicad_mod",
+    "bytes": 8234,
+    "sha256": "e7ec76d3dde4d81aa8192230207923afd436f369597fed4306be310a14b2bc4f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Analog_CP-36-5_LFCSP-36-1EP_6x6mm_P0.5mm_EP4.7x4.7mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Analog_CP-36-5_LFCSP-36-1EP_6x6mm_P0.5mm_EP4.7x4.7mm.kicad_mod",
+    "bytes": 10466,
+    "sha256": "e0f1fd60552d731502779309a2ab886076fe9ebb8a430e12dd52a9506838a78a"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/FDS1010_Lead_PTH_D0.50mm_L1.60mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/FDS1010_Lead_PTH_D0.50mm_L1.60mm.kicad_mod",
+    "bytes": 1600,
+    "sha256": "7b555d77361da86c2d8c2289d72d4e529faf46bf3291401b9c88030db283448f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/L_Abracon_AOTA-B201610_2.0x1.6mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/L_Abracon_AOTA-B201610_2.0x1.6mm.kicad_mod",
+    "bytes": 2030,
+    "sha256": "8da6a85419d2b330878fadb56a04f4a7dc91a97406049a6aa12664760872ec3b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/L_Bourns_SRP4020TA_4.45x4.06mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/L_Bourns_SRP4020TA_4.45x4.06mm.kicad_mod",
+    "bytes": 1359,
+    "sha256": "038113a83ee8233deaeab2e2162196d0dbc36dce30d5b99b322f83acdd50db8a"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/L_Magnetsyc_AFE201610_on_AOTA_land_2.0x1.6mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/L_Magnetsyc_AFE201610_on_AOTA_land_2.0x1.6mm.kicad_mod",
+    "bytes": 1487,
+    "sha256": "feb8231f9256570226116e910f60b76e57da7da50b4269fa96d94f503d3eaa55"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Land_PTH_D0.40mm_L1.20mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Land_PTH_D0.40mm_L1.20mm.kicad_mod",
+    "bytes": 1393,
+    "sha256": "ad023a01409bf4aff1577376edfb7ae93af5ca80939b4eecdf86398e0c9df46b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/NTC_Lead_2xPTH_D0.40mm_L1.20mm_P1.50mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/NTC_Lead_2xPTH_D0.40mm_L1.20mm_P1.50mm.kicad_mod",
+    "bytes": 1489,
+    "sha256": "fa6d9a770cc45e422a69137f6d6095a64f2383a813def244318c15cc6313dd95"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/NTC_Lead_2xPTH_D0.40mm_L1.20mm_P2.00mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/NTC_Lead_2xPTH_D0.40mm_L1.20mm_P2.00mm.kicad_mod",
+    "bytes": 1627,
+    "sha256": "aca14a36dfcae8f53e23845d401c567e92c76967b466a6aadce6ca46051be729"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/TEC_Lead_2xPTH_D0.80mm_L1.60mm_P2.00mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/TEC_Lead_2xPTH_D0.80mm_L1.60mm_P2.00mm.kicad_mod",
+    "bytes": 1826,
+    "sha256": "842985f6de73335c78aa60cdb742def151c09895bc33b549cd8d08bd07026a82"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/TI_SO-PowerPAD-8_ThermalVias_NoOppPad.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/TI_SO-PowerPAD-8_ThermalVias_NoOppPad.kicad_mod",
+    "bytes": 6680,
+    "sha256": "8f7bcfa82eedc4f249412e140908b4de91f1f297138ef724035135fcab6fdd71"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Texas_DLF0004A_VSON-4_2.5x2.0mm_P1.65mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Texas_DLF0004A_VSON-4_2.5x2.0mm_P1.65mm.kicad_mod",
+    "bytes": 1960,
+    "sha256": "053f9cbe5a78b91d2b2eef252dd64123d5cdac99b3395531aaa47b26bc309bf2"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Texas_RSH0056G_VQFN-56-1EP_7x7mm_P0.4mm_EP5.3x5.3mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/Texas_RSH0056G_VQFN-56-1EP_7x7mm_P0.4mm_EP5.3x5.3mm.kicad_mod",
+    "bytes": 15818,
+    "sha256": "dc4ee05af7ceb564bc26c6f999689306cfe73caf8e23dc19f3b2d9159c3d1f4f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/YXC_OT3225_SMD3225-4P_3.2x2.5mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_FDS1010.pretty/YXC_OT3225_SMD3225-4P_3.2x2.5mm.kicad_mod",
+    "bytes": 2194,
+    "sha256": "49013bbb48a79bd30a3c88f506d59490abf3f06fc1b66a6874de967c4bf12437"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Header_Prototype.kicad_sym",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Header_Prototype.kicad_sym",
+    "bytes": 5270,
+    "sha256": "cb4489da0ad478d3fe2a50a0f5e9be19f28ce2befadcbc0bb642c9590e3352aa"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Header_Prototype.pretty/MicroLab34_MTMM_15Contact_Formed_PROTOTYPE.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Header_Prototype.pretty/MicroLab34_MTMM_15Contact_Formed_PROTOTYPE.kicad_mod",
+    "bytes": 2062,
+    "sha256": "c10e0d0b9e014523760cef2c48223c475f74056056d36f1148bb0109bd9f4576"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_J5001.pretty/CardEdge_34pad_2mm_17perSide__f98_J5001_silkfix.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_J5001.pretty/CardEdge_34pad_2mm_17perSide__f98_J5001_silkfix.kicad_mod",
+    "bytes": 9458,
+    "sha256": "2699bc2dffe27499816109a7691214717e33d12e30f557f111268574dc7f4b7d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_ManualNTC.pretty/NTCG163JX_0603_0p7Gap_Manual_NoPaste.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_ManualNTC.pretty/NTCG163JX_0603_0p7Gap_Manual_NoPaste.kicad_mod",
+    "bytes": 915,
+    "sha256": "9a8c281a5e1d36b7c2ef5d019cebc9d92d10c141a2aa0c7e6195dde8d7351d2b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_D2.00_S1_CAPTURE.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_D2.00_S1_CAPTURE.kicad_mod",
+    "bytes": 666,
+    "sha256": "99e67fe5aea4ee2d666f57faae35706323f6bc84fe73491cb61d5880bfdb33f3"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_M1.6_1.80_CuFree2.40.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_M1.6_1.80_CuFree2.40.kicad_mod",
+    "bytes": 1038,
+    "sha256": "3047e95dcd3975405f6214eb8f2e7efa915ac44b1fd72f1b10601e3202373faf"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_M1.6_2.10_CuFree2.40.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_M1.6_2.10_CuFree2.40.kicad_mod",
+    "bytes": 1777,
+    "sha256": "ad01464f4041af8cfaeed065563f2beb5c35540bcb74d7eaedb17f91e3b0dc4a"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_M1.6_3.00_W107H.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_Mech.pretty/NPTH_M1.6_3.00_W107H.kicad_mod",
+    "bytes": 1752,
+    "sha256": "d738c77b6f96638f4c2d05902c40f1f8a8e029f83056e3cffc0b0e0201060438"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_R45.kicad_sym",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_R45.kicad_sym",
+    "bytes": 37487,
+    "sha256": "37756c975f8729ba23e4637a05440e22bc4a8d43e1b5c60404b898b8e9280c35"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/CP_EIA-3216-18_on_1206Land.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/CP_EIA-3216-18_on_1206Land.kicad_mod",
+    "bytes": 2093,
+    "sha256": "1f471c1ba5aab260af6ea272339d74d9eab7ee65566319419a50823408225e14"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/DF40HC4.0-40DS-0.4V51_2x20_P0.40mm_HirosePads.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/DF40HC4.0-40DS-0.4V51_2x20_P0.40mm_HirosePads.kicad_mod",
+    "bytes": 4214,
+    "sha256": "ad9a42c698e348fbcff166e9650b5056929b9fbe1f3c81f7432f6bca0663fd9f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/DF40HC4.0-40DS-0.4V_2x20_P0.40mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/DF40HC4.0-40DS-0.4V_2x20_P0.40mm.kicad_mod",
+    "bytes": 4554,
+    "sha256": "d06217997f8e0017a32db23adc78c6361b2aaf9ed3e6cf81793b230997e7242b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/WireLand_PTH_D0.30mm_L0.70mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_R45.pretty/WireLand_PTH_D0.30mm_L0.70mm.kicad_mod",
+    "bytes": 1347,
+    "sha256": "7a25eb141ccc8bc0ad4da830fc1602267dca1a333c274c9d6059ad21354ccdd6"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.kicad_sym",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.kicad_sym",
+    "bytes": 7934,
+    "sha256": "25dcd2239f0e639ab849e219874e49b4f946de3fc35000238d49408bbc1a65d1"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/C_0402_1005Metric_RPiREG.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/C_0402_1005Metric_RPiREG.kicad_mod",
+    "bytes": 2107,
+    "sha256": "43eee0021431d845b55b1cc22680c44cf45b24a6783f52a714ef9ad7744408a1"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/CardEdge_34pad_2mm_17perSide.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/CardEdge_34pad_2mm_17perSide.kicad_mod",
+    "bytes": 5698,
+    "sha256": "39883f9f57866baef89aab1d4117e8cc0a7b33dd24094e6c0b45b307f779dcf5"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/MountingHole_D2.60_PTH_AGND_Pad_F4.2_B3.2.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/MountingHole_D2.60_PTH_AGND_Pad_F4.2_B3.2.kicad_mod",
+    "bytes": 2581,
+    "sha256": "a783a5ea00f2836af24ca8e065b03d9db4009ae74d78b5f2aefe11a0f1d0051a"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/MountingHole_M1.6_PTH1.80_AGND_Pad_F4.2_B3.2.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/MountingHole_M1.6_PTH1.80_AGND_Pad_F4.2_B3.2.kicad_mod",
+    "bytes": 2584,
+    "sha256": "c0816a10447196a59ef10f3bccdd8e671f06d92e4660960404e7932bec840860"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/TestPoint_ProbePad_0p6_Courtyard_1p0.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/ISS26_RadSensor_FlatMain_RevD.pretty/TestPoint_ProbePad_0p6_Courtyard_1p0.kicad_mod",
+    "bytes": 606,
+    "sha256": "e5b1ce5cad1c1a60d6e15048ee18f034e03ea6717b37953efe8f39ebe0b7755a"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_0402_1005Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_0402_1005Metric.kicad_mod",
+    "bytes": 1642,
+    "sha256": "0fd28849d100c9fd10ae1cabe3edfce6bfca0a8260939a010ade5303cc6f3a1f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_0603_1608Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_0603_1608Metric.kicad_mod",
+    "bytes": 1896,
+    "sha256": "a2a9c562208496756e22f3ab19e0bd6db2341d14da92e7c767d5eafd1bb45d38"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_0805_2012Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_0805_2012Metric.kicad_mod",
+    "bytes": 1931,
+    "sha256": "22f5100d304229ddc07ba8218e3b631d6db4f8fe0b5c310b078c7e41ad56517d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_Taiyo-Yuden_NR-40xx.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Inductor_SMD.pretty/L_Taiyo-Yuden_NR-40xx.kicad_mod",
+    "bytes": 3978,
+    "sha256": "a65f8da7f16c5b9665c35d1ef2465af2c5f4583f81586d47edf344b447e1875d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/MCU_HostLink.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/MCU_HostLink.kicad_sch",
+    "bytes": 241579,
+    "sha256": "31bb9b015e2bcd65aae75d238a01dade18cad66ce2a0a47ddf1088cf848e3d98"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/NetTie.pretty/NetTie-2_SMD_Pad0.5mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/NetTie.pretty/NetTie-2_SMD_Pad0.5mm.kicad_mod",
+    "bytes": 1622,
+    "sha256": "6fa0592afb0af821b98f26636b74e8c3eb93c1852bf6bd3872edbbe20f67d3e0"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm.kicad_mod",
+    "bytes": 13306,
+    "sha256": "fcd35338dc4b868b83080834995cc1817fbc3b16d8e1c6948a13126c8d105cbe"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/Texas_RUK0020B_WQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/Texas_RUK0020B_WQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm.kicad_mod",
+    "bytes": 7814,
+    "sha256": "92eaca5d0db532f434dfe72fe37200e1ebbe4e3a3ff2e03a9f6eb24d61ba0243"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.kicad_mod",
+    "bytes": 7430,
+    "sha256": "f68d777c2406c4c6178fdba99f3938a0ec0b5a827706f5c64a08157ce5117714"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias.kicad_mod",
+    "bytes": 8203,
+    "sha256": "d2a7078ff7546380249eaec72aa99bdef4255d2f68766651cc94bdb73d047631"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_DFN_QFN.pretty/WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.kicad_mod",
+    "bytes": 7438,
+    "sha256": "8ed36fc689422e386ee057c078dac196356b2048687ff3f0052e5caf003bbf97"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_QFP.pretty/TQFP-32_5x5mm_P0.5mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_QFP.pretty/TQFP-32_5x5mm_P0.5mm.kicad_mod",
+    "bytes": 8924,
+    "sha256": "dbfbc8443ded5f598a0a89c2bc288cfb58b9ce5512885a6830ba368387af8f42"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm.kicad_mod",
+    "bytes": 5166,
+    "sha256": "d407bce24b494711d4f7ec53ebfc189c6ac5dd588b2a887ed672ab6ce3b1a095"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/MSOP-10_3x3mm_P0.5mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/MSOP-10_3x3mm_P0.5mm.kicad_mod",
+    "bytes": 4814,
+    "sha256": "c179dbee33613027667b07b4dba02648f193fc65f63616c9d73d6f1162c6bb9d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm.kicad_mod",
+    "bytes": 5780,
+    "sha256": "78ba6fd34a0cc6ccc32c84cd33600650f725319781efbe605a8380d8f4273041"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/SOIC-8_5.3x5.3mm_P1.27mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/SOIC-8_5.3x5.3mm_P1.27mm.kicad_mod",
+    "bytes": 4903,
+    "sha256": "cc86a7083c9df1c1bf808dfa469e913d446455fd7ab7a7941e18681b80e8b9b5"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/TI_SO-PowerPAD-8_ThermalVias.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/TI_SO-PowerPAD-8_ThermalVias.kicad_mod",
+    "bytes": 6779,
+    "sha256": "24ec34a9037c9fca1bb9e3d27e98255b0843aa5747d76347aeae49438abf8896"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/VSSOP-8_2.3x2mm_P0.5mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/VSSOP-8_2.3x2mm_P0.5mm.kicad_mod",
+    "bytes": 4079,
+    "sha256": "dca72da69de3263affb64fd1abd218db3cf30ff727c784b3f02c8c588a2875a8"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SO.pretty/VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+    "bytes": 4601,
+    "sha256": "0911222e671ec47304eb415d513b11545ee599b21052df7b00eb070f21d0911b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SON.pretty/WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SON.pretty/WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.kicad_mod",
+    "bytes": 4161,
+    "sha256": "5b7efafe23ba0a80faf2aa5786e7ceed526eb3802b254bc28577f1fc06abb633"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_SON.pretty/WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_SON.pretty/WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm.kicad_mod",
+    "bytes": 5185,
+    "sha256": "68916a1926628e95f77f8019e9bea2626391f8a7de007b24f8f709d8710829d4"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-23-5.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-23-5.kicad_mod",
+    "bytes": 4745,
+    "sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod",
+    "bytes": 4280,
+    "sha256": "f341c73aac9dcb553456f68bf3fee3d26eb14acf6d8a1cae82b50418fe1d71ca"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+    "bytes": 4485,
+    "sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-353_SC-70-5.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-353_SC-70-5.kicad_mod",
+    "bytes": 4895,
+    "sha256": "869e17094994ff787b769a2d69512455a2f20950d59dd5c4103026ec413bb88e"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod",
+    "bytes": 4450,
+    "sha256": "0659d885e00b786968c3ba29152b808777240a91c1fb49ab8d814eb03530115c"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/TSOT-23-6.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/TSOT-23-6.kicad_mod",
+    "bytes": 4264,
+    "sha256": "2b3e097508a6979b828ca1125470c9edb557dced151630c94ad579b9b0e83442"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/Texas_DDF0008A_SOT-8_1.6x2.9mm_P0.65mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Package_TO_SOT_SMD.pretty/Texas_DDF0008A_SOT-8_1.6x2.9mm_P0.65mm.kicad_mod",
+    "bytes": 4612,
+    "sha256": "b8026711fd08f69f6afa3492cade46f8edd90df88f382d5704051af016268363"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Power.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/Power.kicad_sch",
+    "bytes": 284303,
+    "sha256": "3be608cd25a28813dbbde87c5564933bd5575908c3db40ed13f613ee6a1253b4"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_dru",
+    "origin": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_dru",
+    "bytes": 18844,
+    "sha256": "abe94ad25794114337a6a99e58b3d7749447646290892c188af2c4d80cc186c3"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_pcb",
+    "origin": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_pcb",
+    "bytes": 15629774,
+    "sha256": "4135cb43e5b2319d05ca3100904779667a9911d39571f4c04037ffb2f498cf94"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_pro",
+    "origin": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_pro",
+    "bytes": 29359,
+    "sha256": "ca8cfbb14aee15f31c131215c65605561e7c13e6939a962455b21bf91d1a7b8a"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/R45_owner_routed.kicad_sch",
+    "bytes": 8878,
+    "sha256": "399c469d78f8f32f7a94f095af38b64bb6a6e603ada2c7bda4489ac1acfa1ddc"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod",
+    "bytes": 1937,
+    "sha256": "e05c7605248c220836f642ed1f526133edf0374acdfd5bb2631e58b4e377acfb"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+    "bytes": 1943,
+    "sha256": "c7320668dc81bbb954cb4f15e4e7a766c120059343d43551468c8f7ccc8fde37"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/Sensor_Humidity.pretty/Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad.kicad_mod",
+    "origin": "../PCB's/V5/R45 Main KiCad/Sensor_Humidity.pretty/Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad.kicad_mod",
+    "bytes": 4956,
+    "sha256": "294e2bc1e42d07f0460758b00ba2b6b974a4e25e906e7b28056551220d53301f"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/TEC_Housekeeping.kicad_sch",
+    "origin": "../PCB's/V5/R45 Main KiCad/TEC_Housekeeping.kicad_sch",
+    "bytes": 68921,
+    "sha256": "307505b4d69ee99decf2743f14416caef2aa52c9719d16c7cc0b2eba167ef481"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/fp-lib-table",
+    "origin": "../PCB's/V5/R45 Main KiCad/fp-lib-table",
+    "bytes": 4628,
+    "sha256": "36f8f31b0c3d85492c6b943d31ffa30901c04e82642ce3c96549c84d959fc268"
+  },
+  {
+    "file": "../PCB's/V5/R45 Main KiCad/sym-lib-table",
+    "origin": "../PCB's/V5/R45 Main KiCad/sym-lib-table",
+    "bytes": 874,
+    "sha256": "83205a9983bea5681aa7a527823b6f46ee0d16bf21907a11bfdab3fe8c1686f0"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0201_0603Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0201_0603Metric.kicad_mod",
+    "bytes": 2668,
+    "sha256": "248ee83d1ad63f4a76000775e6d684992079efd79c86903f0926578348b32e9d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0402_1005Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0402_1005Metric.kicad_mod",
+    "bytes": 2430,
+    "sha256": "b0a14a1faeebe0903f216a73730d52a6c5cced7c6137a6ba728e47e5335f1e19"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0402_1005Metric_D50.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0402_1005Metric_D50.kicad_mod",
+    "bytes": 2089,
+    "sha256": "e1bd4a85f82463dc257cf91434749f26f6f5bf9590e2359d33fcd78011749363"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0603_1608Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/C_0603_1608Metric.kicad_mod",
+    "bytes": 2424,
+    "sha256": "5b34e5783af6bc5ac05df52c6953d9f5c7866d759384639050e19620b6c7cac4"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/DF40C-40DP-0.4V_2x20_P0.40mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/DF40C-40DP-0.4V_2x20_P0.40mm.kicad_mod",
+    "bytes": 5593,
+    "sha256": "2476466ef0116547c89d64bb6b1430489d418f5ea3f25cacef4da1f9ef1e094c"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/Hirose_DF12_DF12E3.0-60DP-0.5V_2x30_P0.50mm_Vertical.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/Hirose_DF12_DF12E3.0-60DP-0.5V_2x30_P0.50mm_Vertical.kicad_mod",
+    "bytes": 19595,
+    "sha256": "f0bb853808efbff72b063fa3362003ffb04a6417437f719834f21d05d0bd51b3"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/Osc_SMD_2016_4P.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/Osc_SMD_2016_4P.kicad_mod",
+    "bytes": 2426,
+    "sha256": "18ddadb6f8dce8bcc81681aa8d733f5c8198562e5be7defd73191f410376e082"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/R_0201_0603Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/R_0201_0603Metric.kicad_mod",
+    "bytes": 2665,
+    "sha256": "edfeb5c31f79a909667f77fbea176900194aefd5d9ca0794de9a2127a714ed77"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/R_0402_1005Metric.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/R_0402_1005Metric.kicad_mod",
+    "bytes": 2433,
+    "sha256": "affc8cb9650c96b2e491b8df6ee7b6fa753c310f75903c262b92fb66d78d90ab"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-23-5.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-23-5.kicad_mod",
+    "bytes": 2885,
+    "sha256": "f77d4aced141cedc0eceb0f87b785e4b95fb418e1925fb894ad128da66f547f4"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-23-6.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-23-6.kicad_mod",
+    "bytes": 3058,
+    "sha256": "313505cc40dace94b1928998ad1fc6ec9dd761eb2575982da8d6995128503ae9"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-323_SC-70.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-323_SC-70.kicad_mod",
+    "bytes": 2524,
+    "sha256": "4d4d4270c36437509be636f0b559bb2ca6b5460af5090fb28f42311db82f5022"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-353_SC-70-5.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/SOT-353_SC-70-5.kicad_mod",
+    "bytes": 2993,
+    "sha256": "f8dd8c1a9827a95622e7dc09863f0bae4b23fdfcc689df87aeeb182225841baa"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/TQFP-32_5x5mm_P0.5mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/TQFP-32_5x5mm_P0.5mm.kicad_mod",
+    "bytes": 10897,
+    "sha256": "f643ca4527d68f732b19c0dfc86deb3011ade8baffef69c39b442514fa79a87b"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod",
+    "bytes": 4974,
+    "sha256": "5113c7377e341f68c8572cf480e6677422cab3779e1693fb499d345b344e79cd"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+    "origin": "../PCB's/V5/R45 Half PCB/ISS26_R45b.pretty/VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+    "bytes": 3446,
+    "sha256": "1333ca645247a629477732a82b9fbce2fd67d02ab878338c98d3b6038afb29f9"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/fp-lib-table",
+    "origin": "../PCB's/V5/R45 Half PCB/fp-lib-table",
+    "bytes": 4682,
+    "sha256": "9031abca0af55187c9017e80b07304719761ebb4def1371e5b530deea757263c"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/half_freeze5c.kicad_pcb",
+    "origin": "../PCB's/V5/R45 Half PCB/half_freeze5c.kicad_pcb",
+    "bytes": 2006392,
+    "sha256": "58f731b26f7024199d66a402650e257934f79fe8bee159aec29fd76fa78afeb5"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/half_freeze5c.kicad_pro",
+    "origin": "../PCB's/V5/R45 Half PCB/half_freeze5c.kicad_pro",
+    "bytes": 18175,
+    "sha256": "cbcefd8ad0c25428833c0e72555a06b595954632eb61661629697347d026034d"
+  },
+  {
+    "file": "../PCB's/V5/R45 Half PCB/half_freeze5c.kicad_sch",
+    "origin": "../PCB's/V5/R45 Half PCB/half_freeze5c.kicad_sch",
+    "bytes": 416578,
+    "sha256": "2bf303a1186665769de0750dae1da7985af91c2f33e59f4d8dec421ddca3ef89"
+  },
+  {
+    "file": "../PCB's/V5/Verification/R45 V5 Order Readiness 2026-11-28.md",
+    "origin": "../PCB's/V5/Verification/R45 V5 Order Readiness 2026-11-28.md",
+    "bytes": 8765,
+    "sha256": "83446e5caf2c80e8ae2320431cc4ba5c2bec8b595709e08cde8eac3203e4a06a"
+  },
+  {
+    "file": "../PCB's/V5/Verification/R45 V5 Docker Review 2026-11-26.md",
+    "origin": "../PCB's/V5/Verification/R45 V5 Docker Review 2026-11-26.md",
+    "bytes": 4744,
+    "sha256": "be09095b4b4073f5393050ed75cc54efc4b9bf875c0a68255e3928a27160fc09"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/summary.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/summary.json",
+    "bytes": 23947,
+    "sha256": "a5de383e0cb794f51b6d938bf49f20244d8eb782eeb31e139c0d9a4a208a6897"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-drc.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-drc.json",
+    "bytes": 530171,
+    "sha256": "4f0d063d446a9cf4f0c7c6e5656958a3a193970acf59fa611c9c841a2815cf3f"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-erc.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-erc.json",
+    "bytes": 20360,
+    "sha256": "8d329d71b13b6ea85616e443c2cd8ab22a72c988f366c05302324b9fd629b0bf"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-drc.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-drc.json",
+    "bytes": 393,
+    "sha256": "df6ec3597a63b4a2b013dc0ed8ca18e113a48b05cc2bc575138facb3984eb59b"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-erc.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-erc.json",
+    "bytes": 10914,
+    "sha256": "8077b71bcfd1afe31dc49f63d637870afc347301f9db0e66d552c56b3dffb2ea"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/df40-mating.csv",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/df40-mating.csv",
+    "bytes": 2602,
+    "sha256": "5b3857a8a310a7979816eb45a2ea5154ee137ac9438c12d4d99064bebaaaa377"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/layer-routing-inventory.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/layer-routing-inventory.json",
+    "bytes": 952,
+    "sha256": "03e357bf1c0f8ddbb5a88cf0fada26a8d849f4b7a214f4d9ea1e195b470959a9"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/inner-traces-removal-control.json",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/inner-traces-removal-control.json",
+    "bytes": 363,
+    "sha256": "36844a7e76ba58ca904f5ba79055b612024b9296298c131e88ea49cb51733e3d"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-top.png",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-top.png",
+    "bytes": 331099,
+    "sha256": "d277335b75305ff9bd4783737e2cdb39154d0b1a181fe263abec11649233884d"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-bottom.png",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/main-bottom.png",
+    "bytes": 271587,
+    "sha256": "094f683e7ec531991975eed18ae953dbd699172901dd897e98c05bcc2c65187e"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-top.png",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-top.png",
+    "bytes": 182446,
+    "sha256": "4a322b6dad938b5df1369c2dc162abc6d9c3faeaad5d2886eb69b1b7dde16231"
+  },
+  {
+    "file": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-bottom.png",
+    "origin": "../Docker/R45 V5 Verification/Runs/2026-11-28.1FYfYA/half-bottom.png",
+    "bytes": 203552,
+    "sha256": "a891454f717b746fdcf3665df7fffdea02da7bd6221b246cd6b09a9899844ca2"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POST-JLC-REVIEW-CHECK-20261120/ELECTRICAL-DRC-20261120.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POST-JLC-REVIEW-CHECK-20261120/ELECTRICAL-DRC-20261120.md",
+    "bytes": 5545,
+    "sha256": "b3b894ef4cfa4eade211990749250aa3dc2a1875af8dddcc1ddaa68ca09306ea"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POST-JLC-REVIEW-CHECK-20261120/GUARD-FLOAT-SOLVE/RESULT.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POST-JLC-REVIEW-CHECK-20261120/GUARD-FLOAT-SOLVE/RESULT.md",
+    "bytes": 29932,
+    "sha256": "eefd22c150a14955c91ab4aaca7686d0548dc05df895dc6e09c791d816ba5cea"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/R45-MICROLAB-ICD-20261119.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/R45-MICROLAB-ICD-20261119.md",
+    "bytes": 20420,
+    "sha256": "4926395cb97f37bf2262643b131ebe85b5325ac5377538fbd161a28a0226fd98"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POWER-LEDGER-S7-20261119/LEDGER-RECONCILED-20261119.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POWER-LEDGER-S7-20261119/LEDGER-RECONCILED-20261119.md",
+    "bytes": 8818,
+    "sha256": "697ed923a308374e2123e9f4d28a40965aacfdc475544a385d210c0b6dd283e4"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P1_gerbers_JLC.zip",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P1_gerbers_JLC.zip",
+    "bytes": 2169346,
+    "sha256": "62a13b7bd0b433cca56ab2f7ef620b88cab628a3e6bf547658caa106208694af"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P1_BOM.csv",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P1_BOM.csv",
+    "bytes": 8138,
+    "sha256": "4f74c16bf5ba8f14c3d06de96ec12beae531699b756f49c0428319160dfd097a"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P1_CPL.csv",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P1_CPL.csv",
+    "bytes": 27423,
+    "sha256": "14c54ef74ba59cd6a91b2aa5a0e061b374684ebd5cfa9da4664b1178cb8210da"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P2_gerbers_JLC.zip",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P2_gerbers_JLC.zip",
+    "bytes": 6431,
+    "sha256": "db9996bbbafde3f15ba9df68763c4da2b127f039b4fe94290b3193e418578fa7"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P2_BOM.csv",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P2_BOM.csv",
+    "bytes": 148,
+    "sha256": "214e2f11b9faa7e1fd85e8ae331d27ea3dfda2445c05e5a6c0da22c74a94a3f4"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P2_CPL.csv",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/PANEL_P2_CPL.csv",
+    "bytes": 500,
+    "sha256": "252d3cc9be767e562557f64411127c03de5e49b7676a7c721b8a29b32aebd426"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/README.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/README.md",
+    "bytes": 10162,
+    "sha256": "11d69e0329ef411dcb185623ae5dad55fdfb26d61696eea928498a30e038ae81"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/VIA-COVERING-REMARK-P1.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/VIA-COVERING-REMARK-P1.md",
+    "bytes": 1213,
+    "sha256": "2b54fe978fa7e4e5a3f0fe31495754cd426e3baf89c43b3e9b00a313d981eb9e"
+  },
+  {
+    "file": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/HOLES-P2.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/ORDER-PANELS-D99-20261119/HOLES-P2.md",
+    "bytes": 325,
+    "sha256": "1689aa41ff97ccfa49df210fb37fa66dd1b2327bf548a6756d3bc9c600c03162"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/.dockerignore",
+    "origin": "../Docker/R45 V5 Verification/.dockerignore",
+    "bytes": 15,
+    "sha256": "16150e43ce98c333f93ad82a4991269a89bdd5596c427b4f5066ad266d6f871d"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/Dockerfile",
+    "origin": "../Docker/R45 V5 Verification/Dockerfile",
+    "bytes": 1295,
+    "sha256": "3450e0d5402d51146001b2978ac0c6b216360c2ab08e1cddb170a693ef955c3f"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/README.md",
+    "origin": "../Docker/R45 V5 Verification/README.md",
+    "bytes": 3120,
+    "sha256": "6f94c39d175a88fdf671fdfdb0b91794e19803519230621c3c3e8aaac7e9f654"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/run.sh",
+    "origin": "../Docker/R45 V5 Verification/run.sh",
+    "bytes": 3080,
+    "sha256": "5d35f0a9bb23c6c26e291a714bedf8e1ec7dcceed3cabb5338448e60e8ed50a7"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/board.py",
+    "origin": "../Docker/R45 V5 Verification/board.py",
+    "bytes": 7610,
+    "sha256": "25aa1c549b65cc126ad78b9bb04ebad67e7c226c4f2efc8a43092c588422d227"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/fabrication.py",
+    "origin": "../Docker/R45 V5 Verification/fabrication.py",
+    "bytes": 18286,
+    "sha256": "d2d9255fa142b0d86b5952a2bf1539df0a799379ebd7560fb3b296ea16fe87e7"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/verify.py",
+    "origin": "../Docker/R45 V5 Verification/verify.py",
+    "bytes": 15823,
+    "sha256": "8dec2e376a4ba0a858642ab8f55cff2a6fedb04247d87b3cf1499b4728d6d17f"
+  },
+  {
+    "file": "Tools/Legacy KiCad/V5 Docker/image-sha256.txt",
+    "origin": "../Docker/R45 V5 Verification/image-sha256.txt",
+    "bytes": 95,
+    "sha256": "36ba7854d0cf46b466f2a7d7e8a2a8ab2c8cf9b83fe5d6c5e268f4f2ccf561fb"
+  },
+  {
+    "file": "Tools/Legacy KiCad/Panel Verification/run.py",
+    "origin": "../Docker/R45/Panel Verification/run.py",
+    "bytes": 1827,
+    "sha256": "5b73b3ca7df614a2e3111881538309b6747cd34b60c2e22ed9497fe36113ee46"
+  },
+  {
+    "file": "Tools/Legacy KiCad/Panel Verification/check_p1.py",
+    "origin": "../Docker/R45/Panel Verification/check_p1.py",
+    "bytes": 7116,
+    "sha256": "e6e4ecacceda2556fac0351c888d74edfd10ae160d369b45539450074d963aba"
+  },
+  {
+    "file": "Tools/Legacy KiCad/CAD Export/export_cad.py",
+    "origin": "../Docker/R45/Owner Routed CAD Export/export_cad.py",
+    "bytes": 4124,
+    "sha256": "8c6145ce9b406dcdf52231c4dad9c476d4023675eb2e262578c2730c5ec1f5a0"
+  },
+  {
+    "file": "Archive/V4/PCB and Components Plan.md",
+    "origin": "../PCB's/V3 and V4/V4/Electrical/PCB and Components Plan.md",
+    "bytes": 14655,
+    "sha256": "bd39ec1863641772348f836d7ca8d678b82fb71160bd39b08e12691c517ccc08"
+  },
+  {
+    "file": "Archive/V4/MicroLab Pin and Acquisition Plan.md",
+    "origin": "../PCB's/V3 and V4/V4/Electrical/MicroLab Pin and Acquisition Plan.md",
+    "bytes": 17616,
+    "sha256": "c0904a5f3e2c320e8ba85a115756be0f48490fa840c06b0d42363838c0d3e33a"
+  },
+  {
+    "file": "Archive/V4/MicroLab 34 Position Plan.csv",
+    "origin": "../PCB's/V3 and V4/V4/Electrical/MicroLab 34 Position Plan.csv",
+    "bytes": 1166,
+    "sha256": "a1752c693afde8bbe0dcad839e2499f50aa53b94bcfedaa098bc30aefc48c710"
+  },
+  {
+    "file": "Archive/V4/Candidate Component Schedule.csv",
+    "origin": "../PCB's/V3 and V4/V4/Electrical/Candidate Component Schedule.csv",
+    "bytes": 32413,
+    "sha256": "f4ab11f39c89434267fd99e8d953962ae0dbe547b7ccd79e7d56b443e3350c80"
+  },
+  {
+    "file": "Archive/V4/V4 Circuit Manifest.json",
+    "origin": "../PCB's/V3 and V4/V4/Electrical/Revision D/KiCad/V4 Circuit Manifest.json",
+    "bytes": 515152,
+    "sha256": "d4b8f59e92f85366a71c679c8161e2d68781e7dbbc9f43916fa1f0fda86472d0"
+  },
+  {
+    "file": "Mechanical/Detectors/FDS100/FDS100 Detector Reference Guide.md",
+    "origin": "../Context Resources/FDS100 References/FDS100 Detector Reference Guide.md",
+    "bytes": 6527,
+    "sha256": "7cc6b605868c162d8bae6123cd95f13c310f580bc2ebdf3031aab21fd691d6d5"
+  },
+  {
+    "file": "Mechanical/Detectors/FDS100/FDS100-Thorlabs-SpecSheet-RevM-2017-09-06.pdf",
+    "origin": "../Context Resources/FDS100 References/FDS100-Thorlabs-SpecSheet-RevM-2017-09-06.pdf",
+    "bytes": 1574166,
+    "sha256": "3a738203a65c1705c01d6926baaa652ae51a77bb045402455b24bdfdd70a97b3"
+  },
+  {
+    "file": "Mechanical/Detectors/FDS100/Circuit References/ADS8584S-TI-Datasheet-RevA-2017-04.pdf",
+    "origin": "../Context Resources/FDS100 References/Circuit References/ADS8584S-TI-Datasheet-RevA-2017-04.pdf",
+    "bytes": 1694214,
+    "sha256": "5e90b2677baaae74d8d888af9d3b7fd69911d15c7083b6cf0f2dc3992849376b"
+  },
+  {
+    "file": "Mechanical/Detectors/FDS100/Circuit References/OPA1655-OPA1656-TI-Datasheet-RevC-2022-09.pdf",
+    "origin": "../Context Resources/FDS100 References/Circuit References/OPA1655-OPA1656-TI-Datasheet-RevC-2022-09.pdf",
+    "bytes": 3302860,
+    "sha256": "4243b58e553e6f27274858637c596596dbb89bba94d05b44fedd32877d988e9d"
+  },
+  {
+    "file": "Mechanical/Detectors/FDS1010/FDS1010-SpecSheet-RevJ-2025-02-07.pdf",
+    "origin": "../Context Resources/FDS1010 References/FDS1010-SpecSheet-RevJ-2025-02-07.pdf",
+    "bytes": 590236,
+    "sha256": "2ed1302a539797f6cab1710aa44f4d76053eded279206deb223011cd9ec1954c"
+  },
+  {
+    "file": "Mechanical/MicroLab/MicroLab-Current-Guide-Team-Correction-20261011.pdf",
+    "origin": "../Context Resources/Microlab Resources/MicroLab-Current-Guide-Team-Correction-20261011.pdf",
+    "bytes": 950578,
+    "sha256": "d9488b7a9ffa7ab900952393a7f47106d153ecdb4bb27385f828ad2b2be36d8a"
+  },
+  {
+    "file": "Mechanical/MicroLab/IRLD1-ISS Research Lab MicroLab-111026-234518.pdf",
+    "origin": "../Context Resources/Microlab Resources/IRLD1-ISS Research Lab MicroLab-111026-234518.pdf",
+    "bytes": 870744,
+    "sha256": "5a1069a6a166c4219daf0f670178662131a606cc62baa74fb13b78a91fd65ee8"
+  },
+  {
+    "file": "Mechanical/MicroLab/IRLD1-Experiment Circuit Board-170926-225414.pdf",
+    "origin": "../Context Resources/Microlab Resources/IRLD1-Experiment Circuit Board-170926-225414.pdf",
+    "bytes": 607538,
+    "sha256": "58cc01d4c0d34eb2b8c5bed9c1dadf23ce25c4c0ef3a5d241c1f6c2a145ee559"
+  },
+  {
+    "file": "Mechanical/MicroLab/IRLD1-MicroLab Experiment DEV1 PCB (PCB6047)-170926-225457.pdf",
+    "origin": "../Context Resources/Microlab Resources/IRLD1-MicroLab Experiment DEV1 PCB (PCB6047)-170926-225457.pdf",
+    "bytes": 967851,
+    "sha256": "84518a6adeffcadffa325ff196bf6a49dccc712eda04ffd40d48dd2749a7ff30"
+  },
+  {
+    "file": "Mechanical/MicroLab/ISS300_Exp_DEV1_PCB6047.pdf",
+    "origin": "../Context Resources/Microlab Resources/ISS300_Exp_DEV1_PCB6047.pdf",
+    "bytes": 1255343,
+    "sha256": "48ed2b863ebb2beb824820bc5ac1e160abb61c871239af213d4aa9f8fb9e05d5"
+  },
+  {
+    "file": "Mechanical/MicroLab/ISS300_Exp_Template.step",
+    "origin": "../Context Resources/Microlab Resources/ISS300_Exp_Template.step",
+    "bytes": 1158924,
+    "sha256": "80a0f05b74ecd1c7063d8add285c55e5d7297295bf6eb2eaa1c30c9db40509ef"
+  },
+  {
+    "file": "Mechanical/MicroLab/ISS300_Exp_DEV1_P6047.step",
+    "origin": "../Context Resources/Microlab Resources/ISS300_Exp_DEV1_P6047.step",
+    "bytes": 9997073,
+    "sha256": "a30b426d796cef693cec28ab3d72ec64709d1cfa9cba1aad9331e7ffba49ec5d"
+  },
+  {
+    "file": "Mechanical/MicroLab/MicroLab Mechanical and Retention Notes.md",
+    "origin": "../Context Resources/Microlab Resources/MicroLab Mechanical and Retention Notes.md",
+    "bytes": 6738,
+    "sha256": "38c9fb43169f3ce88c1cf125fa3f19bd486dce92846463a4d9309a441d561301"
+  },
+  {
+    "file": "Mechanical/MicroLab/MicroLab Electrical and Pin Reference.md",
+    "origin": "../Context Resources/Microlab Resources/MicroLab Electrical and Pin Reference.md",
+    "bytes": 6759,
+    "sha256": "a170e4bd34e1cc9076f7b64ba1f7fab7a169f01b9d3babc981097041f6f2e2f5"
+  },
+  {
+    "file": "Mechanical/MicroLab/Enclosure/Assembly 1 - EnclosureBackEndcapMachined.stl",
+    "origin": "../Context Resources/Microlab Resources/Mechanical/Assembly 1 - STL/Assembly 1 - EnclosureBackEndcapMachined.stl",
+    "bytes": 322084,
+    "sha256": "2b1f0cd700920e392042d57a7c357e1d0dcb4e00ba2de4580d91dd30b3df4928"
+  },
+  {
+    "file": "Mechanical/MicroLab/Enclosure/Assembly 1 - EnclosureMetalPrinted.stl",
+    "origin": "../Context Resources/Microlab Resources/Mechanical/Assembly 1 - STL/Assembly 1 - EnclosureMetalPrinted.stl",
+    "bytes": 144284,
+    "sha256": "11968dae60c075f96a867fe798bd9bf6856f4fd81658c37f122eb66232b4b25b"
+  },
+  {
+    "file": "Mechanical/MicroLab/Enclosure/Assembly 1 - PCBBackCoverV5Machined.stl",
+    "origin": "../Context Resources/Microlab Resources/Mechanical/Assembly 1 - STL/Assembly 1 - PCBBackCoverV5Machined.stl",
+    "bytes": 173084,
+    "sha256": "dedfa76a3a1fbf88fe6e5aeb45c438b9a8524a5974bd86b42c734961f752c9da"
+  },
+  {
+    "file": "Mechanical/MicroLab/Enclosure/Assembly 1 - PCBCoverV5Machined-LargerFillets.stl",
+    "origin": "../Context Resources/Microlab Resources/Mechanical/Assembly 1 - STL/Assembly 1 - PCBCoverV5Machined-LargerFillets.stl",
+    "bytes": 601084,
+    "sha256": "5c96d38dad5d34bfcd4b7ff1faa24d948a9d84b715adeaf6cfeecf18d311267c"
+  },
+  {
+    "file": "Mechanical/V5 Reference/R45-ASSEMBLY-PLAN-FINAL-r4.md",
+    "origin": "../ISS Main/Mechanical/Plans/R45-ASSEMBLY-PLAN-FINAL-r4.md",
+    "bytes": 34922,
+    "sha256": "9d5810b33a3818506124bdb00053a335c7bf930712ea5f49c15ac2a8201713c6"
+  },
+  {
+    "file": "Mechanical/V5 Reference/EDGE-RAILS-P1-20261120.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Reviews/FDS1010-Uncooled-Return-20261015/Performance-Plan-20261018/RELEASE-R45-20261112/POST-JLC-REVIEW-CHECK-20261120/EDGE-RAILS-P1-20261120.md",
+    "bytes": 5429,
+    "sha256": "b1872273c4cb6a79f496c80f6f0255395fcef7b3fb503eb28075b82627791b1a"
+  },
+  {
+    "file": "Mechanical/Branding/ISS-Team-A-Final.svg",
+    "origin": "../ISS-Team-A-Final.svg",
+    "bytes": 4248,
+    "sha256": "71b1ca2bd0c0a7c4dc15c867700af17504c0e5b1c655fd56e2c247cff97ec634"
+  },
+  {
+    "file": "Firmware/MicroLab/Programming and Operations Guide.md",
+    "origin": "../Context Resources/Microlab Resources/Setup and Operation/Programming and Operations Guide.md",
+    "bytes": 4768,
+    "sha256": "47cf2496a9c471a0b8a2356ad9e03a962085b044516b3eaa63b7bdb7b525944a"
+  },
+  {
+    "file": "Firmware/MicroLab/IRLD1-2. How To Use The Simulator-170926-225540.pdf",
+    "origin": "../Context Resources/Microlab Resources/Setup and Operation/IRLD1-2. How To Use The Simulator-170926-225540.pdf",
+    "bytes": 280020,
+    "sha256": "9c730f22b9bf49fe5b21ad1c6598cc52671b4aba7a2a6697c7591b3edde8ec39"
+  },
+  {
+    "file": "Firmware/MicroLab/IRLD1-3. Configuring Your Arduino IDE-170926-225318.pdf",
+    "origin": "../Context Resources/Microlab Resources/Setup and Operation/IRLD1-3. Configuring Your Arduino IDE-170926-225318.pdf",
+    "bytes": 287550,
+    "sha256": "3e4b6a244245edfdd0ffebae615c630f8146dff3d2d7875c11f360d35b086c37"
+  },
+  {
+    "file": "Firmware/MicroLab/IRLD1-4. Upload A Sketch To Your MicroLab-170926-225601.pdf",
+    "origin": "../Context Resources/Microlab Resources/Setup and Operation/IRLD1-4. Upload A Sketch To Your MicroLab-170926-225601.pdf",
+    "bytes": 294285,
+    "sha256": "d2b1813094752943f0d614118998566aa4704c6b47b6f5a8ba9aee4ce111d59f"
+  },
+  {
+    "file": "Firmware/MicroLab/Provider Example/Microlab-Template.ino",
+    "origin": "../Context Resources/Microlab Resources/Source Archives/Microlab-Template-main.zip",
+    "archive_member": "Microlab-Template-main/Microlab-Template.ino",
+    "bytes": 490,
+    "sha256": "64c312451bb9a424b27594406fc75b1bcfff72d4c7ee5e5459a6986eff54672a"
+  },
+  {
+    "file": "Firmware/MicroLab/Provider Example/identity.h.example",
+    "origin": "../Context Resources/Microlab Resources/Source Archives/Microlab-Template-main.zip",
+    "archive_member": "Microlab-Template-main/identity.h.example",
+    "bytes": 180,
+    "sha256": "a510642a7991b7fd038e707aa64bddfc6f6cf39c1029a8fe4c2dc2105b26b22a"
+  },
+  {
+    "file": "Firmware/V5 Host/README.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/README.md",
+    "bytes": 5801,
+    "sha256": "5109204216575bd1e182c05d875649784cf22403c2476bcc1d4b48cdee9642c5"
+  },
+  {
+    "file": "Firmware/V5 Host/HANDOFF.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/HANDOFF.md",
+    "bytes": 1610,
+    "sha256": "caefabd54349aeb823629a19ed46a9edb9533ade51d701a4d5e5dec83739b727"
+  },
+  {
+    "file": "Firmware/V5 Host/MICROLAB-RULES-AUDIT-REAL-API-20261104.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/MICROLAB-RULES-AUDIT-REAL-API-20261104.md",
+    "bytes": 15849,
+    "sha256": "23f5e849e931152e60c736b0dc8fc3e49955ed65bc8a7b1d69bf8679050dee4d"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/examples/FlightHost/FlightHost.ino",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/examples/FlightHost/FlightHost.ino",
+    "bytes": 2303,
+    "sha256": "cf37c65878a19835c70975444a121c7aed1ce572fc5aa856e9d546fffc73b9d9"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/examples/LinkTest/LinkTest.ino",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/examples/LinkTest/LinkTest.ino",
+    "bytes": 467,
+    "sha256": "6d57ecacabdddded9c82e31ecd321f6836c890295d06280b9e0b8a749c1f18ff"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/library.properties",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/library.properties",
+    "bytes": 577,
+    "sha256": "0f6b224d3f0ece6926ab3f7cc2133609c19105007da91835f2b192819a7f0523"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/R45Host.cpp",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/R45Host.cpp",
+    "bytes": 6132,
+    "sha256": "9891a815683aa96df20ced46e24816e49e405fcb630c240b87d28589590d0773"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/R45Host.h",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/R45Host.h",
+    "bytes": 3253,
+    "sha256": "861596e2118ccd9c04a140d7b420c336765059c8beb348565c97bb4443e071dd"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/quest_iface.cpp",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/quest_iface.cpp",
+    "bytes": 8397,
+    "sha256": "8c65717ce71d90f71129933ba69986e76d6c7446be98c7d120f64fe7dde0417f"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/quest_iface.h",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/quest_iface.h",
+    "bytes": 4972,
+    "sha256": "5ec0892b45a6f4ce0508413b4f43ad3a1ce2690fcd0e973651edb2a96d9829c6"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/r45h/MANIFEST.txt",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/r45h/MANIFEST.txt",
+    "bytes": 300,
+    "sha256": "e700221b02235c8995d784834f05b2377e219fbb0f2e21324c2ccbb060804110"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/r45h/r45h.c",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/r45h/r45h.c",
+    "bytes": 78043,
+    "sha256": "eed9a3f57d65cfa82717118ce1d61cfd479a1ad1ddb57ec4b91f2fb98514f720"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/r45h/r45h.h",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/r45h/r45h.h",
+    "bytes": 26395,
+    "sha256": "28e25b85d7b201ef84ff8a03d7d029a179cf9838321578678abb4f5eed8fd538"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/r45h/r45h_tbl.c",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/r45h/r45h_tbl.c",
+    "bytes": 3503,
+    "sha256": "3ae6cc3dd48bcdea491f548e920a94bc0326d426900d0214c3e4ac885c3166ae"
+  },
+  {
+    "file": "Firmware/V5 Host/R45Host/src/r45h/r45h_tbl.h",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/host_v4p20f2_r45_20261118/arduino/R45Host/src/r45h/r45h_tbl.h",
+    "bytes": 6793,
+    "sha256": "cad89ed3878c7d4f72d2ba8e8f583ccb34b21148a3bb0521a0372ac9bbac3f2f"
+  },
+  {
+    "file": "Firmware/V5 ADC/r45_ads131.c",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/fw_v4p21_syncdefer_20261118/core/src/r45_ads131.c",
+    "bytes": 7734,
+    "sha256": "f36dc545ba61d3cfbea70de92ced7e57655b7499c8d6c9c69bd58e712d260e2e"
+  },
+  {
+    "file": "Firmware/V5 ADC/r45_ads131.h",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/fw_v4p21_syncdefer_20261118/core/include/r45_ads131.h",
+    "bytes": 6318,
+    "sha256": "1600591ff712f8bdef0e2c820d5eb87c1c663f088b19a22fd44bd8748c0764dd"
+  },
+  {
+    "file": "Firmware/V5 ADC/SCLK-ROUTING-RULE.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/fw_v4p21_syncdefer_20261118/SCLK-ROUTING-RULE.md",
+    "bytes": 16802,
+    "sha256": "7a2a6732ae4f5e8eaab82782a1204151570975391eb1fc488e126da01459fcd3"
+  },
+  {
+    "file": "Firmware/V5 ADC/SPLIT-CLOCK-V420-RESULT.md",
+    "origin": "../ISS Main/ISS26-v1-Electrical-Mechanical-main 2/Software/FDS1010-RP2354A-firmware/fw_v4p21_syncdefer_20261118/SPLIT-CLOCK-V420-RESULT.md",
+    "bytes": 4006,
+    "sha256": "6959071cc43fce56bb923abe6a58842770aacb07558b5e2dae13e531b45bd6f7"
+  }
+]

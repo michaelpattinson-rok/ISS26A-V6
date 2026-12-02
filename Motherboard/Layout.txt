@@ -1,0 +1,59 @@
+ISS26A V6  /  MOTHERBOARD ASSEMBLY AND SERVICE
+
+BOARD AND FACTORY WORK
+Four layers, 112 × 43.8 × 1.6 mm at the guide lands. All eight mounting
+holes are Ø1.60 mm for M1.4 screws. H1 to H4 locate the bracket and H5 to
+H8 locate the cassette feet. The host nose and seam are assembly datums.
+
+JLCPCB fits 223 top placements across 46 order codes, including J4, L1,
+F1, RT1 and RT2. Specify nonconductive fill and copper caps on 20 selected
+Ø0.20 mm holes: 12 at U40 and four each at U43 and U44. Routing vias are
+tented. Confirm panel tabs, host nose, edge clearances and hidden joint
+inspection. J4 has concealed contacts; check latch and card read/write.
+
+HAND ASSEMBLY
+Fit keyed J1, PhotoMOS U41 and four FDS1010 detectors. Remove the entire
+male contact at J1.17. Contacts 19 to 22 are reserved. Check the straddle
+plug on the finished board with the actual MicroLab socket.
+Solder the 18 J2 fillets in the supported holder with shells, shutter and
+frames off. Inspect both toes and every return on the isolated coupon.
+Use the real iron and wick at pins 1, 3 and 16 for loaded rework trials.
+Seat each lower detector before forming its wires. Red anode goes to
+square pad 1, cathode to pad 2. Solder and inspect from the underside.
+
+SERVICE TERMINALS
+Use an insulated fine probe on the specified existing pad. The drawing
+on page 6 of Assembly.pdf shows the access face and the printed leader.
+
+Mark    Terminal    Net
+P1.1    J1.2        GP0
+P1.2    J1.1        GP1
+P1.3    J1.29       GND
+P1.4    F1.1        HOST_12V
+P1.5    J1.27       HOST_3V3
+P1.6    C54.1       AVDD
+P1.7    C428.1      SD_3V3
+P1.8    J1.31       GND
+P1.9    Q40.1       GP8
+P1.10   J1.15       GP15
+P1.11   R435.1      GP14
+P1.12   J1.5        GP5
+P1.13   U46.5       GP6
+P1.14   J1.13       GP13
+P1.15   RT2.2       GND
+P1.16   C409.1      V5
+P1.17   C404.1      PROTECTED
+
+POWER AND READOUT
+Check rail resistance before enabling current-limited 12 V. GP8 enables
+protected power. GP15 enables the ADC translators after AVDD exceeds about
+2.79 V for 20 ms. Release GP7 reset, allow settling and verify registers
+and CRC. Then enable the card. Capture rail minima, input current and DRDY
+during startup and writes. Verify fuse/breaker behavior and missed frames.
+
+LAYOUT LIMITS
+Detector pad to coupling capacitor 2.05 mm; capacitor to summing pin
+2.45 mm. Feedback stays on top. Minimum guard to summing trace gap 0.77 mm.
+In1 supplies the return plane except for local input reliefs. U6 input
+pins to filter capacitors span 2.04 to 3.45 mm. R11 retains its short
+shaper input route. Probe the existing service terminals only.

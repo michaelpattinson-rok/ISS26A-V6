@@ -1,0 +1,35 @@
+ISS26A V6 inventory
+
+Confirmed for one complete instrument
+
+4  Thorlabs FDS100, upper detectors
+4  Thorlabs FDS1010, lower detectors
+1  Amazon Basics 256 GB microSD, motherboard waveform storage
+
+These quantities cover one instrument. The second populated board pair in
+the purchasing estimate needs another detector set and card to run all stations.
+
+Fastener assortment reported by the owner
+
+1,670 pieces in the kit. The listed screws total 1,010.
+Thread   Length in millimetres × quantity
+M2.5     10 × 30, 8 × 40, 6 × 40
+M2        8 × 60, 6 × 60, 4 × 60
+M1.6      6 × 60, 4 × 60, 3 × 60
+M1.4      5 × 60, 4 × 60, 3 × 60
+M1.2      5 × 60, 4 × 60, 3 × 60
+M1        4 × 60, 3 × 60, 2.5 × 60
+
+The kit includes six sizes of hex nuts and M2 and M2.5 flat and spring
+washers. Individual nut and washer counts were not supplied. The kit lists
+no M1.4 washers. Rev 3 calls for twelve M1.4 × 5 mm PCB screws and twenty
+M2.5 × 6 mm cassette screws. Count the matching nuts, check engagement and
+measure head clearance and protrusion. The four M2.5 keeper inserts still
+need a stock check. See Mechanical/Rev 3/Fit record.md for the stack.
+
+Previously recorded supplies
+
+Earlier inventory lists PETG filament, desiccant and clip, bags, bench
+supplies and a J-Link EDU Mini. Quantities and availability for V6 still
+need confirmation. See Mechanical/V5 Reference/R45-ASSEMBLY-PLAN-FINAL-r4.md
+and Motherboard/Build budget.txt.

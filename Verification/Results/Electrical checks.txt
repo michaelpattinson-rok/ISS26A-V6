@@ -1,0 +1,44 @@
+V6 electrical checks, December 1, 2026
+
+Native checks
+Run 20261201-154911-check-7a8737
+
+  PASS  configuration
+  PASS  checkpoint
+  PASS  Motherboard netlist
+  PASS  Motherboard geometry
+  PASS  Motherboard ERC
+  PASS  Motherboard DRC
+  PASS  Daughterboard netlist
+  PASS  Daughterboard geometry
+  PASS  Daughterboard ERC
+  PASS  Daughterboard DRC
+  PASS  electrical
+  PASS  joint
+  PASS  CAM
+  PASS  capacity
+  PASS  lower fit
+  PASS  upright fit
+  PASS  production hash guard
+
+Original report SHA256 b57a838b0912f52317becbbe26054dad0d99be183fddb85be276a279919b08df
+
+Receiver simulation
+Run 20261201-155125-simulate-81cde8
+
+  PASS  configuration
+  PASS  checkpoint
+  PASS  Motherboard netlist
+  PASS  Motherboard geometry
+  PASS  Daughterboard netlist
+  PASS  Daughterboard geometry
+  PASS  receiver
+  PASS  noise
+  PASS  sweeps
+  PASS  production hash guard
+
+Original report SHA256 0e838f0f64b2d781aa032306d5166967fb6fa42af403159eb0f025cd73ca5f79
+
+Both runs used the inputs in Electrical inputs.json. These checks use
+the saved designs and models. Noise, fit and host timing still need
+measurements on the assembled instrument.

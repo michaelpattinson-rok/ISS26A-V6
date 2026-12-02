@@ -1,0 +1,62 @@
+{
+  "arch": "arm64",
+  "environment": {
+    "EE_ROOT": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6",
+    "EE_RUNTIME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical",
+    "KICAD10_3DMODEL_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+    "KICAD10_FOOTPRINT_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/SharedSupport/footprints",
+    "KICAD10_SYMBOL_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/SharedSupport/symbols",
+    "KICAD_CLI": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+    "KICAD_CONFIG_HOME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/config/kicad",
+    "KICAD_DOCUMENTS_HOME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/documents",
+    "MPLCONFIGDIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/cache/matplotlib",
+    "UV_CACHE_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/cache/uv",
+    "UV_LINK_MODE": "copy",
+    "UV_NO_CONFIG": "1",
+    "UV_PROJECT_ENVIRONMENT": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv",
+    "UV_PYTHON_INSTALL_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/python",
+    "UV_TOOL_BIN_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/bin",
+    "UV_TOOL_DIR": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/uv-tools",
+    "XDG_CACHE_HOME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/cache",
+    "XDG_CONFIG_HOME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/config",
+    "XDG_DATA_HOME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/data",
+    "XDG_STATE_HOME": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/state"
+  },
+  "executables": {
+    "kicad": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+    "ngspice": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/spice/bin/ngspice",
+    "pcbnew": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3",
+    "python": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+    "uv": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/bin/uv"
+  },
+  "git": {
+    "dirty": null,
+    "reason": "fatal: not a git repository (or any of the parent directories): .git",
+    "revision": null
+  },
+  "os": "27.2.1",
+  "versions": {
+    "kicad": [
+      "10.0.8"
+    ],
+    "ngspice": [
+      "******",
+      "** ngspice-46 : Circuit level simulation program",
+      "** Compiled with KLU Direct Linear Solver",
+      "** The U. C. Berkeley CAD Group",
+      "** Copyright 1985-1994, Regents of the University of California.",
+      "** Copyright 2001-2025, The ngspice team.",
+      "** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html",
+      "** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html"
+    ],
+    "pcbnew": [
+      "10.0.8"
+    ],
+    "python": [
+      "Python 3.14.10"
+    ],
+    "uv": [
+      "uv 0.13.5 (46776a95d 2026-10-21 aarch64-apple-darwin)"
+    ]
+  }
+}

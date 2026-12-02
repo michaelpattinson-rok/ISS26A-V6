@@ -1,0 +1,512 @@
+{
+  "marks": [
+    {
+      "station": 1,
+      "part": "Paired tower 1",
+      "filled_quadrant": 1,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0.52,
+          "wall_mm": 1.57
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        }
+      ],
+      "surface_abs_y_mm": 19.4,
+      "height_mm": 26.15
+    },
+    {
+      "station": 1,
+      "part": "1 Coupon carrier",
+      "filled_quadrant": 1,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0.52
+        },
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0
+        }
+      ],
+      "surface_abs_y_mm": 20.15,
+      "height_mm": 17.24
+    },
+    {
+      "station": 2,
+      "part": "Paired tower 2",
+      "filled_quadrant": 2,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0.52,
+          "wall_mm": 1.57
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        }
+      ],
+      "surface_abs_y_mm": 19.4,
+      "height_mm": 26.15
+    },
+    {
+      "station": 2,
+      "part": "2 Coupon carrier",
+      "filled_quadrant": 2,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0.52
+        },
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0
+        }
+      ],
+      "surface_abs_y_mm": 20.15,
+      "height_mm": 17.24
+    },
+    {
+      "station": 3,
+      "part": "Paired tower 1",
+      "filled_quadrant": 3,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0.52,
+          "wall_mm": 1.57
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        }
+      ],
+      "surface_abs_y_mm": 19.4,
+      "height_mm": 26.15
+    },
+    {
+      "station": 3,
+      "part": "3 Coupon carrier",
+      "filled_quadrant": 3,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0.52
+        },
+        {
+          "relief_mm": 0
+        }
+      ],
+      "surface_abs_y_mm": 20.15,
+      "height_mm": 17.24
+    },
+    {
+      "station": 4,
+      "part": "Paired tower 2",
+      "filled_quadrant": 4,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0,
+          "wall_mm": 1.05
+        },
+        {
+          "relief_mm": 0.52,
+          "wall_mm": 1.57
+        }
+      ],
+      "surface_abs_y_mm": 19.4,
+      "height_mm": 26.15
+    },
+    {
+      "station": 4,
+      "part": "4 Blank control carrier",
+      "filled_quadrant": 4,
+      "quadrant_witnesses": [
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0
+        },
+        {
+          "relief_mm": 0.52
+        }
+      ],
+      "surface_abs_y_mm": 20.15,
+      "height_mm": 17.24
+    }
+  ],
+  "tape_seats": [
+    {
+      "sample_grid_points": 2997,
+      "tape_points": 2906,
+      "coplanar_support_points": 2810,
+      "coplanar_fraction": 0.967,
+      "tape_model_gap_mm": 0.01,
+      "support_plane_mm": -3.24,
+      "station": 1,
+      "exit": "upper",
+      "span_mm": [
+        5.08,
+        2.34
+      ]
+    },
+    {
+      "sample_grid_points": 5500,
+      "tape_points": 5294,
+      "coplanar_support_points": 5178,
+      "coplanar_fraction": 0.9781,
+      "tape_model_gap_mm": 0.02,
+      "support_plane_mm": 7.11,
+      "station": 1,
+      "exit": "lower",
+      "span_mm": [
+        2.7,
+        7.64
+      ]
+    },
+    {
+      "sample_grid_points": 2997,
+      "tape_points": 2915,
+      "coplanar_support_points": 2810,
+      "coplanar_fraction": 0.964,
+      "tape_model_gap_mm": 0.01,
+      "support_plane_mm": 3.24,
+      "station": 2,
+      "exit": "upper",
+      "span_mm": [
+        5.08,
+        2.34
+      ]
+    },
+    {
+      "sample_grid_points": 5500,
+      "tape_points": 5294,
+      "coplanar_support_points": 5178,
+      "coplanar_fraction": 0.9781,
+      "tape_model_gap_mm": 0.02,
+      "support_plane_mm": 7.11,
+      "station": 2,
+      "exit": "lower",
+      "span_mm": [
+        2.7,
+        7.64
+      ]
+    },
+    {
+      "sample_grid_points": 2997,
+      "tape_points": 2906,
+      "coplanar_support_points": 2810,
+      "coplanar_fraction": 0.967,
+      "tape_model_gap_mm": 0.01,
+      "support_plane_mm": -3.24,
+      "station": 3,
+      "exit": "upper",
+      "span_mm": [
+        5.08,
+        2.34
+      ]
+    },
+    {
+      "sample_grid_points": 5500,
+      "tape_points": 5288,
+      "coplanar_support_points": 5178,
+      "coplanar_fraction": 0.9792,
+      "tape_model_gap_mm": 0.02,
+      "support_plane_mm": 7.11,
+      "station": 3,
+      "exit": "lower",
+      "span_mm": [
+        2.7,
+        7.64
+      ]
+    },
+    {
+      "sample_grid_points": 2997,
+      "tape_points": 2915,
+      "coplanar_support_points": 2810,
+      "coplanar_fraction": 0.964,
+      "tape_model_gap_mm": 0.01,
+      "support_plane_mm": 3.24,
+      "station": 4,
+      "exit": "upper",
+      "span_mm": [
+        5.08,
+        2.34
+      ]
+    },
+    {
+      "sample_grid_points": 5500,
+      "tape_points": 5288,
+      "coplanar_support_points": 5178,
+      "coplanar_fraction": 0.9792,
+      "tape_model_gap_mm": 0.02,
+      "support_plane_mm": 7.11,
+      "station": 4,
+      "exit": "lower",
+      "span_mm": [
+        2.7,
+        7.64
+      ]
+    }
+  ],
+  "sliced_quadrants": [
+    {
+      "part": "Paired tower 2",
+      "station": 2,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 6.8,
+          "filled_to_open_wall_relief_mm": 0.34
+        },
+        {
+          "print_layer_z_mm": 6.9,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 7.0,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 7.1,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 7.2,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "Paired tower 2",
+      "station": 4,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 8.1,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.2,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.3,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.4,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.5,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "Paired tower 1",
+      "station": 1,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 6.8,
+          "filled_to_open_wall_relief_mm": 0.34
+        },
+        {
+          "print_layer_z_mm": 6.9,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 7.0,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 7.1,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 7.2,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "Paired tower 1",
+      "station": 3,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 8.1,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.2,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.3,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.4,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 8.5,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "2 Coupon carrier",
+      "station": 2,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 5.4,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.5,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.6,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.7,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.8,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "4 Blank control carrier",
+      "station": 4,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 4.1,
+          "filled_to_open_wall_relief_mm": 0.38
+        },
+        {
+          "print_layer_z_mm": 4.2,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 4.3,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 4.4,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 4.5,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "1 Coupon carrier",
+      "station": 1,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 5.4,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.5,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.6,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.7,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 5.8,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    },
+    {
+      "part": "3 Coupon carrier",
+      "station": 3,
+      "observed_layers": [
+        {
+          "print_layer_z_mm": 4.1,
+          "filled_to_open_wall_relief_mm": 0.38
+        },
+        {
+          "print_layer_z_mm": 4.2,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 4.3,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 4.4,
+          "filled_to_open_wall_relief_mm": 0.52
+        },
+        {
+          "print_layer_z_mm": 4.5,
+          "filled_to_open_wall_relief_mm": 0.52
+        }
+      ]
+    }
+  ]
+}

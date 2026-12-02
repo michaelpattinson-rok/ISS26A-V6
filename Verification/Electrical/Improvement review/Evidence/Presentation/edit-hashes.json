@@ -1,0 +1,34 @@
+{
+  "presentation/Motherboard/Motherboard.kicad_sch": [
+    "96cb46f73c05a1eb7adb2d4f411c81c8698817d3f1ef0495f01908f1f1d2ca8c",
+    "07dfc75e76d8a0939b3caf12c8d8e2ec2ecdd3c313a43572c4beefd31af31743"
+  ],
+  "presentation/Motherboard/Motherboard.kicad_pcb": [
+    "0cbc3d4008049a470b742fa4eb869eb8fd97623fd3e8ca7c784e79bf84e2f1a8",
+    "0cbc3d4008049a470b742fa4eb869eb8fd97623fd3e8ca7c784e79bf84e2f1a8"
+  ],
+  "presentation/Daughterboard/Daughterboard.kicad_sch": [
+    "cbc6c532bc8400e5c7337e585975561bf61b48e2b2eae756f72646225669fa44",
+    "56016218f01dba06509baaf15f30434439fa899925e51f03d81abd7d696e7cf9"
+  ],
+  "presentation/Daughterboard/Daughterboard.kicad_pcb": [
+    "cda249af89f96f9df14c38d8c8b6cfd079a2464aa87bad8be384f7eaf9b09cae",
+    "cda249af89f96f9df14c38d8c8b6cfd079a2464aa87bad8be384f7eaf9b09cae"
+  ],
+  "fault/Motherboard/Motherboard.kicad_sch": [
+    "96cb46f73c05a1eb7adb2d4f411c81c8698817d3f1ef0495f01908f1f1d2ca8c",
+    "96cb46f73c05a1eb7adb2d4f411c81c8698817d3f1ef0495f01908f1f1d2ca8c"
+  ],
+  "fault/Motherboard/Motherboard.kicad_pcb": [
+    "0cbc3d4008049a470b742fa4eb869eb8fd97623fd3e8ca7c784e79bf84e2f1a8",
+    "0cbc3d4008049a470b742fa4eb869eb8fd97623fd3e8ca7c784e79bf84e2f1a8"
+  ],
+  "fault/Daughterboard/Daughterboard.kicad_sch": [
+    "cbc6c532bc8400e5c7337e585975561bf61b48e2b2eae756f72646225669fa44",
+    "60d458254cdb458ff8d756129deb5683f2609f5308c278bc8237823c1d82efe8"
+  ],
+  "fault/Daughterboard/Daughterboard.kicad_pcb": [
+    "cda249af89f96f9df14c38d8c8b6cfd079a2464aa87bad8be384f7eaf9b09cae",
+    "3be1a284042f8825a604ae6909610bd8b1fb50756fdcbecd43050871b0ca984a"
+  ]
+}

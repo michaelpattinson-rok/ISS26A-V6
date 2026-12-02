@@ -1,0 +1,5 @@
+(sym_lib_table (version 7)
+  (lib (name "AnalogV6")(type "KiCad")(uri "${KIPRJMOD}/Analog.kicad_sym")(options "")(descr "Analog acquisition"))
+  (lib (name "PowerParts")(type "KiCad")(uri "${KIPRJMOD}/PowerParts.kicad_sym")(options "")(descr "Power and interfaces"))
+  (lib (name "LowerSensors")(type "KiCad")(uri "${KIPRJMOD}/LowerSensors.kicad_sym")(options "")(descr "Direct FDS1010 lead inputs"))
+)

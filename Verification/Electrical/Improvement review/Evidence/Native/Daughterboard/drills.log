@@ -1,0 +1,4 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'drill', '--excellon-separate-th', '--drill-origin', 'plot', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/draft', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_pcb']
+Created file '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/draft/Daughterboard-PTH.drl'
+Created file '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/Daughterboard/draft/Daughterboard-NPTH.drl'
+Done.

@@ -1,0 +1,21 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/spice/bin/ngspice', '-n', '-b', 'ac-35-0.99.cir']
+Note: iin: has no value, DC 0 assumed
+Note: iin: has no value, DC 0 assumed
+
+Note: No compatibility mode selected!
+
+
+Circuit: v6 ch1 feedback resistance factor 0.99
+
+Doing analysis at TEMP = 35.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+v(n37) = 1.579968e+00
+Doing analysis at TEMP = 35.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 101
+ngspice-46 done

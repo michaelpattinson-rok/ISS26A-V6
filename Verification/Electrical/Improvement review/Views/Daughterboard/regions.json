@@ -1,0 +1,93 @@
+{
+  "board": "Daughterboard",
+  "copper": "saved fills",
+  "pcb_sha256": "cda249af89f96f9df14c38d8c8b6cfd079a2464aa87bad8be384f7eaf9b09cae",
+  "underside": "mirrored around crop center",
+  "views": {
+    "S1-input-feedback": {
+      "editor_box_mm": [
+        53.076,
+        34.825,
+        67.056,
+        54.775
+      ],
+      "selection": [
+        "D11",
+        "U11",
+        "R103",
+        "C103",
+        "C104"
+      ]
+    },
+    "S2-input-feedback": {
+      "editor_box_mm": [
+        62.146,
+        34.825,
+        76.056,
+        54.775
+      ],
+      "selection": [
+        "D21",
+        "U21",
+        "R203",
+        "C203",
+        "C204"
+      ]
+    },
+    "S3-input-feedback": {
+      "editor_box_mm": [
+        73.076,
+        34.825,
+        87.056,
+        54.775
+      ],
+      "selection": [
+        "D31",
+        "U31",
+        "R303",
+        "C303",
+        "C304"
+      ]
+    },
+    "S4-input-feedback": {
+      "editor_box_mm": [
+        82.146,
+        34.825,
+        96.056,
+        54.775
+      ],
+      "selection": [
+        "D41",
+        "U41",
+        "R403",
+        "C403",
+        "C404"
+      ]
+    },
+    "calibration": {
+      "editor_box_mm": [
+        53.146,
+        35.522,
+        88.156,
+        42.972
+      ],
+      "selection": [
+        "C104",
+        "C204",
+        "C304",
+        "C404"
+      ]
+    },
+    "joint": {
+      "editor_box_mm": [
+        59.575,
+        56.325,
+        90.425,
+        74.975
+      ],
+      "selection": [
+        "J1"
+      ]
+    }
+  }
+}

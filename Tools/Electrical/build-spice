@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+cd "$EE_RUNTIME"
+archive=ngspice-46.tar.gz
+test -f "$archive" || curl -fLsS --retry 2 https://distfiles.macports.org/ngspice/ngspice-46.tar.gz -o "$archive.part"
+test -f "$archive" || mv "$archive.part" "$archive"
+echo "a0d1699af1940b06649276dcd6ff5a566c8c0cad01b2f7b5e99dedbb4d64c19b  $archive" | shasum -a 256 -c -
+prefix="$EE_RUNTIME/spice"
+if [ -x "$prefix/bin/ngspice" ] && [ -f "$prefix/build-prefix" ] && [ "$(cat "$prefix/build-prefix")" = "$prefix" ]; then exit 0; fi
+test -d ngspice-46 || tar -xzf "$archive"
+cd ngspice-46
+./configure --prefix="$prefix" --without-x --without-readline --disable-openmp --disable-xspice
+# Darwin libtool drops the quotes when returning to a directory containing spaces.
+sed -i '' -e 's/cd \$darwin_orig_dir$/cd "$darwin_orig_dir"/' -e 's/^max_cmd_len=$/max_cmd_len=65536/' libtool
+make -j6
+mkdir -p "$prefix/bin" "$prefix/share/ngspice/scripts"
+cp src/ngspice "$prefix/bin/ngspice.next"
+cp src/spinit "$prefix/share/ngspice/scripts/" 2>/dev/null || cp src/include/ngspice/spinit "$prefix/share/ngspice/scripts/"
+cp COPYING "$prefix/COPYING"
+mv "$prefix/bin/ngspice.next" "$prefix/bin/ngspice"
+printf '%s\n' "$prefix" > "$prefix/build-prefix"

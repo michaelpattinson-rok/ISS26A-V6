@@ -1,0 +1,13 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212017-review-b70ae9/checkpoint/Tools/receiver_noise.py']
+FDS100, 10 us, 24 pF
+  Detector pulse 2.061 to 2.406 mV peak
+  Feedback 0.723, return 0.000, amplifier voltage 0.097, current 0.101 mV RMS
+  0 nA: 0.736 mV RMS, worst phase peak/RMS 2.80, known-time matched SNR 3.83 to 4.47
+  1 nA: 0.863 mV RMS, worst phase peak/RMS 2.39, known-time matched SNR 3.29 to 3.86
+  20 nA: 2.147 mV RMS, worst phase peak/RMS 0.96, known-time matched SNR 1.35 to 1.60
+FDS1010, 22 us, 375 pF, return 3 MOhm
+  Detector pulse 1.821 to 2.024 mV peak
+  Feedback 0.688, return 1.711, amplifier voltage 0.812, current 0.096 mV RMS
+  0 nA: 2.017 mV RMS, worst phase peak/RMS 0.90, known-time matched SNR 1.10 to 1.18
+  10 nA: 2.404 mV RMS, worst phase peak/RMS 0.76, known-time matched SNR 0.95 to 1.03
+  600 nA: 10.324 mV RMS, worst phase peak/RMS 0.18, known-time matched SNR 0.26 to 0.30

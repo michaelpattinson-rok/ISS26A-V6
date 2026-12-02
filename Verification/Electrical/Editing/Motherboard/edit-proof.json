@@ -1,0 +1,13 @@
+{
+  "after": {
+    "Motherboard.kicad_pcb": "47ceb7b9d245c88263cffc1c558c8df657d040a14cec339d38a35659fa17aa02",
+    "Motherboard.kicad_sch": "989bf52342082c6c4d49cafcb0299f1e3705a3c12399fcaf0c8e518cb7beec36"
+  },
+  "before": {
+    "Motherboard.kicad_pcb": "0cbc3d4008049a470b742fa4eb869eb8fd97623fd3e8ca7c784e79bf84e2f1a8",
+    "Motherboard.kicad_sch": "96cb46f73c05a1eb7adb2d4f411c81c8698817d3f1ef0495f01908f1f1d2ca8c"
+  },
+  "fault": "Removed one routed segment on a discarded copy. DRC detected unconnected copper.",
+  "parts": 238,
+  "pin_groups": 164
+}

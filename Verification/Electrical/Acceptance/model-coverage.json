@@ -1,0 +1,80 @@
+{
+  "Daughterboard": {
+    "assigned_model_paths": {
+      "missing": {},
+      "status": "passed"
+    },
+    "complete_assembly": {
+      "no_model_assigned": [
+        "M2",
+        "D41",
+        "J1",
+        "M1",
+        "D21",
+        "M4",
+        "D31",
+        "M3",
+        "D11"
+      ],
+      "status": "unsupported"
+    }
+  },
+  "Motherboard": {
+    "assigned_model_paths": {
+      "missing": {
+        "F1": [
+          "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Littelfuse-NANO2-451_453.step"
+        ],
+        "J4": [
+          "${KICAD10_3DMODEL_DIR}/Connector_Card.3dshapes/microSD_HC_Molex_47219-2001.step"
+        ],
+        "U1": [
+          "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+        ],
+        "U2": [
+          "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+        ],
+        "U3": [
+          "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+        ],
+        "U4": [
+          "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+        ],
+        "U43": [
+          "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DRB0008A.step"
+        ],
+        "U44": [
+          "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DRB0008A.step"
+        ],
+        "U5": [
+          "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+        ],
+        "U6": [
+          "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/TQFP-32_5x5mm_P0.5mm.step"
+        ]
+      },
+      "status": "blocked"
+    },
+    "complete_assembly": {
+      "no_model_assigned": [
+        "U41",
+        "H1",
+        "H3",
+        "H8",
+        "D12",
+        "Y1",
+        "H5",
+        "D13",
+        "H4",
+        "H6",
+        "D14",
+        "J2",
+        "H7",
+        "J1",
+        "H2",
+        "D11"
+      ],
+      "status": "unsupported"
+    }
+  }
+}

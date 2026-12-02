@@ -1,0 +1,16 @@
+{
+  "Daughterboard": {
+    "command": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Applications/pcbnew.app/Contents/MacOS/pcbnew /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-211054-open-bea06f/checkpoint/Daughterboard/Daughterboard.kicad_pcb",
+    "config": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-211054-open-bea06f/Daughterboard/editor-config",
+    "opened_sha256": "72099226345e840b103ba05bab16e97020c9b585de3af0821f6550bca896841b",
+    "pid": 36972,
+    "version": "10.0.8"
+  },
+  "Motherboard": {
+    "command": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Applications/eeschema.app/Contents/MacOS/eeschema /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-211049-open-210578/checkpoint/Motherboard/Motherboard.kicad_sch",
+    "config": "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-211049-open-210578/Motherboard/editor-config",
+    "opened_sha256": "989bf52342082c6c4d49cafcb0299f1e3705a3c12399fcaf0c8e518cb7beec36",
+    "pid": 36958,
+    "version": "10.0.8"
+  }
+}

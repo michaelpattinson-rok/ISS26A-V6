@@ -1,0 +1,2 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3', '-B', '-c', 'import pcbnew;print(pcbnew.GetBuildVersion())']
+10.0.8

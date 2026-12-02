@@ -1,0 +1,28 @@
+upper nominal lower nominal differential input follows VMID True shared mV [0.07425543 0.83940867] full mV [0.86587459 2.54037576] modeled same-family rho [0.00735439 0.10918198] upper-to-lower rho 0.026633397190335917 known arrival SNR [(np.float64(3.225932086287082), np.float64(3.7730509185502994)), (np.float64(0.8638479263037113), np.float64(0.9349567674978927))]
+upper nominal known phase 5 sigma efficiency 0.5 0.0707346307150791
+upper nominal known phase 5 sigma efficiency 2.5 1.0
+upper nominal worst 95% charge at 6 sigma 1.1849061639345282
+lower nominal known phase 5 sigma efficiency 0.5 2.0747253712829327e-05
+lower nominal known phase 5 sigma efficiency 2.5 0.3094150165167241
+lower nominal worst 95% charge at 6 sigma 4.424883937421004
+upper nominal lower nominal lower shift frames 0 score rho paired phases 0.045411479860874474 0.04728716031715493 conditional lower fC under 5sigma noise only upper selection 0.13100554033706593 0.1364945372919831
+upper nominal lower nominal lower shift frames 1 score rho paired phases -0.006747743259220714 0.004541544696509868 conditional lower fC under 5sigma noise only upper selection -0.018763066169300454 0.01358958859670707
+upper nominal lower nominal lower shift frames 2 score rho paired phases -0.018498951009265283 -0.00708629576120778 conditional lower fC under 5sigma noise only upper selection -0.05537537421544237 -0.019693078341498856
+upper nominal lower nominal lower shift frames 4 score rho paired phases -0.0058233415318351784 -0.0017450401183751276 conditional lower fC under 5sigma noise only upper selection -0.01743924946542374 -0.004847011468053799
+upper nominal lower nominal lower shift frames 8 score rho paired phases -0.0005054608131948868 -6.349300639866745e-05 conditional lower fC under 5sigma noise only upper selection -0.0015142734374039475 -0.0001763479024784185
+upper nominal lower nominal lower shift frames 16 score rho paired phases -6.141964486356582e-06 -9.759411282222207e-07 conditional lower fC under 5sigma noise only upper selection -1.838953752509187e-05 -2.7106161869824756e-06
+upper nominal lower nominal lower shift frames 32 score rho paired phases 0.0001280695375856456 0.00044984854568477924 conditional lower fC under 5sigma noise only upper selection 0.00037687548413900556 0.001325946885714903
+upper warm lower warm differential input follows VMID True shared mV [0.13750518 1.61725005] full mV [ 2.16514456 10.20311148] modeled same-family rho [0.00403334 0.02512402] upper-to-lower rho 0.009485622657983738 known arrival SNR [(np.float64(1.3091186836151176), np.float64(1.5493107768714494)), (np.float64(0.23468784800322126), np.float64(0.26658426874353136))]
+upper warm known phase 5 sigma efficiency 0.5 0.0001877631458361776
+upper warm known phase 5 sigma efficiency 2.5 0.9764197709387686
+upper warm worst 95% charge at 6 sigma 2.9198474220229933
+lower warm known phase 5 sigma efficiency 0.5 1.022972225062612e-06
+lower warm known phase 5 sigma efficiency 2.5 9.209582962452532e-05
+lower warm worst 95% charge at 6 sigma 16.2872805132342
+upper warm lower warm lower shift frames 0 score rho paired phases 0.021589308845601517 0.023751728613301482 conditional lower fC under 5sigma noise only upper selection 0.23012250142698285 0.24195603948305028
+upper warm lower warm lower shift frames 1 score rho paired phases -0.007728121513030595 -0.00047301897037750867 conditional lower fC under 5sigma noise only upper selection -0.0755895634562177 -0.005196378034055161
+upper warm lower warm lower shift frames 2 score rho paired phases -0.009359179088922759 -0.0012574068147032716 conditional lower fC under 5sigma noise only upper selection -0.10285278873948328 -0.012280441180560644
+upper warm lower warm lower shift frames 4 score rho paired phases -0.00291006406114839 0.0003747666734728691 conditional lower fC under 5sigma noise only upper selection -0.03201027121148549 0.003656609960008957
+upper warm lower warm lower shift frames 8 score rho paired phases -0.0003507197119611925 0.00010975839813253428 conditional lower fC under 5sigma noise only upper selection -0.0038578645910157415 0.001070916066487188
+upper warm lower warm lower shift frames 16 score rho paired phases -6.1580469141952046e-06 1.6453223164189857e-06 conditional lower fC under 5sigma noise only upper selection -6.773759880002456e-05 1.6053460447512865e-05
+upper warm lower warm lower shift frames 32 score rho paired phases 2.4927452024768456e-05 0.00017485044674674284 conditional lower fC under 5sigma noise only upper selection 0.000267798058744654 0.0018846917262509463

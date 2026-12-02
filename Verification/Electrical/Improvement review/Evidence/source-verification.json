@@ -1,0 +1,23 @@
+{
+  "primary_inputs": 59,
+  "changed_paths": [],
+  "independent_evidence_sha256": {
+    "Everything.md": "49c74df71b89569b9c9fd4056d6164e2b96f445fef8fc18b79f1076af2f77664",
+    "Firmware/replay.py": "bc5dcf59fe4fc440d18609801fe4b53fab5789017208b8b117601a257a6c266c",
+    "Firmware/Data replay.md": "4d51c228048b2afa37c5b3cb41019e5fae79b668968b8b491037518b0f443a27",
+    "Mechanical/Rev 3/Fit record.md": "a014c90a779559f881a756c556cf10b4a9b371a78f541dc46ab6db44c3732c0b",
+    "Mechanical/Rev 3/Evidence/Results.json": "60158994551178ca36ab36dd5fe5f0eccd5ba79e3ea1fa140c659d39587eccdc",
+    "Motherboard/Layout.md": "0802425de5efbe6ca698de44604dbff258d50296fb792bfe007f08b791fbfdbc",
+    "Motherboard/Analog.md": "6ccb3ae68306d316408cfca7a53be57d504691d86913409010eb353ba5396c78",
+    "Verification/Factory review/Supplier review.md": "803f333262a9b5d9b56282880214a2f906e836d697ce5246eef56dc230daa1b9",
+    "Firmware/MicroLab/Provider Example/Microlab-Template.ino": "64c312451bb9a424b27594406fc75b1bcfff72d4c7ee5e5459a6986eff54672a",
+    "Verification/Session swarm/01 Detector connectivity.md": "58cb81845656edf313375ea2adcb1c745b96903fb505bb04d476b528bb5a905d",
+    "Verification/Session swarm/02 Fabrication artwork.md": "a9d200d1598fd1593c9e39d1a9793ec9c3913e883396cd657435b91ef9b1bad1",
+    "Verification/Session swarm/03 Detector noise and sensitivity.md": "e90a97c83a8999d69919fce42c37563be5d6e0360642e1c09b00b2547c32432a",
+    "Verification/Session swarm/04 Power and protection.md": "3190db45b89e18308920489723c5fbba6c776952cf757db20f2bfd0620a00894",
+    "Verification/Session swarm/05 ADC and MicroLab timing.md": "a44557d019e5390fdd76514cf6a930266c48c3ef515d98a37847125479fc3514",
+    "Verification/Session swarm/06 Storage and data recovery.md": "fb133104ad9a520ed4e493b4881ccadebe4ced0c2a239494a533d62f26ff8cfc",
+    "Verification/Session swarm/07 Mechanical fit and assembly.md": "63ad49402a9e1df9138e08b42d463e94b1d84dd9fc672874091c7fb5884865a1",
+    "Verification/Session swarm/08 Build and solder inspection.md": "01f10b37dd17be51698e2d7b9781fc33e2e1a9bd6d004678e42f920021904a50"
+  }
+}

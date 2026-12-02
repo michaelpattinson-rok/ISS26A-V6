@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>@BOARD@ component locator</title>
+<style>
+body{font:16px/1.45 system-ui;color:#173942;max-width:76rem;margin:2rem auto;padding:0 1rem}
+h1{margin-bottom:.25em}p{margin-top:.25em}svg{width:100%;max-height:34vh;background:#f3f6f6}
+rect{stroke:#346974;stroke-width:.12;fill:#bedddc;fill-opacity:.6;cursor:pointer}
+rect.back{fill:#c2bfdb;stroke:#72628a}rect.active{fill:#ecac51;fill-opacity:1;stroke:#833c00;stroke-width:.25}
+table{border-collapse:collapse;width:100%;margin-top:1rem}td,th{text-align:left;padding:.3rem .45rem;border-bottom:1px solid #e1e7e7}
+tr.selected{background:#ffefcf}td:last-child{overflow-wrap:anywhere}
+@media(max-width:600px){table{table-layout:fixed;font-size:.85rem}th,td{overflow-wrap:anywhere}th:first-child{width:19%}th:nth-child(2){width:25%}th:nth-child(3){width:12%}}
+input,button{font:inherit}button{cursor:pointer}output{margin-left:.5rem}
+</style>
+<h1>@BOARD@ component locator</h1>
+<p>Footprint extents in KiCad editor coordinates. Teal is front and violet is back. Select a reference to zoom.</p>
+<svg id="map" role="img" aria-label="@BOARD@ footprint locations" viewBox="@BOUNDS@">@PARTS@</svg>
+<p><button id="reset">Whole board</button><output id="status" aria-live="polite"></output></p>
+<label>Find reference, value or net <input id="query" type="search"></label>
+<table><thead><tr><th scope="col" abbr="Reference">Ref</th><th>Value</th><th>Face</th><th>Nets</th></tr></thead><tbody>@ROWS@</tbody></table>
+<script>
+const map=document.querySelector('#map'), statusLine=document.querySelector('#status');
+const rows=[...document.querySelectorAll('tbody tr')], shapes=[...map.querySelectorAll('rect')];
+function choose(ref) {
+  for(const row of rows) row.classList.toggle('selected',row.querySelector('button').dataset.ref===ref);
+  for(const node of shapes) node.classList.toggle('active',node.dataset.ref===ref);
+  const shape=shapes.find(x=>x.dataset.ref===ref);
+  if(!shape){map.setAttribute('viewBox','@BOUNDS@');statusLine.textContent='';return}
+  const b=shape.getBBox(), pad=Math.max(2,Math.max(b.width,b.height)*.75);
+  map.setAttribute('viewBox',[b.x-pad,b.y-pad,b.width+2*pad,b.height+2*pad].join(' '));
+  statusLine.textContent='@BOARD@ '+ref+' · '+shape.getAttribute('class').split(' ')[0];
+}
+document.addEventListener('click',event=>{
+  const target=event.target.closest('[data-ref]');
+  if(target)choose(target.dataset.ref);
+});
+document.querySelector('#reset').onclick=()=>choose(null);
+document.querySelector('#query').oninput=event=>{
+  const query=event.target.value.toLowerCase().trim();
+  for(const row of rows)row.hidden=!row.textContent.toLowerCase().includes(query);
+};
+</script></html>

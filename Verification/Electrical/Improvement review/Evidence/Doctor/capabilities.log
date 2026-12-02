@@ -1,0 +1,236 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'sch', 'erc', '--help']
+Usage: sch erc [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--format VAR] [--units VAR] [--severity-all] [--severity-error] [--severity-warning] [--severity-exclusions] [--exit-code-violations] INPUT_FILE
+
+Runs the Electrical Rules Check (ERC) on the schematic and creates a report
+
+Positional arguments:
+  INPUT_FILE              Input file 
+
+Optional arguments:
+  -h, --help              Shows help message and exits 
+  -o, --output            Output file [nargs=0..1] [default: ""]
+  -D, --define-var        Overrides or adds project variables, can be used multiple times to declare multiple variables.
+                          Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]
+  --format                Output file format, options: json, report [nargs=0..1] [default: "report"]
+  --units                 Report units; valid options: in, mm, mils [nargs=0..1] [default: "mm"]
+  --severity-all          Report all ERC violations, this is equivalent to including all the other severity arguments 
+  --severity-error        Report all ERC error level violations, this can be combined with the other severity arguments 
+  --severity-warning      Report all ERC warning level violations, this can be combined with the other severity arguments 
+  --severity-exclusions   Report all excluded ERC violations, this can be combined with the other severity arguments 
+  --exit-code-violations  Return a nonzero exit code if ERC violations exist 
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'drc', '--help']
+Usage: pcb drc [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--format FORMAT] [--all-track-errors] [--schematic-parity] [--units UNITS] [--severity-all] [--severity-error] [--severity-warning] [--severity-exclusions] [--exit-code-violations] [--refill-zones] [--save-board] INPUT_FILE
+
+Runs the Design Rules Check (DRC) on the PCB and creates a report
+
+Positional arguments:
+  INPUT_FILE              Input file 
+
+Optional arguments:
+  -h, --help              Shows help message and exits 
+  -o, --output            Output file [nargs=0..1] [default: ""]
+  -D, --define-var        Overrides or adds project variables, can be used multiple times to declare multiple variables.
+                          Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]
+  --format                Output file format, options: json, report [nargs=0..1] [default: "report"]
+  --all-track-errors      Report all errors for each track 
+  --schematic-parity      Test for parity between PCB and schematic 
+  --units                 Report units; valid options: in, mm, mils [nargs=0..1] [default: "mm"]
+  --severity-all          Report all DRC violations, this is equivalent to including all the other severity arguments 
+  --severity-error        Report all DRC error level violations, this can be combined with the other severity arguments 
+  --severity-warning      Report all DRC warning level violations, this can be combined with the other severity arguments 
+  --severity-exclusions   Report all excluded DRC violations, this can be combined with the other severity arguments 
+  --exit-code-violations  Return a nonzero exit code if DRC violations exist 
+  --refill-zones          Refill zones before running DRC 
+  --save-board            Save the board after DRC, must be used with --refill-zones 
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'sch', 'export', 'svg', '--help']
+Usage: export svg [--help] [--output OUTPUT_DIR] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--no-background-color] [--pages PAGE_LIST] INPUT_FILE
+
+Export SVG
+
+Positional arguments:
+  INPUT_FILE                   Input file 
+
+Optional arguments:
+  -h, --help                   Shows help message and exits 
+  -o, --output                 Output directory [nargs=0..1] [default: ""]
+  --drawing-sheet              Path to drawing sheet, this overrides any existing project defined sheet when used [nargs=0..1] [default: ""]
+  -D, --define-var             Overrides or adds project variables, can be used multiple times to declare multiple variables.
+                               Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]
+  --variant                    The variant name(s) to output, can be used multiple times to specify multiple variants.
+                               When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.
+                               When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]
+  -t, --theme                  Color theme to use (will default to schematic settings) [nargs=0..1] [default: ""]
+  -b, --black-and-white        Black and white only 
+  -e, --exclude-drawing-sheet  No drawing sheet 
+  --default-font               Default font name [nargs=0..1] [default: ""]
+  --draw-hop-over              Draw hop over at wire crossings 
+  -n, --no-background-color    Avoid setting a background color (regardless of theme) 
+  --pages                      List of page numbers separated by comma to print, blank or unspecified is equivalent to all pages [nargs=0..1] [default: ""]
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'svg', '--help']
+Usage: export svg [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--subtract-soldermask] [--mirror] [--theme THEME_NAME] [--negative] [--black-and-white] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--page-size-mode MODE] [--fit-page-to-board] [--exclude-drawing-sheet] [--drill-shape-opt SHAPE_OPTION] [--mode-single] [--mode-multi] [--scale SCALE] [--check-zones] [--variant VAR]... INPUT_FILE
+
+Generate SVG outputs of a given layer list
+
+Positional arguments:
+  INPUT_FILE                                       Input file 
+
+Optional arguments:
+  -h, --help                                       Shows help message and exits 
+  -o, --output                                     Output directory [nargs=0..1] [default: ""]
+  -l, --layers                                     Comma separated list of untranslated layer names to include such as F.Cu,B.Cu [nargs=0..1] [default: ""]
+  --cl, --common-layers                            Layers to include on each plot, comma separated list of untranslated layer names to include such as F.Cu,B.Cu [nargs=0..1] [default: ""]
+  --drawing-sheet                                  Path to drawing sheet, this overrides any existing project defined sheet when used [nargs=0..1] [default: ""]
+  -D, --define-var                                 Overrides or adds project variables, can be used multiple times to declare multiple variables.
+                                                   Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]
+  --subtract-soldermask                            Subtract soldermask from silkscreen 
+  -m, --mirror                                     Mirror the board (useful for trying to show bottom layers) 
+  -t, --theme                                      Color theme to use (will default to PCB editor settings) [nargs=0..1] [default: ""]
+  -n, --negative                                   Plot as negative (useful for directly etching from the export) 
+  --black-and-white                                Black and white only 
+  --sp, --sketch-pads-on-fab-layers                Draw pad outlines and their numbers on front and back fab layers 
+  --hdnp, --hide-DNP-footprints-on-fab-layers      Don't plot text & graphics of DNP footprints on fab layers 
+  --sdnp, --sketch-DNP-footprints-on-fab-layers    Plot graphics of DNP footprints in sketch mode on fab layers 
+  --cdnp, --crossout-DNP-footprints-on-fab-layers  Plot an 'X' over the courtyard of DNP footprints on fab layers, and strikeout their reference designators 
+  --page-size-mode                                 Set page sizing mode (0 = page with frame and title block, 1 = current page size, 2 = board area only) [nargs=0..1] [default: 0]
+  --fit-page-to-board                              Fit the page to the board 
+  --exclude-drawing-sheet                          No drawing sheet 
+  --drill-shape-opt                                Set pad/via drill shape option (0 = no shape, 1 = small shape, 2 = actual shape) [nargs=0..1] [default: 2]
+  --mode-single                                    Generates a single file with the output arg path acting as the complete directory and filename path. COMMON_LAYER_LIST does not function in this mode. Instead LAYER_LIST controls all layers plotted. 
+  --mode-multi                                     Generates one or more files with behavior similar to the KiCad GUI plotting. The given output path specifies a directory in which files may be output. 
+  --scale                                          Scale for the PCB, not for the border and title. Use 0 for autoscale [nargs=0..1] [default: 1]
+  --check-zones                                    Check and refill zones if required 
+  --variant                                        The variant name(s) to output, can be used multiple times to specify multiple variants.
+                                                   When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.
+                                                   When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'render', '--help']
+Usage: pcb render [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--variant VAR]... [--width WIDTH] [--height HEIGHT] [--side SIDE] [--background BG] [--quality QUALITY] [--preset PRESET] [--use-board-stackup-colors] [--floor] [--perspective] [--zoom ZOOM] [--pan VECTOR] [--pivot PIVOT] [--rotate ANGLES] [--light-top COLOR] [--light-bottom COLOR] [--light-side COLOR] [--light-camera COLOR] [--light-side-elevation ANGLE] INPUT_FILE
+
+Renders the PCB in 3D view to PNG or JPEG image
+
+Positional arguments:
+  INPUT_FILE                  Input file 
+
+Optional arguments:
+  -h, --help                  Shows help message and exits 
+  -o, --output                Output file [nargs=0..1] [default: ""]
+  -D, --define-var            Overrides or adds project variables, can be used multiple times to declare multiple variables.
+                              Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]
+  --variant                   The variant name(s) to output, can be used multiple times to specify multiple variants.
+                              When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.
+                              When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]
+  -w, --width                 Image width [nargs=0..1] [default: 1600]
+  -h, --height                Image height [nargs=0..1] [default: 900]
+  --side                      Render from side. Options: top, bottom, left, right, front, back [nargs=0..1] [default: "top"]
+  --background                Image background. Options: default, transparent, opaque. Default: transparent for PNG, opaque for JPEG [nargs=0..1] [default: ""]
+  --quality                   Render quality. Options: basic, high, user, job_settings [nargs=0..1] [default: "basic"]
+  --preset                    Appearance preset. Options: follow_pcb_editor, follow_plot_settings, or user-defined preset name [nargs=0..1] [default: "follow_plot_settings"]
+  --use-board-stackup-colors  Use colors defined in the board stackup instead of those in the preset 
+  --floor                     Enables floor, shadows and post-processing, even if disabled in quality setting 
+  --perspective               Use perspective projection instead of orthogonal 
+  --zoom                      Camera zoom [nargs=0..1] [default: 1]
+  --pan                       Pan camera, format 'X,Y,Z' e.g.: '3,0,0' [nargs=0..1] [default: ""]
+  --pivot                     Set pivot point relative to the board center in centimeters, format 'X,Y,Z' e.g.: '-10,2,0' [nargs=0..1] [default: ""]
+  --rotate                    Rotate board, format 'X,Y,Z' e.g.: '-45,0,45' for isometric view [nargs=0..1] [default: ""]
+  --light-top                 Top light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: ""]
+  --light-bottom              Bottom light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: ""]
+  --light-side                Side lights intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: ""]
+  --light-camera              Camera light intensity, format 'R,G,B' or a single number, range: 0-1 [nargs=0..1] [default: ""]
+  --light-side-elevation      Side lights elevation angle in degrees, range: 0-90 [nargs=0..1] [default: 60]
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'gerbers', '--help']
+Usage: export gerbers [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--exclude-refdes] [--exclude-value] [--include-border-title] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--no-x2] [--no-netlist] [--subtract-soldermask] [--disable-aperture-macros] [--use-drill-file-origin] [--precision PRECISION] [--no-protel-ext] [--check-zones] [--variant VAR]... [--board-plot-params] INPUT_FILE
+
+Plot multiple Gerbers for a PCB, including the ability to use stored board plot settings
+
+Positional arguments:
+  INPUT_FILE                                       Input file 
+
+Optional arguments:
+  -h, --help                                       Shows help message and exits 
+  -o, --output                                     Output directory [nargs=0..1] [default: ""]
+  -l, --layers                                     Comma separated list of untranslated layer names to include such as F.Cu,B.Cu [nargs=0..1] [default: ""]
+  --cl, --common-layers                            Layers to include on each plot, comma separated list of untranslated layer names to include such as F.Cu,B.Cu [nargs=0..1] [default: ""]
+  --drawing-sheet                                  Path to drawing sheet, this overrides any existing project defined sheet when used [nargs=0..1] [default: ""]
+  -D, --define-var                                 Overrides or adds project variables, can be used multiple times to declare multiple variables.
+                                                   Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]
+  --erd, --exclude-refdes                          Exclude the reference designator text 
+  --ev, --exclude-value                            Exclude the value text 
+  --ibt, --include-border-title                    Include the border and title block 
+  --sp, --sketch-pads-on-fab-layers                Draw pad outlines and their numbers on front and back fab layers 
+  --hdnp, --hide-DNP-footprints-on-fab-layers      Don't plot text & graphics of DNP footprints on fab layers 
+  --sdnp, --sketch-DNP-footprints-on-fab-layers    Plot graphics of DNP footprints in sketch mode on fab layers 
+  --cdnp, --crossout-DNP-footprints-on-fab-layers  Plot an 'X' over the courtyard of DNP footprints on fab layers, and strikeout their reference designators 
+  --no-x2                                          Do not use the extended X2 format 
+  --no-netlist                                     Do not generate netlist attributes 
+  --subtract-soldermask                            Subtract soldermask from silkscreen 
+  --disable-aperture-macros                        Disable aperture macros 
+  --use-drill-file-origin                          Use drill/place file origin 
+  --precision                                      Precision of Gerber coordinates, valid options: 5 or 6 [nargs=0..1] [default: 6]
+  --no-protel-ext                                  Use KiCad Gerber file extension 
+  --check-zones                                    Check and refill zones if required 
+  --variant                                        The variant name(s) to output, can be used multiple times to specify multiple variants.
+                                                   When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.
+                                                   When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]
+  --board-plot-params                              Use the Gerber plot settings already configured in the board file 
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'drill', '--help']
+Usage: export drill [--help] [--output OUTPUT_DIR] [--format FORMAT] [--drill-origin DRILL_ORIGIN] [--excellon-zeros-format ZEROS_FORMAT] [--excellon-oval-format OVAL_FORMAT] [--excellon-units UNITS] [--excellon-mirror-y] [--excellon-min-header] [--excellon-separate-th] [--generate-map] [--generate-report] [--report-path REPORT_FILE] [--generate-tenting] [--map-format MAP_FORMAT] [--gerber-precision VAR] INPUT_FILE
+
+Generate Drill Files
+
+Positional arguments:
+  INPUT_FILE               Input file 
+
+Optional arguments:
+  -h, --help               Shows help message and exits 
+  -o, --output             Output directory [nargs=0..1] [default: ""]
+  --format                 Valid options excellon, gerber. [nargs=0..1] [default: "excellon"]
+  --drill-origin           Valid options are: absolute, plot [nargs=0..1] [default: "absolute"]
+  --excellon-zeros-format  Valid options are: decimal, suppressleading, suppresstrailing, keep. [nargs=0..1] [default: "decimal"]
+  --excellon-oval-format   Valid options are: route, alternate. [nargs=0..1] [default: "alternate"]
+  -u, --excellon-units     Output units, valid options: in, mm [nargs=0..1] [default: "mm"]
+  --excellon-mirror-y      Mirror Y axis 
+  --excellon-min-header    Minimal header 
+  --excellon-separate-th   Generate independent files for NPTH and PTH holes 
+  --generate-map           Generate map / summary of drill hits 
+  --generate-report        Generate report of drill hits 
+  --report-path            Report output file path [nargs=0..1] [default: ""]
+  --generate-tenting       Generate a file specifically for tenting 
+  --map-format             Valid options: pdf, gerberx2, ps, dxf, svg [nargs=0..1] [default: "pdf"]
+  --gerber-precision       Precision of Gerber coordinates (5 or 6) [nargs=0..1] [default: 6]
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'sch', 'export', 'netlist', '--help']
+Usage: export netlist [--help] [--output OUTPUT_FILE] [--variant VAR]... [--format FORMAT] INPUT_FILE
+
+Export a netlist
+
+Positional arguments:
+  INPUT_FILE    Input file 
+
+Optional arguments:
+  -h, --help    Shows help message and exits 
+  -o, --output  Output file [nargs=0..1] [default: ""]
+  --variant     The variant name(s) to output, can be used multiple times to specify multiple variants.
+                When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.
+                When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]
+  --format      Netlist output format, valid options: kicadsexpr, kicadxml, cadstar, orcadpcb2, spice, spicemodel, pads, allegro [nargs=0..1] [default: "kicadsexpr"]
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'pcb', 'export', 'pos', '--help']
+Usage: export pos [--help] [--output OUTPUT_FILE] [--side VAR] [--format FORMAT] [--units UNITS] [--bottom-negate-x] [--use-drill-file-origin] [--smd-only] [--exclude-fp-th] [--exclude-dnp] [--gerber-board-edge] [--variant VAR]... INPUT_FILE
+
+Generate Position File
+
+Positional arguments:
+  INPUT_FILE               Input file 
+
+Optional arguments:
+  -h, --help               Shows help message and exits 
+  -o, --output             Output file [nargs=0..1] [default: ""]
+  --side                   Valid options: front, back, both. Gerber format only supports "front" or "back". [nargs=0..1] [default: "both"]
+  --format                 Valid options: ascii, csv, gerber [nargs=0..1] [default: "ascii"]
+  --units                  Output units; ascii or csv format only; valid options: in, mm [nargs=0..1] [default: "in"]
+  --bottom-negate-x        Use negative X coordinates for footprints on bottom layer (ascii or csv formats only) 
+  --use-drill-file-origin  Use drill/place file origin (ascii or csv only) 
+  --smd-only               Include only SMD footprints (ascii or csv only) 
+  --exclude-fp-th          Exclude all footprints with through-hole pads (ascii or csv only) 
+  --exclude-dnp            Exclude all footprints with the Do Not Populate flag set 
+  --gerber-board-edge      Include board edge layer (Gerber only) 
+  --variant                The variant name(s) to output, can be used multiple times to specify multiple variants.
+                           When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.
+                           When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]

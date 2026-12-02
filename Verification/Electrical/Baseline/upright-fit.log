@@ -1,0 +1,11 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212017-review-b70ae9/checkpoint/Daughterboard/check_layout.py', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3']
+Station 1 anode land to amplifier input 4.495 mm
+Station 2 anode land to amplifier input 4.610 mm
+Station 3 anode land to amplifier input 4.495 mm
+Station 4 anode land to amplifier input 4.610 mm
+29 packages clear the swept mesh. Minimum envelope reserve 0.500 mm at C103.
+Minimum body plus solder reserve 1.100 mm at U11, U21, U31, U41.
+Feedback and isolation resistor bodies have at least 1.900 mm reserve (R103).
+Minimum same face rectangular courtyard spacing 0.600 mm.
+Four mounts, twelve detector drills, 18 single face lands and C105 probe identities checked.
+Eight guard pours and the reference planes beneath the four output trunks checked.

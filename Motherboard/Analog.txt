@@ -1,0 +1,50 @@
+ISS26A V6  /  RECEIVER REFERENCE
+
+UPPER AND LOWER PATHS
+Upper FDS100: upright OPA365 → seam → C70 to C73 (1 µF) → 10 µs shaper.
+The 49.8 Hz coupling corner rejects DC. Measure the upright output before
+the coupling capacitor to see lost headroom. At 20 nA leakage the ideal
+1.58 V baseline falls to 1.18 V.
+
+Lower FDS1010: pad 1 → 3 MΩ return and 10 nF series coupling → OPA365 →
+22 µs shaper. At 600 nA the return and 10 kΩ cathode filter drop about
+1.81 V, leaving about 3.19 V reverse bias from a nominal 5 V supply.
+At each OPA365 the 20 MΩ / 2.2 pF feedback gives 44 µs nominal decay.
+Keep the feedback local. The 33 Ω output isolator lies outside its loop.
+
+SHAPERS AND CONVERTER
+OPA2320 shaper gain between corners      −31.32 V/V including isolation
+Shaping feedback                        100 kΩ / 100 pF upper, 220 pF lower
+Balanced ADC divider each leg           1 kΩ and 2 kΩ; 667 Ω equivalent
+Differential capacitor                  1 nF; nominal 119 kHz pole
+Analog rail / buffered VMID             3.16 V / 1.58 V
+ADC reference / shaper-limited swing    ±1.2 V range at gain 1 / ±1.053 V
+U6 clock and acquisition                8.192 MHz, HR mode, OSR 128, 32 kS/s
+U5A buffers VMID. U5B drives the reference sides of all eight dividers.
+C50 is the 100 nF REFIN capacitor for the continuous acquisition setup.
+
+CALIBRATION
+GP9 drives a buffered edge through 100 kΩ / 100 Ω. A nominal 3.16 V step
+yields 3.16 mV at CAL and 6.94 fC through 2.2 pF. Keep CAL low while
+acquiring. Calibrate individual chains and test crosstalk with independent
+injection. Common CAL alone cannot establish channel identity.
+
+SMALL PULSE SENSITIVITY  /  MODEL
+Lower FDS1010, 375 pF, 25 °C, 0.5 fC, 3 MΩ fitted return
+Peak across sample phases                   1.82 to 2.02 mV
+RMS at 0 / 10 / 600 nA leakage              2.02 / 2.40 / 10.32 mV
+Known arrival matched filter SNR at 10 nA   0.95 to 1.03
+Upper FDS100, illustrative 24 pF and 1 nA   2.06 to 2.41 mV; 0.86 mV RMS
+
+The model includes detector shot noise, resistor and first-stage noise,
+shaping and ADC decimation. Detector capacitance varies with reverse bias.
+Measure warm leakage, actual capacitance, baseline drift, clipping, board
+pickup and SD-write interference. Establish efficiency versus charge and
+false triggers per live time before assigning a 0.5 fC threshold. Keep
+signed lower windows at upper trigger times, independently timed quiet
+windows, lower singles, channel calibration, temperature and missing time.
+
+Model and source material in V6:
+  ../Tools/receiver_noise.py            Sampled noise and arrival phase
+  ../Tools/check_receiver_spice.py      Joined transient response
+  ../Mechanical/Detectors/                 Detector manufacturer drawings

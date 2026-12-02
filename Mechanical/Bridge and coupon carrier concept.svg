@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420" role="img" aria-labelledby="title desc">
+  <title id="title">One station viewed from above</title>
+  <desc id="desc">Planning sketch with the tower omitted. At the upper level a single bridge carries the circular flange seat and a fork with a remote screw. At the sample level four short corner fingers stop outside the lower active square. A vertical screw in the side ear locks a removable rail.</desc>
+  <rect width="1060" height="420" fill="#fbfaf6"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#192e35">
+    <text x="32" y="45" font-size="30" font-weight="bold">One station from above</text>
+    <text x="32" y="73" font-size="16">The bridge and carrier are at different heights. Tower omitted for clarity.</text>
+    <path d="M32 92H1028M526 108V390" stroke="#c5d0ce"/>
+    <text x="32" y="126" font-size="21" font-weight="bold">FDS100 bridge</text>
+    <text x="551" y="126" font-size="21" font-weight="bold">Coupon carrier</text>
+
+    <!-- Bridge along X. The two necks meet the annulus, leaving its middle open. -->
+    <g stroke-linejoin="round">
+      <rect x="66" y="191" width="24" height="104" rx="3" fill="#b6c6c9" stroke="#425d63" stroke-width="2"/>
+      <rect x="419" y="191" width="24" height="104" rx="3" fill="#b6c6c9" stroke="#425d63" stroke-width="2"/>
+      <path d="M90 237H210V250H90ZM299 237H419V250H299Z" fill="#aec8cc" stroke="#425d63" stroke-width="2"/>
+      <circle cx="254" cy="243" r="53" fill="#aec8cc" stroke="#425d63" stroke-width="2"/>
+      <circle cx="254" cy="243" r="44" fill="#f6f4ed" stroke="#425d63" stroke-width="2"/>
+      <circle cx="254" cy="243" r="34" fill="#e5e9e4" stroke="#738681" stroke-width="1.5"/>
+      <rect x="236" y="225" width="36" height="36" fill="#5c7874" stroke="#2f4d49" stroke-width="1.5"/>
+      <path d="M244 199Q288 187 300 230L429 230Q442 230 442 243Q442 256 429 256H300Q289 294 251 288" fill="none" stroke="#b06336" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="431" cy="243" r="8" fill="#f9e8d9" stroke="#85471f" stroke-width="2"/>
+      <circle cx="431" cy="243" r="2.4" fill="#85471f"/>
+      <rect x="204" y="193" width="100" height="100" fill="none" stroke="#306da3" stroke-dasharray="5 4" stroke-width="1.8"/>
+    </g>
+    <g font-size="15">
+      <text x="58" y="163">Single narrow span</text>
+      <path d="M144 168V213L162 234" fill="none" stroke="#607479" stroke-width="1.3"/>
+      <text x="314" y="163">Flange fork and lock</text>
+      <path d="M380 169V190L426 223" fill="none" stroke="#9f613c" stroke-width="1.3"/>
+      <text x="69" y="330">FDS100 active square</text>
+      <path d="M217 323L247 264" fill="none" stroke="#607479" stroke-width="1.3"/>
+    </g>
+
+    <!-- Chamfered outline shown schematically. The rail carries the upper pair of fingers. -->
+    <g stroke-linejoin="round">
+      <path d="M713 180H835L847 192V296L835 308H713L701 296V192Z" fill="#f5ead4" stroke="#947a4b" stroke-width="2"/>
+      <rect x="724" y="201.25" width="100" height="100" fill="none" stroke="#306da3" stroke-width="1.8" stroke-dasharray="5 4"/>
+      <path d="M650 162H903V176H650Z" fill="#bfd1c9" stroke="#47655a" stroke-width="2"/>
+      <path d="M663 173L674 167L720 189L710 197ZM879 167L891 174L837 197L828 189Z" fill="#90b1a1" stroke="#47655a" stroke-width="2"/>
+      <rect x="650" y="316" width="244" height="10" rx="2" fill="#b6c6c9" stroke="#425d63" stroke-width="2"/>
+      <path d="M651 316L661 325L721 300L711 291ZM893 316L883 325L827 300L837 291Z" fill="#aec8cc" stroke="#425d63" stroke-width="2"/>
+      <path d="M903 161H919Q933 161 933 170Q933 179 919 179H903Z" fill="#f7e4d4" stroke="#995e38" stroke-width="2"/>
+      <circle cx="919" cy="170" r="5" fill="#fbfaf6" stroke="#85471f" stroke-width="1.8"/>
+      <path d="M582 222H643L705 193M933 197H946V177L929 171" fill="none" stroke="#607479" stroke-width="1.3"/>
+    </g>
+    <g font-size="15">
+      <text x="569" y="217">Corner lip</text>
+      <text x="669" y="154">Removable rail</text>
+      <text x="904" y="218">Vertical</text><text x="904" y="236">lock hole</text>
+      <text x="674" y="344">Two fixed corner pockets</text>
+    </g>
+    <path d="M40 380H74" stroke="#306da3" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="84" y="385" font-size="15">FDS1010 active square projected onto each layer</text>
+    <text x="551" y="385" font-size="15">Upper lips and lower shelves capture the sample vertically.</text>
+    <text x="32" y="408" font-size="12" fill="#54686c">Planning sketch. Seat profile, corner shape and clearance depend on measured parts.</text>
+  </g>
+</svg>

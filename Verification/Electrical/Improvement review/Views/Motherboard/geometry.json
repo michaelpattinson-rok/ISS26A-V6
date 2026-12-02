@@ -1,0 +1,12727 @@
+{
+ "bounds": [
+  99.975,
+  78.075,
+  212.025,
+  121.925
+ ],
+ "parts": {
+  "R53": {
+   "bounds": [
+    197.995,
+    93.405,
+    199.905,
+    94.395
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C26-Pad2)",
+     198.44,
+     93.9
+    ],
+    [
+     "2",
+     "AIN5P",
+     199.46,
+     93.9
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C26-Pad2)",
+     198.44,
+     93.9
+    ],
+    "2": [
+     "AIN5P",
+     199.46,
+     93.9
+    ]
+   }
+  },
+  "C405": {
+   "bounds": [
+    121.725,
+    116.875,
+    126.375,
+    120.125
+   ],
+   "value": "22u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_1210_3225Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     125.525,
+     118.5
+    ],
+    [
+     "2",
+     "GND",
+     122.575,
+     118.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     125.525,
+     118.5
+    ],
+    "2": [
+     "GND",
+     122.575,
+     118.5
+    ]
+   }
+  },
+  "R416": {
+   "bounds": [
+    146.695,
+    94.295,
+    149.705,
+    95.805
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     147.375,
+     95.05
+    ],
+    [
+     "2",
+     "/SD_INHIBIT",
+     149.025,
+     95.05
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     147.375,
+     95.05
+    ],
+    "2": [
+     "/SD_INHIBIT",
+     149.025,
+     95.05
+    ]
+   }
+  },
+  "U41": {
+   "bounds": [
+    107.325,
+    96.675,
+    115.275,
+    101.825
+   ],
+   "value": "AQY410S",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "Panasonic_AQY410S",
+   "pad_instances": [
+    [
+     "1",
+     "/LED_A",
+     108.3,
+     97.98
+    ],
+    [
+     "2",
+     "/LED_K",
+     108.3,
+     100.52
+    ],
+    [
+     "3",
+     "/RTN",
+     114.3,
+     100.52
+    ],
+    [
+     "4",
+     "/SHDN_N",
+     114.3,
+     97.98
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/LED_A",
+     108.3,
+     97.98
+    ],
+    "2": [
+     "/LED_K",
+     108.3,
+     100.52
+    ],
+    "3": [
+     "/RTN",
+     114.3,
+     100.52
+    ],
+    "4": [
+     "/SHDN_N",
+     114.3,
+     97.98
+    ]
+   }
+  },
+  "U40": {
+   "bounds": [
+    109.345,
+    105.195,
+    114.655,
+    111.505
+   ],
+   "value": "TPS26601RHFR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RHF0024A_VQFN-24-1EP_4x5mm_P0.5mm_EP2.65x3.65mm.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "Texas_RHF0024A_VQFN-24-1EP_4x5mm_P0.5mm_EP2.65x3.65mm_ThermalVias",
+   "pad_instances": [
+    [
+     "",
+     "",
+     111.34,
+     107.13
+    ],
+    [
+     "",
+     "",
+     111.34,
+     108.35
+    ],
+    [
+     "",
+     "",
+     111.34,
+     109.57
+    ],
+    [
+     "",
+     "",
+     112.66,
+     107.13
+    ],
+    [
+     "",
+     "",
+     112.66,
+     108.35
+    ],
+    [
+     "",
+     "",
+     112.66,
+     109.57
+    ],
+    [
+     "1",
+     "unconnected-(U40-NC-Pad1)",
+     113.95,
+     109.85
+    ],
+    [
+     "10",
+     "/UV_SET",
+     112.0,
+     105.9
+    ],
+    [
+     "11",
+     "unconnected-(U40-NC-Pad11)",
+     111.5,
+     105.9
+    ],
+    [
+     "12",
+     "/OV_SET",
+     111.0,
+     105.9
+    ],
+    [
+     "13",
+     "unconnected-(U40-MODE-Pad13)",
+     110.05,
+     106.85
+    ],
+    [
+     "14",
+     "/SHDN_N",
+     110.05,
+     107.35
+    ],
+    [
+     "15",
+     "/RTN",
+     110.05,
+     107.85
+    ],
+    [
+     "16",
+     "unconnected-(U40-NC-Pad16)",
+     110.05,
+     108.35
+    ],
+    [
+     "17",
+     "GND",
+     110.05,
+     108.85
+    ],
+    [
+     "18",
+     "unconnected-(U40-IMON-Pad18)",
+     110.05,
+     109.35
+    ],
+    [
+     "19",
+     "/ILIM_SET",
+     110.05,
+     109.85
+    ],
+    [
+     "2",
+     "unconnected-(U40-NC-Pad2)",
+     113.95,
+     109.35
+    ],
+    [
+     "20",
+     "/SLEW",
+     111.0,
+     110.8
+    ],
+    [
+     "21",
+     "unconnected-(U40-NC-Pad21)",
+     111.5,
+     110.8
+    ],
+    [
+     "22",
+     "unconnected-(U40-~{FLT}-Pad22)",
+     112.0,
+     110.8
+    ],
+    [
+     "23",
+     "/PROTECTED",
+     112.5,
+     110.8
+    ],
+    [
+     "24",
+     "/PROTECTED",
+     113.0,
+     110.8
+    ],
+    [
+     "25",
+     "/RTN",
+     110.925,
+     106.775
+    ],
+    [
+     "25",
+     "/RTN",
+     110.925,
+     107.825
+    ],
+    [
+     "25",
+     "/RTN",
+     110.925,
+     108.875
+    ],
+    [
+     "25",
+     "/RTN",
+     110.925,
+     109.925
+    ],
+    [
+     "25",
+     "/RTN",
+     112.0,
+     106.775
+    ],
+    [
+     "25",
+     "/RTN",
+     112.0,
+     107.825
+    ],
+    [
+     "25",
+     "/RTN",
+     112.0,
+     108.35
+    ],
+    [
+     "25",
+     "/RTN",
+     112.0,
+     108.35
+    ],
+    [
+     "25",
+     "/RTN",
+     112.0,
+     108.875
+    ],
+    [
+     "25",
+     "/RTN",
+     112.0,
+     109.925
+    ],
+    [
+     "25",
+     "/RTN",
+     113.075,
+     106.775
+    ],
+    [
+     "25",
+     "/RTN",
+     113.075,
+     107.825
+    ],
+    [
+     "25",
+     "/RTN",
+     113.075,
+     108.875
+    ],
+    [
+     "25",
+     "/RTN",
+     113.075,
+     109.925
+    ],
+    [
+     "3",
+     "unconnected-(U40-NC-Pad3)",
+     113.95,
+     108.85
+    ],
+    [
+     "4",
+     "unconnected-(U40-NC-Pad4)",
+     113.95,
+     108.35
+    ],
+    [
+     "5",
+     "unconnected-(U40-NC-Pad5)",
+     113.95,
+     107.85
+    ],
+    [
+     "6",
+     "unconnected-(U40-NC-Pad6)",
+     113.95,
+     107.35
+    ],
+    [
+     "7",
+     "unconnected-(U40-NC-Pad7)",
+     113.95,
+     106.85
+    ],
+    [
+     "8",
+     "/FUSED_12V",
+     113.0,
+     105.9
+    ],
+    [
+     "9",
+     "/FUSED_12V",
+     112.5,
+     105.9
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     111.34,
+     107.13
+    ],
+    "1": [
+     "unconnected-(U40-NC-Pad1)",
+     113.95,
+     109.85
+    ],
+    "2": [
+     "unconnected-(U40-NC-Pad2)",
+     113.95,
+     109.35
+    ],
+    "3": [
+     "unconnected-(U40-NC-Pad3)",
+     113.95,
+     108.85
+    ],
+    "4": [
+     "unconnected-(U40-NC-Pad4)",
+     113.95,
+     108.35
+    ],
+    "5": [
+     "unconnected-(U40-NC-Pad5)",
+     113.95,
+     107.85
+    ],
+    "6": [
+     "unconnected-(U40-NC-Pad6)",
+     113.95,
+     107.35
+    ],
+    "7": [
+     "unconnected-(U40-NC-Pad7)",
+     113.95,
+     106.85
+    ],
+    "8": [
+     "/FUSED_12V",
+     113.0,
+     105.9
+    ],
+    "9": [
+     "/FUSED_12V",
+     112.5,
+     105.9
+    ],
+    "10": [
+     "/UV_SET",
+     112.0,
+     105.9
+    ],
+    "11": [
+     "unconnected-(U40-NC-Pad11)",
+     111.5,
+     105.9
+    ],
+    "12": [
+     "/OV_SET",
+     111.0,
+     105.9
+    ],
+    "13": [
+     "unconnected-(U40-MODE-Pad13)",
+     110.05,
+     106.85
+    ],
+    "14": [
+     "/SHDN_N",
+     110.05,
+     107.35
+    ],
+    "15": [
+     "/RTN",
+     110.05,
+     107.85
+    ],
+    "16": [
+     "unconnected-(U40-NC-Pad16)",
+     110.05,
+     108.35
+    ],
+    "17": [
+     "GND",
+     110.05,
+     108.85
+    ],
+    "18": [
+     "unconnected-(U40-IMON-Pad18)",
+     110.05,
+     109.35
+    ],
+    "19": [
+     "/ILIM_SET",
+     110.05,
+     109.85
+    ],
+    "20": [
+     "/SLEW",
+     111.0,
+     110.8
+    ],
+    "21": [
+     "unconnected-(U40-NC-Pad21)",
+     111.5,
+     110.8
+    ],
+    "22": [
+     "unconnected-(U40-~{FLT}-Pad22)",
+     112.0,
+     110.8
+    ],
+    "23": [
+     "/PROTECTED",
+     112.5,
+     110.8
+    ],
+    "24": [
+     "/PROTECTED",
+     113.0,
+     110.8
+    ],
+    "25": [
+     "/RTN",
+     110.925,
+     106.775
+    ]
+   }
+  },
+  "F1": {
+   "bounds": [
+    107.345,
+    111.785,
+    111.055,
+    119.215
+   ],
+   "value": "250 mA",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Littelfuse-NANO2-451_453.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Littelfuse-NANO2-451_453.step"
+   ],
+   "orientation_degrees": 90.0,
+   "library": "Fuse_Littelfuse-NANO2-451_453",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_12V",
+     109.2,
+     117.955
+    ],
+    [
+     "2",
+     "/FUSED_12V",
+     109.2,
+     113.045
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_12V",
+     109.2,
+     117.955
+    ],
+    "2": [
+     "/FUSED_12V",
+     109.2,
+     113.045
+    ]
+   }
+  },
+  "C400": {
+   "bounds": [
+    107.395,
+    94.595,
+    110.405,
+    96.105
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/FUSED_12V",
+     109.675,
+     95.35
+    ],
+    [
+     "2",
+     "GND",
+     108.125,
+     95.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/FUSED_12V",
+     109.675,
+     95.35
+    ],
+    "2": [
+     "GND",
+     108.125,
+     95.35
+    ]
+   }
+  },
+  "R426": {
+   "bounds": [
+    134.145,
+    93.895,
+    135.655,
+    96.905
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_RESET_N",
+     134.9,
+     96.225
+    ],
+    [
+     "2",
+     "GND",
+     134.9,
+     94.575
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_RESET_N",
+     134.9,
+     96.225
+    ],
+    "2": [
+     "GND",
+     134.9,
+     94.575
+    ]
+   }
+  },
+  "U1": {
+   "bounds": [
+    158.025,
+    111.345,
+    161.575,
+    116.03
+   ],
+   "value": "OPA2320AIDRGT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "orientation_degrees": 90.0,
+   "library": "WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm",
+   "pad_instances": [
+    [
+     "",
+     "",
+     159.3,
+     113.5
+    ],
+    [
+     "",
+     "",
+     160.3,
+     113.5
+    ],
+    [
+     "1",
+     "Net-(C1-Pad2)",
+     159.05,
+     114.8875
+    ],
+    [
+     "2",
+     "Net-(U1A--)",
+     159.55,
+     114.8875
+    ],
+    [
+     "3",
+     "VMID",
+     160.05,
+     114.8875
+    ],
+    [
+     "4",
+     "GND",
+     160.55,
+     114.8875
+    ],
+    [
+     "5",
+     "VMID",
+     160.55,
+     112.1125
+    ],
+    [
+     "6",
+     "Net-(U1B--)",
+     160.05,
+     112.1125
+    ],
+    [
+     "7",
+     "Net-(C6-Pad2)",
+     159.55,
+     112.1125
+    ],
+    [
+     "8",
+     "AVDD",
+     159.05,
+     112.1125
+    ],
+    [
+     "9",
+     "GND",
+     159.8,
+     113.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     160.3,
+     113.5
+    ],
+    "1": [
+     "Net-(C1-Pad2)",
+     159.05,
+     114.8875
+    ],
+    "2": [
+     "Net-(U1A--)",
+     159.55,
+     114.8875
+    ],
+    "3": [
+     "VMID",
+     160.05,
+     114.8875
+    ],
+    "4": [
+     "GND",
+     160.55,
+     114.8875
+    ],
+    "5": [
+     "VMID",
+     160.55,
+     112.1125
+    ],
+    "6": [
+     "Net-(U1B--)",
+     160.05,
+     112.1125
+    ],
+    "7": [
+     "Net-(C6-Pad2)",
+     159.55,
+     112.1125
+    ],
+    "8": [
+     "AVDD",
+     159.05,
+     112.1125
+    ],
+    "9": [
+     "GND",
+     159.8,
+     113.5
+    ]
+   }
+  },
+  "R604": {
+   "bounds": [
+    161.995,
+    108.375,
+    163.505,
+    111.385
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U11-OUT)",
+     162.75,
+     110.705
+    ],
+    [
+     "2",
+     "OUT1B",
+     162.75,
+     109.055
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U11-OUT)",
+     162.75,
+     110.705
+    ],
+    "2": [
+     "OUT1B",
+     162.75,
+     109.055
+    ]
+   }
+  },
+  "C72": {
+   "bounds": [
+    179.995,
+    117.745,
+    183.005,
+    119.255
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT3A",
+     180.725,
+     118.5
+    ],
+    [
+     "2",
+     "Net-(C72-Pad2)",
+     182.275,
+     118.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT3A",
+     180.725,
+     118.5
+    ],
+    "2": [
+     "Net-(C72-Pad2)",
+     182.275,
+     118.5
+    ]
+   }
+  },
+  "R614": {
+   "bounds": [
+    161.995,
+    87.275,
+    163.505,
+    90.285
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U12-OUT)",
+     162.75,
+     89.605
+    ],
+    [
+     "2",
+     "OUT2B",
+     162.75,
+     87.955
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U12-OUT)",
+     162.75,
+     89.605
+    ],
+    "2": [
+     "OUT2B",
+     162.75,
+     87.955
+    ]
+   }
+  },
+  "C411": {
+   "bounds": [
+    146.745,
+    96.345,
+    148.255,
+    99.355
+   ],
+   "value": "10n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/NR44",
+     147.5,
+     98.625
+    ],
+    [
+     "2",
+     "GND",
+     147.5,
+     97.075
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/NR44",
+     147.5,
+     98.625
+    ],
+    "2": [
+     "GND",
+     147.5,
+     97.075
+    ]
+   }
+  },
+  "H1": {
+   "bounds": [
+    152.525,
+    101.625,
+    157.475,
+    106.575
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     155.0,
+     104.1
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     155.0,
+     104.1
+    ]
+   }
+  },
+  "C7": {
+   "bounds": [
+    208.665,
+    95.035,
+    209.635,
+    96.905
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN1P",
+     209.15,
+     95.49
+    ],
+    [
+     "2",
+     "AIN1N",
+     209.15,
+     96.45
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN1P",
+     209.15,
+     95.49
+    ],
+    "2": [
+     "AIN1N",
+     209.15,
+     96.45
+    ]
+   }
+  },
+  "C511": {
+   "bounds": [
+    107.445,
+    105.495,
+    108.955,
+    108.505
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP27",
+     108.2,
+     107.775
+    ],
+    [
+     "2",
+     "GND",
+     108.2,
+     106.225
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP27",
+     108.2,
+     107.775
+    ],
+    "2": [
+     "GND",
+     108.2,
+     106.225
+    ]
+   }
+  },
+  "R408": {
+   "bounds": [
+    123.395,
+    104.045,
+    126.405,
+    105.555
+   ],
+   "value": "20k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/BUCK_FB",
+     125.725,
+     104.8
+    ],
+    [
+     "2",
+     "GND",
+     124.075,
+     104.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/BUCK_FB",
+     125.725,
+     104.8
+    ],
+    "2": [
+     "GND",
+     124.075,
+     104.8
+    ]
+   }
+  },
+  "R400": {
+   "bounds": [
+    110.795,
+    94.595,
+    113.805,
+    96.105
+   ],
+   "value": "75k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/FUSED_12V",
+     113.125,
+     95.35
+    ],
+    [
+     "2",
+     "/UV_SET",
+     111.475,
+     95.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/FUSED_12V",
+     113.125,
+     95.35
+    ],
+    "2": [
+     "/UV_SET",
+     111.475,
+     95.35
+    ]
+   }
+  },
+  "R430": {
+   "bounds": [
+    134.295,
+    97.595,
+    137.305,
+    99.105
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/SD_CLK_DR",
+     134.975,
+     98.35
+    ],
+    [
+     "2",
+     "/CARD_CLK",
+     136.625,
+     98.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SD_CLK_DR",
+     134.975,
+     98.35
+    ],
+    "2": [
+     "/CARD_CLK",
+     136.625,
+     98.35
+    ]
+   }
+  },
+  "H3": {
+   "bounds": [
+    192.525,
+    101.625,
+    197.475,
+    106.575
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     195.0,
+     104.1
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     195.0,
+     104.1
+    ]
+   }
+  },
+  "R611": {
+   "bounds": [
+    169.045,
+    84.715,
+    172.055,
+    86.225
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "BIAS",
+     169.725,
+     85.47
+    ],
+    [
+     "2",
+     "Net-(D12-K)",
+     171.375,
+     85.47
+    ]
+   ],
+   "pads": {
+    "1": [
+     "BIAS",
+     169.725,
+     85.47
+    ],
+    "2": [
+     "Net-(D12-K)",
+     171.375,
+     85.47
+    ]
+   }
+  },
+  "R413": {
+   "bounds": [
+    146.945,
+    99.645,
+    148.455,
+    102.655
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/FB44",
+     147.7,
+     101.975
+    ],
+    [
+     "2",
+     "GND",
+     147.7,
+     100.325
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/FB44",
+     147.7,
+     101.975
+    ],
+    "2": [
+     "GND",
+     147.7,
+     100.325
+    ]
+   }
+  },
+  "U45": {
+   "bounds": [
+    128.06,
+    84.625,
+    133.775,
+    92.375
+   ],
+   "value": "TXU0304PWR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "TSSOP-14_4.4x5mm_P0.65mm",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     129.05,
+     91.3625
+    ],
+    [
+     "10",
+     "ADC_DOUT",
+     131.65,
+     85.6375
+    ],
+    [
+     "11",
+     "ADC_CS_N",
+     131.0,
+     85.6375
+    ],
+    [
+     "12",
+     "/DIN_DRIVE",
+     130.35,
+     85.6375
+    ],
+    [
+     "13",
+     "/CLK_DRIVE",
+     129.7,
+     85.6375
+    ],
+    [
+     "14",
+     "AVDD",
+     129.05,
+     85.6375
+    ],
+    [
+     "2",
+     "GP2",
+     129.7,
+     91.3625
+    ],
+    [
+     "3",
+     "GP3",
+     130.35,
+     91.3625
+    ],
+    [
+     "4",
+     "GP5",
+     131.0,
+     91.3625
+    ],
+    [
+     "5",
+     "GP4",
+     131.65,
+     91.3625
+    ],
+    [
+     "6",
+     "unconnected-(U45-NC-Pad6)",
+     132.3,
+     91.3625
+    ],
+    [
+     "7",
+     "GND",
+     132.95,
+     91.3625
+    ],
+    [
+     "8",
+     "GP15",
+     132.95,
+     85.6375
+    ],
+    [
+     "9",
+     "unconnected-(U45-NC-Pad9)",
+     132.3,
+     85.6375
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     129.05,
+     91.3625
+    ],
+    "2": [
+     "GP2",
+     129.7,
+     91.3625
+    ],
+    "3": [
+     "GP3",
+     130.35,
+     91.3625
+    ],
+    "4": [
+     "GP5",
+     131.0,
+     91.3625
+    ],
+    "5": [
+     "GP4",
+     131.65,
+     91.3625
+    ],
+    "6": [
+     "unconnected-(U45-NC-Pad6)",
+     132.3,
+     91.3625
+    ],
+    "7": [
+     "GND",
+     132.95,
+     91.3625
+    ],
+    "8": [
+     "GP15",
+     132.95,
+     85.6375
+    ],
+    "9": [
+     "unconnected-(U45-NC-Pad9)",
+     132.3,
+     85.6375
+    ],
+    "10": [
+     "ADC_DOUT",
+     131.65,
+     85.6375
+    ],
+    "11": [
+     "ADC_CS_N",
+     131.0,
+     85.6375
+    ],
+    "12": [
+     "/DIN_DRIVE",
+     130.35,
+     85.6375
+    ],
+    "13": [
+     "/CLK_DRIVE",
+     129.7,
+     85.6375
+    ],
+    "14": [
+     "AVDD",
+     129.05,
+     85.6375
+    ]
+   }
+  },
+  "H8": {
+   "bounds": [
+    193.525,
+    87.025,
+    198.475,
+    91.975
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     196.0,
+     89.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     196.0,
+     89.5
+    ]
+   }
+  },
+  "C73": {
+   "bounds": [
+    181.495,
+    93.745,
+    184.505,
+    95.255
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT4A",
+     182.225,
+     94.5
+    ],
+    [
+     "2",
+     "Net-(C73-Pad2)",
+     183.775,
+     94.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT4A",
+     182.225,
+     94.5
+    ],
+    "2": [
+     "Net-(C73-Pad2)",
+     183.775,
+     94.5
+    ]
+   }
+  },
+  "R3": {
+   "bounds": [
+    209.095,
+    93.855,
+    211.005,
+    94.845
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C1-Pad2)",
+     210.56,
+     94.35
+    ],
+    [
+     "2",
+     "AIN0P",
+     209.54,
+     94.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C1-Pad2)",
+     210.56,
+     94.35
+    ],
+    "2": [
+     "AIN0P",
+     209.54,
+     94.35
+    ]
+   }
+  },
+  "R632": {
+   "bounds": [
+    178.394999,
+    85.095,
+    181.404999,
+    86.605
+   ],
+   "value": "3M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D14-A)",
+     179.074999,
+     85.85
+    ],
+    [
+     "2",
+     "GND",
+     180.724999,
+     85.85
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D14-A)",
+     179.074999,
+     85.85
+    ],
+    "2": [
+     "GND",
+     180.724999,
+     85.85
+    ]
+   }
+  },
+  "C621": {
+   "bounds": [
+    178.144999,
+    112.045,
+    181.154999,
+    113.555
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D13-K)",
+     178.874999,
+     112.8
+    ],
+    [
+     "2",
+     "GND",
+     180.424999,
+     112.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D13-K)",
+     178.874999,
+     112.8
+    ],
+    "2": [
+     "GND",
+     180.424999,
+     112.8
+    ]
+   }
+  },
+  "R601": {
+   "bounds": [
+    169.045,
+    105.815,
+    172.055,
+    107.325
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "BIAS",
+     169.725,
+     106.57
+    ],
+    [
+     "2",
+     "Net-(D11-K)",
+     171.375,
+     106.57
+    ]
+   ],
+   "pads": {
+    "1": [
+     "BIAS",
+     169.725,
+     106.57
+    ],
+    "2": [
+     "Net-(D11-K)",
+     171.375,
+     106.57
+    ]
+   }
+  },
+  "D40": {
+   "bounds": [
+    114.225,
+    91.625,
+    116.575,
+    96.42
+   ],
+   "value": "B140HW",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "D_SOD-123",
+   "pad_instances": [
+    [
+     "1",
+     "/PROTECTED",
+     115.4,
+     95.65
+    ],
+    [
+     "2",
+     "GND",
+     115.4,
+     92.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/PROTECTED",
+     115.4,
+     95.65
+    ],
+    "2": [
+     "GND",
+     115.4,
+     92.35
+    ]
+   }
+  },
+  "R424": {
+   "bounds": [
+    126.995,
+    94.645,
+    130.005,
+    96.155
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     129.325,
+     95.4
+    ],
+    [
+     "2",
+     "GP6",
+     127.675,
+     95.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     129.325,
+     95.4
+    ],
+    "2": [
+     "GP6",
+     127.675,
+     95.4
+    ]
+   }
+  },
+  "R434": {
+   "bounds": [
+    134.195,
+    90.395,
+    135.705,
+    93.405
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     134.95,
+     92.725
+    ],
+    [
+     "2",
+     "GP13",
+     134.95,
+     91.075
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     134.95,
+     92.725
+    ],
+    "2": [
+     "GP13",
+     134.95,
+     91.075
+    ]
+   }
+  },
+  "R621": {
+   "bounds": [
+    177.945,
+    113.775,
+    180.955,
+    115.285
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "BIAS",
+     180.275,
+     114.53
+    ],
+    [
+     "2",
+     "Net-(D13-K)",
+     178.625,
+     114.53
+    ]
+   ],
+   "pads": {
+    "1": [
+     "BIAS",
+     180.275,
+     114.53
+    ],
+    "2": [
+     "Net-(D13-K)",
+     178.625,
+     114.53
+    ]
+   }
+  },
+  "U2": {
+   "bounds": [
+    158.025,
+    84.345,
+    161.575,
+    89.03
+   ],
+   "value": "OPA2320AIDRGT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "orientation_degrees": 90.0,
+   "library": "WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm",
+   "pad_instances": [
+    [
+     "",
+     "",
+     159.3,
+     86.5
+    ],
+    [
+     "",
+     "",
+     160.3,
+     86.5
+    ],
+    [
+     "1",
+     "Net-(C11-Pad2)",
+     159.05,
+     87.8875
+    ],
+    [
+     "2",
+     "Net-(U2A--)",
+     159.55,
+     87.8875
+    ],
+    [
+     "3",
+     "VMID",
+     160.05,
+     87.8875
+    ],
+    [
+     "4",
+     "GND",
+     160.55,
+     87.8875
+    ],
+    [
+     "5",
+     "VMID",
+     160.55,
+     85.1125
+    ],
+    [
+     "6",
+     "Net-(U2B--)",
+     160.05,
+     85.1125
+    ],
+    [
+     "7",
+     "Net-(C16-Pad2)",
+     159.55,
+     85.1125
+    ],
+    [
+     "8",
+     "AVDD",
+     159.05,
+     85.1125
+    ],
+    [
+     "9",
+     "GND",
+     159.8,
+     86.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     160.3,
+     86.5
+    ],
+    "1": [
+     "Net-(C11-Pad2)",
+     159.05,
+     87.8875
+    ],
+    "2": [
+     "Net-(U2A--)",
+     159.55,
+     87.8875
+    ],
+    "3": [
+     "VMID",
+     160.05,
+     87.8875
+    ],
+    "4": [
+     "GND",
+     160.55,
+     87.8875
+    ],
+    "5": [
+     "VMID",
+     160.55,
+     85.1125
+    ],
+    "6": [
+     "Net-(U2B--)",
+     160.05,
+     85.1125
+    ],
+    "7": [
+     "Net-(C16-Pad2)",
+     159.55,
+     85.1125
+    ],
+    "8": [
+     "AVDD",
+     159.05,
+     85.1125
+    ],
+    "9": [
+     "GND",
+     159.8,
+     86.5
+    ]
+   }
+  },
+  "C1": {
+   "bounds": [
+    156.615,
+    114.865,
+    157.585,
+    116.735
+   ],
+   "value": "100p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U1A--)",
+     157.1,
+     116.28
+    ],
+    [
+     "2",
+     "Net-(C1-Pad2)",
+     157.1,
+     115.32
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U1A--)",
+     157.1,
+     116.28
+    ],
+    "2": [
+     "Net-(C1-Pad2)",
+     157.1,
+     115.32
+    ]
+   }
+  },
+  "C16": {
+   "bounds": [
+    162.015,
+    83.365,
+    162.985,
+    85.235
+   ],
+   "value": "220p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U2B--)",
+     162.5,
+     84.78
+    ],
+    [
+     "2",
+     "Net-(C16-Pad2)",
+     162.5,
+     83.82
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U2B--)",
+     162.5,
+     84.78
+    ],
+    "2": [
+     "Net-(C16-Pad2)",
+     162.5,
+     83.82
+    ]
+   }
+  },
+  "C53": {
+   "bounds": [
+    200.445,
+    81.195,
+    201.955,
+    84.205
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "VMID",
+     201.2,
+     83.475
+    ],
+    [
+     "2",
+     "GND",
+     201.2,
+     81.925
+    ]
+   ],
+   "pads": {
+    "1": [
+     "VMID",
+     201.2,
+     83.475
+    ],
+    "2": [
+     "GND",
+     201.2,
+     81.925
+    ]
+   }
+  },
+  "C512": {
+   "bounds": [
+    111.195,
+    112.095,
+    114.205,
+    113.605
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP28",
+     111.925,
+     112.85
+    ],
+    [
+     "2",
+     "GND",
+     113.475,
+     112.85
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP28",
+     111.925,
+     112.85
+    ],
+    "2": [
+     "GND",
+     113.475,
+     112.85
+    ]
+   }
+  },
+  "R425": {
+   "bounds": [
+    130.194999,
+    94.645,
+    133.204999,
+    96.155
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     132.524999,
+     95.4
+    ],
+    [
+     "2",
+     "ADC_CS_N",
+     130.874999,
+     95.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     132.524999,
+     95.4
+    ],
+    "2": [
+     "ADC_CS_N",
+     130.874999,
+     95.4
+    ]
+   }
+  },
+  "R65": {
+   "bounds": [
+    189.555,
+    92.395,
+    190.545,
+    94.305
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     190.05,
+     93.86
+    ],
+    [
+     "2",
+     "AIN6P",
+     190.05,
+     92.84
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     190.05,
+     93.86
+    ],
+    "2": [
+     "AIN6P",
+     190.05,
+     92.84
+    ]
+   }
+  },
+  "C622": {
+   "bounds": [
+    178.075,
+    108.275,
+    181.525,
+    110.285
+   ],
+   "value": "10n C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D13-A)",
+     178.85,
+     109.28
+    ],
+    [
+     "2",
+     "Net-(U13-IN-)",
+     180.75,
+     109.28
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D13-A)",
+     178.85,
+     109.28
+    ],
+    "2": [
+     "Net-(U13-IN-)",
+     180.75,
+     109.28
+    ]
+   }
+  },
+  "R521": {
+   "bounds": [
+    114.945,
+    104.495,
+    116.455,
+    107.505
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(R511-Pad2)",
+     115.7,
+     106.825
+    ],
+    [
+     "2",
+     "GP27",
+     115.7,
+     105.175
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(R511-Pad2)",
+     115.7,
+     106.825
+    ],
+    "2": [
+     "GP27",
+     115.7,
+     105.175
+    ]
+   }
+  },
+  "R84": {
+   "bounds": [
+    208.205,
+    86.545,
+    209.195,
+    88.455
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     208.7,
+     88.01
+    ],
+    [
+     "2",
+     "Net-(U5A-+)",
+     208.7,
+     86.99
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     208.7,
+     88.01
+    ],
+    "2": [
+     "Net-(U5A-+)",
+     208.7,
+     86.99
+    ]
+   }
+  },
+  "C56": {
+   "bounds": [
+    188.545,
+    107.995,
+    190.055,
+    111.005
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     189.3,
+     110.275
+    ],
+    [
+     "2",
+     "GND",
+     189.3,
+     108.725
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     189.3,
+     110.275
+    ],
+    "2": [
+     "GND",
+     189.3,
+     108.725
+    ]
+   }
+  },
+  "C37": {
+   "bounds": [
+    198.315,
+    97.065,
+    199.285,
+    98.935
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN7P",
+     198.8,
+     98.48
+    ],
+    [
+     "2",
+     "AIN7N",
+     198.8,
+     97.52
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN7P",
+     198.8,
+     98.48
+    ],
+    "2": [
+     "AIN7N",
+     198.8,
+     97.52
+    ]
+   }
+  },
+  "C412": {
+   "bounds": [
+    141.075,
+    94.075,
+    145.725,
+    96.425
+   ],
+   "value": "10u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_1206_3216Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     141.925,
+     95.25
+    ],
+    [
+     "2",
+     "GND",
+     144.875,
+     95.25
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     141.925,
+     95.25
+    ],
+    "2": [
+     "GND",
+     144.875,
+     95.25
+    ]
+   }
+  },
+  "R407": {
+   "bounds": [
+    116.395,
+    117.745,
+    119.405,
+    119.255
+   ],
+   "value": "105k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     118.725,
+     118.5
+    ],
+    [
+     "2",
+     "/BUCK_FB",
+     117.075,
+     118.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     118.725,
+     118.5
+    ],
+    "2": [
+     "/BUCK_FB",
+     117.075,
+     118.5
+    ]
+   }
+  },
+  "U48": {
+   "bounds": [
+    109.125,
+    90.1,
+    113.275,
+    93.725
+   ],
+   "value": "TPS3808G30DBVR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "SOT-23-6",
+   "pad_instances": [
+    [
+     "1",
+     "GP15",
+     110.0625,
+     91.05
+    ],
+    [
+     "2",
+     "GND",
+     110.0625,
+     92.0
+    ],
+    [
+     "3",
+     "GP8",
+     110.0625,
+     92.95
+    ],
+    [
+     "4",
+     "unconnected-(U48-CT-Pad4)",
+     112.3375,
+     92.95
+    ],
+    [
+     "5",
+     "AVDD",
+     112.3375,
+     92.0
+    ],
+    [
+     "6",
+     "HOST_3V3",
+     112.3375,
+     91.05
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP15",
+     110.0625,
+     91.05
+    ],
+    "2": [
+     "GND",
+     110.0625,
+     92.0
+    ],
+    "3": [
+     "GP8",
+     110.0625,
+     92.95
+    ],
+    "4": [
+     "unconnected-(U48-CT-Pad4)",
+     112.3375,
+     92.95
+    ],
+    "5": [
+     "AVDD",
+     112.3375,
+     92.0
+    ],
+    "6": [
+     "HOST_3V3",
+     112.3375,
+     91.05
+    ]
+   }
+  },
+  "R41": {
+   "bounds": [
+    183.495,
+    117.745,
+    186.505,
+    119.255
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C72-Pad2)",
+     184.175,
+     118.5
+    ],
+    [
+     "2",
+     "Net-(U3A--)",
+     185.825,
+     118.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C72-Pad2)",
+     184.175,
+     118.5
+    ],
+    "2": [
+     "Net-(U3A--)",
+     185.825,
+     118.5
+    ]
+   }
+  },
+  "R634": {
+   "bounds": [
+    186.495,
+    88.615,
+    188.005,
+    91.625
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U14-OUT)",
+     187.25,
+     89.295
+    ],
+    [
+     "2",
+     "OUT4B",
+     187.25,
+     90.945
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U14-OUT)",
+     187.25,
+     89.295
+    ],
+    "2": [
+     "OUT4B",
+     187.25,
+     90.945
+    ]
+   }
+  },
+  "R1": {
+   "bounds": [
+    153.295,
+    117.745,
+    156.305,
+    119.255
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C70-Pad2)",
+     153.975,
+     118.5
+    ],
+    [
+     "2",
+     "Net-(U1A--)",
+     155.625,
+     118.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C70-Pad2)",
+     153.975,
+     118.5
+    ],
+    "2": [
+     "Net-(U1A--)",
+     155.625,
+     118.5
+    ]
+   }
+  },
+  "R402": {
+   "bounds": [
+    113.795,
+    89.595,
+    116.805,
+    91.105
+   ],
+   "value": "110k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/FUSED_12V",
+     114.475,
+     90.35
+    ],
+    [
+     "2",
+     "/OV_SET",
+     116.125,
+     90.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/FUSED_12V",
+     114.475,
+     90.35
+    ],
+    "2": [
+     "/OV_SET",
+     116.125,
+     90.35
+    ]
+   }
+  },
+  "C55": {
+   "bounds": [
+    156.345,
+    82.995,
+    157.855,
+    86.005
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     157.1,
+     85.275
+    ],
+    [
+     "2",
+     "GND",
+     157.1,
+     83.725
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     157.1,
+     85.275
+    ],
+    "2": [
+     "GND",
+     157.1,
+     83.725
+    ]
+   }
+  },
+  "R415": {
+   "bounds": [
+    148.945,
+    97.545,
+    150.455,
+    100.555
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     149.7,
+     99.875
+    ],
+    [
+     "2",
+     "GND",
+     149.7,
+     98.225
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     149.7,
+     99.875
+    ],
+    "2": [
+     "GND",
+     149.7,
+     98.225
+    ]
+   }
+  },
+  "R43": {
+   "bounds": [
+    200.505,
+    90.445,
+    201.495,
+    92.355
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C21-Pad2)",
+     201.0,
+     91.91
+    ],
+    [
+     "2",
+     "AIN4P",
+     201.0,
+     90.89
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C21-Pad2)",
+     201.0,
+     91.91
+    ],
+    "2": [
+     "AIN4P",
+     201.0,
+     90.89
+    ]
+   }
+  },
+  "R72": {
+   "bounds": [
+    193.945,
+    82.995,
+    195.455,
+    86.005
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U4B--)",
+     194.7,
+     85.325
+    ],
+    [
+     "2",
+     "Net-(C36-Pad2)",
+     194.7,
+     83.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U4B--)",
+     194.7,
+     85.325
+    ],
+    "2": [
+     "Net-(C36-Pad2)",
+     194.7,
+     83.675
+    ]
+   }
+  },
+  "C57": {
+   "bounds": [
+    186.545,
+    82.995,
+    188.055,
+    86.005
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     187.3,
+     85.275
+    ],
+    [
+     "2",
+     "GND",
+     187.3,
+     83.725
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     187.3,
+     85.275
+    ],
+    "2": [
+     "GND",
+     187.3,
+     83.725
+    ]
+   }
+  },
+  "R603": {
+   "bounds": [
+    164.695,
+    113.195,
+    168.105,
+    115.145
+   ],
+   "value": "20M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U11-IN-)",
+     167.3125,
+     114.17
+    ],
+    [
+     "2",
+     "Net-(U11-OUT)",
+     165.4875,
+     114.17
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U11-IN-)",
+     167.3125,
+     114.17
+    ],
+    "2": [
+     "Net-(U11-OUT)",
+     165.4875,
+     114.17
+    ]
+   }
+  },
+  "R401": {
+   "bounds": [
+    107.045,
+    91.345,
+    108.555,
+    94.355
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/UV_SET",
+     107.8,
+     93.675
+    ],
+    [
+     "2",
+     "/RTN",
+     107.8,
+     92.025
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/UV_SET",
+     107.8,
+     93.675
+    ],
+    "2": [
+     "/RTN",
+     107.8,
+     92.025
+    ]
+   }
+  },
+  "R36": {
+   "bounds": [
+    208.405,
+    89.045,
+    209.395,
+    90.955
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN3N",
+     208.9,
+     90.51
+    ],
+    [
+     "2",
+     "GND",
+     208.9,
+     89.49
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN3N",
+     208.9,
+     90.51
+    ],
+    "2": [
+     "GND",
+     208.9,
+     89.49
+    ]
+   }
+  },
+  "R64": {
+   "bounds": [
+    199.995,
+    103.255,
+    201.905,
+    104.245
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     201.46,
+     103.75
+    ],
+    [
+     "2",
+     "AIN6N",
+     200.44,
+     103.75
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     201.46,
+     103.75
+    ],
+    "2": [
+     "AIN6N",
+     200.44,
+     103.75
+    ]
+   }
+  },
+  "U14": {
+   "bounds": [
+    181.875,
+    88.345,
+    186.025,
+    91.97
+   ],
+   "value": "OPA365AIDBVR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "SOT-23-5",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U14-OUT)",
+     185.0875,
+     91.02
+    ],
+    [
+     "2",
+     "GND",
+     185.0875,
+     90.07
+    ],
+    [
+     "3",
+     "VMID",
+     185.0875,
+     89.12
+    ],
+    [
+     "4",
+     "Net-(U14-IN-)",
+     182.8125,
+     89.12
+    ],
+    [
+     "5",
+     "AVDD",
+     182.8125,
+     91.02
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U14-OUT)",
+     185.0875,
+     91.02
+    ],
+    "2": [
+     "GND",
+     185.0875,
+     90.07
+    ],
+    "3": [
+     "VMID",
+     185.0875,
+     89.12
+    ],
+    "4": [
+     "Net-(U14-IN-)",
+     182.8125,
+     89.12
+    ],
+    "5": [
+     "AVDD",
+     182.8125,
+     91.02
+    ]
+   }
+  },
+  "R417": {
+   "bounds": [
+    149.945,
+    94.245,
+    151.455,
+    97.255
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     150.7,
+     96.575
+    ],
+    [
+     "2",
+     "/SD_LDO_EN",
+     150.7,
+     94.925
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     150.7,
+     96.575
+    ],
+    "2": [
+     "/SD_LDO_EN",
+     150.7,
+     94.925
+    ]
+   }
+  },
+  "C422": {
+   "bounds": [
+    114.545,
+    80.545,
+    116.055,
+    83.555
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     115.3,
+     82.825
+    ],
+    [
+     "2",
+     "GND",
+     115.3,
+     81.275
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     115.3,
+     82.825
+    ],
+    "2": [
+     "GND",
+     115.3,
+     81.275
+    ]
+   }
+  },
+  "C510": {
+   "bounds": [
+    107.445,
+    102.145,
+    108.955,
+    105.155
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP26",
+     108.2,
+     104.425
+    ],
+    [
+     "2",
+     "GND",
+     108.2,
+     102.875
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP26",
+     108.2,
+     104.425
+    ],
+    "2": [
+     "GND",
+     108.2,
+     102.875
+    ]
+   }
+  },
+  "C60": {
+   "bounds": [
+    198.045,
+    102.295,
+    199.555,
+    105.305
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     198.8,
+     103.025
+    ],
+    [
+     "2",
+     "GND",
+     198.8,
+     104.575
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     198.8,
+     103.025
+    ],
+    "2": [
+     "GND",
+     198.8,
+     104.575
+    ]
+   }
+  },
+  "Q40": {
+   "bounds": [
+    123.375,
+    92.295,
+    126.825,
+    96.205
+   ],
+   "value": "AO3400A",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "SOT-23",
+   "pad_instances": [
+    [
+     "1",
+     "GP8",
+     124.15,
+     95.1875
+    ],
+    [
+     "2",
+     "GND",
+     126.05,
+     95.1875
+    ],
+    [
+     "3",
+     "/LED_K",
+     125.1,
+     93.3125
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP8",
+     124.15,
+     95.1875
+    ],
+    "2": [
+     "GND",
+     126.05,
+     95.1875
+    ],
+    "3": [
+     "/LED_K",
+     125.1,
+     93.3125
+    ]
+   }
+  },
+  "R429": {
+   "bounds": [
+    111.245,
+    85.345,
+    112.755,
+    88.355
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP9",
+     112.0,
+     87.675
+    ],
+    [
+     "2",
+     "GND",
+     112.0,
+     86.025
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP9",
+     112.0,
+     87.675
+    ],
+    "2": [
+     "GND",
+     112.0,
+     86.025
+    ]
+   }
+  },
+  "R412": {
+   "bounds": [
+    137.695,
+    94.495,
+    140.705,
+    96.005
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     140.025,
+     95.25
+    ],
+    [
+     "2",
+     "/FB44",
+     138.375,
+     95.25
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     140.025,
+     95.25
+    ],
+    "2": [
+     "/FB44",
+     138.375,
+     95.25
+    ]
+   }
+  },
+  "C420": {
+   "bounds": [
+    127.495,
+    92.845,
+    130.505,
+    94.355
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     128.225,
+     93.6
+    ],
+    [
+     "2",
+     "GND",
+     129.775,
+     93.6
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     128.225,
+     93.6
+    ],
+    "2": [
+     "GND",
+     129.775,
+     93.6
+    ]
+   }
+  },
+  "R81": {
+   "bounds": [
+    202.595,
+    103.465,
+    205.605,
+    104.975
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(Y1-OUT)",
+     203.275,
+     104.22
+    ],
+    [
+     "2",
+     "MCLK",
+     204.925,
+     104.22
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(Y1-OUT)",
+     203.275,
+     104.22
+    ],
+    "2": [
+     "MCLK",
+     204.925,
+     104.22
+    ]
+   }
+  },
+  "R406": {
+   "bounds": [
+    112.995,
+    86.795,
+    116.005,
+    88.305
+   ],
+   "value": "4.7k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP8",
+     113.675,
+     87.55
+    ],
+    [
+     "2",
+     "GND",
+     115.325,
+     87.55
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP8",
+     113.675,
+     87.55
+    ],
+    "2": [
+     "GND",
+     115.325,
+     87.55
+    ]
+   }
+  },
+  "C54": {
+   "bounds": [
+    157.595,
+    109.245,
+    160.605,
+    110.755
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     159.875,
+     110.0
+    ],
+    [
+     "2",
+     "GND",
+     158.325,
+     110.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     159.875,
+     110.0
+    ],
+    "2": [
+     "GND",
+     158.325,
+     110.0
+    ]
+   }
+  },
+  "C428": {
+   "bounds": [
+    124.695,
+    96.395,
+    126.205,
+    99.405
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     125.45,
+     98.675
+    ],
+    [
+     "2",
+     "GND",
+     125.45,
+     97.125
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     125.45,
+     98.675
+    ],
+    "2": [
+     "GND",
+     125.45,
+     97.125
+    ]
+   }
+  },
+  "C51": {
+   "bounds": [
+    206.345,
+    103.345,
+    207.855,
+    106.355
+   ],
+   "value": "220n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U6-CAP)",
+     207.1,
+     104.075
+    ],
+    [
+     "2",
+     "GND",
+     207.1,
+     105.625
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U6-CAP)",
+     207.1,
+     104.075
+    ],
+    "2": [
+     "GND",
+     207.1,
+     105.625
+    ]
+   }
+  },
+  "C71": {
+   "bounds": [
+    148.545,
+    89.995,
+    150.055,
+    93.005
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT2A",
+     149.3,
+     92.275
+    ],
+    [
+     "2",
+     "Net-(C71-Pad2)",
+     149.3,
+     90.725
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT2A",
+     149.3,
+     92.275
+    ],
+    "2": [
+     "Net-(C71-Pad2)",
+     149.3,
+     90.725
+    ]
+   }
+  },
+  "R431": {
+   "bounds": [
+    134.295,
+    99.295,
+    137.305,
+    100.805
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/SD_CMD_DR",
+     134.975,
+     100.05
+    ],
+    [
+     "2",
+     "/CARD_CMD",
+     136.625,
+     100.05
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SD_CMD_DR",
+     134.975,
+     100.05
+    ],
+    "2": [
+     "/CARD_CMD",
+     136.625,
+     100.05
+    ]
+   }
+  },
+  "R438": {
+   "bounds": [
+    137.445,
+    98.595,
+    138.955,
+    101.605
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     138.2,
+     100.925
+    ],
+    [
+     "2",
+     "/CARD_DAT1",
+     138.2,
+     99.275
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     138.2,
+     100.925
+    ],
+    "2": [
+     "/CARD_DAT1",
+     138.2,
+     99.275
+    ]
+   }
+  },
+  "R631": {
+   "bounds": [
+    177.945,
+    92.675,
+    180.955,
+    94.185
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "BIAS",
+     180.275,
+     93.43
+    ],
+    [
+     "2",
+     "Net-(D14-K)",
+     178.625,
+     93.43
+    ]
+   ],
+   "pads": {
+    "1": [
+     "BIAS",
+     180.275,
+     93.43
+    ],
+    "2": [
+     "Net-(D14-K)",
+     178.625,
+     93.43
+    ]
+   }
+  },
+  "D12": {
+   "bounds": [
+    172.125,
+    87.105,
+    174.275,
+    91.795
+   ],
+   "value": "FDS1010",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "FDS1010_Path2",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D12-A)",
+     173.2,
+     90.72
+    ],
+    [
+     "2",
+     "Net-(D12-K)",
+     173.2,
+     88.18
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D12-A)",
+     173.2,
+     90.72
+    ],
+    "2": [
+     "Net-(D12-K)",
+     173.2,
+     88.18
+    ]
+   }
+  },
+  "C36": {
+   "bounds": [
+    192.215,
+    83.365,
+    193.185,
+    85.235
+   ],
+   "value": "220p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U4B--)",
+     192.7,
+     84.78
+    ],
+    [
+     "2",
+     "Net-(C36-Pad2)",
+     192.7,
+     83.82
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U4B--)",
+     192.7,
+     84.78
+    ],
+    "2": [
+     "Net-(C36-Pad2)",
+     192.7,
+     83.82
+    ]
+   }
+  },
+  "Y1": {
+   "bounds": [
+    199.3,
+    105.535,
+    203.475,
+    109.21
+   ],
+   "value": "OT2JI-111-8.192M",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "YXC_OT3225_SMD3225-4P_3.2x2.5mm",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     200.45,
+     108.31
+    ],
+    [
+     "2",
+     "GND",
+     202.55,
+     108.31
+    ],
+    [
+     "3",
+     "Net-(Y1-OUT)",
+     202.55,
+     106.41
+    ],
+    [
+     "4",
+     "AVDD",
+     200.45,
+     106.41
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     200.45,
+     108.31
+    ],
+    "2": [
+     "GND",
+     202.55,
+     108.31
+    ],
+    "3": [
+     "Net-(Y1-OUT)",
+     202.55,
+     106.41
+    ],
+    "4": [
+     "AVDD",
+     200.45,
+     106.41
+    ]
+   }
+  },
+  "R439": {
+   "bounds": [
+    139.345,
+    98.095,
+    140.855,
+    101.105
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     140.1,
+     100.425
+    ],
+    [
+     "2",
+     "/CARD_DAT0",
+     140.1,
+     98.775
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     140.1,
+     100.425
+    ],
+    "2": [
+     "/CARD_DAT0",
+     140.1,
+     98.775
+    ]
+   }
+  },
+  "R23": {
+   "bounds": [
+    204.095,
+    91.405,
+    206.005,
+    92.395
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C11-Pad2)",
+     204.54,
+     91.9
+    ],
+    [
+     "2",
+     "AIN2P",
+     205.56,
+     91.9
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C11-Pad2)",
+     204.54,
+     91.9
+    ],
+    "2": [
+     "AIN2P",
+     205.56,
+     91.9
+    ]
+   }
+  },
+  "R522": {
+   "bounds": [
+    114.445,
+    111.845,
+    115.955,
+    114.855
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "TEMP_UP",
+     115.2,
+     114.175
+    ],
+    [
+     "2",
+     "GP28",
+     115.2,
+     112.525
+    ]
+   ],
+   "pads": {
+    "1": [
+     "TEMP_UP",
+     115.2,
+     114.175
+    ],
+    "2": [
+     "GP28",
+     115.2,
+     112.525
+    ]
+   }
+  },
+  "R5": {
+   "bounds": [
+    209.955,
+    95.895,
+    210.945,
+    97.805
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     210.45,
+     97.36
+    ],
+    [
+     "2",
+     "AIN0P",
+     210.45,
+     96.34
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     210.45,
+     97.36
+    ],
+    "2": [
+     "AIN0P",
+     210.45,
+     96.34
+    ]
+   }
+  },
+  "R435": {
+   "bounds": [
+    145.395,
+    112.895,
+    146.905,
+    115.905
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP14",
+     146.15,
+     115.225
+    ],
+    [
+     "2",
+     "GND",
+     146.15,
+     113.575
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP14",
+     146.15,
+     115.225
+    ],
+    "2": [
+     "GND",
+     146.15,
+     113.575
+    ]
+   }
+  },
+  "C423": {
+   "bounds": [
+    122.545,
+    86.245,
+    124.055,
+    89.255
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     123.3,
+     88.525
+    ],
+    [
+     "2",
+     "GND",
+     123.3,
+     86.975
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     123.3,
+     88.525
+    ],
+    "2": [
+     "GND",
+     123.3,
+     86.975
+    ]
+   }
+  },
+  "R6": {
+   "bounds": [
+    209.955,
+    91.795,
+    210.945,
+    93.705
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN0N",
+     210.45,
+     93.26
+    ],
+    [
+     "2",
+     "GND",
+     210.45,
+     92.24
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN0N",
+     210.45,
+     93.26
+    ],
+    "2": [
+     "GND",
+     210.45,
+     92.24
+    ]
+   }
+  },
+  "L1": {
+   "bounds": [
+    120.525,
+    110.925,
+    127.575,
+    116.675
+   ],
+   "value": "15uH",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRP5030T.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "L_Bourns_SRP5030T_Hand",
+   "pad_instances": [
+    [
+     "1",
+     "/SW",
+     121.8,
+     113.8
+    ],
+    [
+     "2",
+     "/V5",
+     126.3,
+     113.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SW",
+     121.8,
+     113.8
+    ],
+    "2": [
+     "/V5",
+     126.3,
+     113.8
+    ]
+   }
+  },
+  "R520": {
+   "bounds": [
+    109.195,
+    102.395,
+    112.205,
+    103.905
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(R510-Pad2)",
+     109.875,
+     103.15
+    ],
+    [
+     "2",
+     "GP26",
+     111.525,
+     103.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(R510-Pad2)",
+     109.875,
+     103.15
+    ],
+    "2": [
+     "GP26",
+     111.525,
+     103.15
+    ]
+   }
+  },
+  "R71": {
+   "bounds": [
+    193.195,
+    81.045,
+    196.205,
+    82.555
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT4B",
+     193.875,
+     81.8
+    ],
+    [
+     "2",
+     "Net-(U4B--)",
+     195.525,
+     81.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT4B",
+     193.875,
+     81.8
+    ],
+    "2": [
+     "Net-(U4B--)",
+     195.525,
+     81.8
+    ]
+   }
+  },
+  "U4": {
+   "bounds": [
+    188.225,
+    84.345,
+    191.775,
+    89.03
+   ],
+   "value": "OPA2320AIDRGT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "orientation_degrees": 90.0,
+   "library": "WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm",
+   "pad_instances": [
+    [
+     "",
+     "",
+     189.5,
+     86.5
+    ],
+    [
+     "",
+     "",
+     190.5,
+     86.5
+    ],
+    [
+     "1",
+     "Net-(C31-Pad2)",
+     189.25,
+     87.8875
+    ],
+    [
+     "2",
+     "Net-(U4A--)",
+     189.75,
+     87.8875
+    ],
+    [
+     "3",
+     "VMID",
+     190.25,
+     87.8875
+    ],
+    [
+     "4",
+     "GND",
+     190.75,
+     87.8875
+    ],
+    [
+     "5",
+     "VMID",
+     190.75,
+     85.1125
+    ],
+    [
+     "6",
+     "Net-(U4B--)",
+     190.25,
+     85.1125
+    ],
+    [
+     "7",
+     "Net-(C36-Pad2)",
+     189.75,
+     85.1125
+    ],
+    [
+     "8",
+     "AVDD",
+     189.25,
+     85.1125
+    ],
+    [
+     "9",
+     "GND",
+     190.0,
+     86.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     190.5,
+     86.5
+    ],
+    "1": [
+     "Net-(C31-Pad2)",
+     189.25,
+     87.8875
+    ],
+    "2": [
+     "Net-(U4A--)",
+     189.75,
+     87.8875
+    ],
+    "3": [
+     "VMID",
+     190.25,
+     87.8875
+    ],
+    "4": [
+     "GND",
+     190.75,
+     87.8875
+    ],
+    "5": [
+     "VMID",
+     190.75,
+     85.1125
+    ],
+    "6": [
+     "Net-(U4B--)",
+     190.25,
+     85.1125
+    ],
+    "7": [
+     "Net-(C36-Pad2)",
+     189.75,
+     85.1125
+    ],
+    "8": [
+     "AVDD",
+     189.25,
+     85.1125
+    ],
+    "9": [
+     "GND",
+     190.0,
+     86.5
+    ]
+   }
+  },
+  "R428": {
+   "bounds": [
+    113.295,
+    85.095,
+    116.305,
+    86.605
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL_CTL",
+     115.625,
+     85.85
+    ],
+    [
+     "2",
+     "GND",
+     113.975,
+     85.85
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL_CTL",
+     115.625,
+     85.85
+    ],
+    "2": [
+     "GND",
+     113.975,
+     85.85
+    ]
+   }
+  },
+  "U11": {
+   "bounds": [
+    163.975,
+    108.03,
+    168.125,
+    111.655
+   ],
+   "value": "OPA365AIDBVR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "SOT-23-5",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U11-OUT)",
+     164.9125,
+     108.98
+    ],
+    [
+     "2",
+     "GND",
+     164.9125,
+     109.93
+    ],
+    [
+     "3",
+     "VMID",
+     164.9125,
+     110.88
+    ],
+    [
+     "4",
+     "Net-(U11-IN-)",
+     167.1875,
+     110.88
+    ],
+    [
+     "5",
+     "AVDD",
+     167.1875,
+     108.98
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U11-OUT)",
+     164.9125,
+     108.98
+    ],
+    "2": [
+     "GND",
+     164.9125,
+     109.93
+    ],
+    "3": [
+     "VMID",
+     164.9125,
+     110.88
+    ],
+    "4": [
+     "Net-(U11-IN-)",
+     167.1875,
+     110.88
+    ],
+    "5": [
+     "AVDD",
+     167.1875,
+     108.98
+    ]
+   }
+  },
+  "R22": {
+   "bounds": [
+    152.895,
+    84.045,
+    155.905,
+    85.555
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U2A--)",
+     155.225,
+     84.8
+    ],
+    [
+     "2",
+     "Net-(C11-Pad2)",
+     153.575,
+     84.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U2A--)",
+     155.225,
+     84.8
+    ],
+    "2": [
+     "Net-(C11-Pad2)",
+     153.575,
+     84.8
+    ]
+   }
+  },
+  "R13": {
+   "bounds": [
+    209.095,
+    104.255,
+    211.005,
+    105.245
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C6-Pad2)",
+     210.56,
+     104.75
+    ],
+    [
+     "2",
+     "AIN1P",
+     209.54,
+     104.75
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C6-Pad2)",
+     210.56,
+     104.75
+    ],
+    "2": [
+     "AIN1P",
+     209.54,
+     104.75
+    ]
+   }
+  },
+  "C410": {
+   "bounds": [
+    143.275,
+    88.875,
+    147.925,
+    92.125
+   ],
+   "value": "22u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_1210_3225Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     144.125,
+     90.5
+    ],
+    [
+     "2",
+     "GND",
+     147.075,
+     90.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     144.125,
+     90.5
+    ],
+    "2": [
+     "GND",
+     147.075,
+     90.5
+    ]
+   }
+  },
+  "R25": {
+   "bounds": [
+    204.095,
+    90.005,
+    206.005,
+    90.995
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     204.54,
+     90.5
+    ],
+    [
+     "2",
+     "AIN2P",
+     205.56,
+     90.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     204.54,
+     90.5
+    ],
+    "2": [
+     "AIN2P",
+     205.56,
+     90.5
+    ]
+   }
+  },
+  "U5": {
+   "bounds": [
+    202.925,
+    85.445,
+    206.475,
+    90.13
+   ],
+   "value": "OPA2320AIDRGT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "orientation_degrees": 90.0,
+   "library": "WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm",
+   "pad_instances": [
+    [
+     "",
+     "",
+     204.2,
+     87.6
+    ],
+    [
+     "",
+     "",
+     205.2,
+     87.6
+    ],
+    [
+     "1",
+     "Net-(U5A--)",
+     203.95,
+     88.9875
+    ],
+    [
+     "2",
+     "Net-(U5A--)",
+     204.45,
+     88.9875
+    ],
+    [
+     "3",
+     "Net-(U5A-+)",
+     204.95,
+     88.9875
+    ],
+    [
+     "4",
+     "GND",
+     205.45,
+     88.9875
+    ],
+    [
+     "5",
+     "VMID",
+     205.45,
+     86.2125
+    ],
+    [
+     "6",
+     "ADC_MID",
+     204.95,
+     86.2125
+    ],
+    [
+     "7",
+     "ADC_MID",
+     204.45,
+     86.2125
+    ],
+    [
+     "8",
+     "AVDD",
+     203.95,
+     86.2125
+    ],
+    [
+     "9",
+     "GND",
+     204.7,
+     87.6
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     205.2,
+     87.6
+    ],
+    "1": [
+     "Net-(U5A--)",
+     203.95,
+     88.9875
+    ],
+    "2": [
+     "Net-(U5A--)",
+     204.45,
+     88.9875
+    ],
+    "3": [
+     "Net-(U5A-+)",
+     204.95,
+     88.9875
+    ],
+    "4": [
+     "GND",
+     205.45,
+     88.9875
+    ],
+    "5": [
+     "VMID",
+     205.45,
+     86.2125
+    ],
+    "6": [
+     "ADC_MID",
+     204.95,
+     86.2125
+    ],
+    "7": [
+     "ADC_MID",
+     204.45,
+     86.2125
+    ],
+    "8": [
+     "AVDD",
+     203.95,
+     86.2125
+    ],
+    "9": [
+     "GND",
+     204.7,
+     87.6
+    ]
+   }
+  },
+  "R74": {
+   "bounds": [
+    203.955,
+    105.195,
+    204.945,
+    107.105
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     204.45,
+     106.66
+    ],
+    [
+     "2",
+     "AIN7N",
+     204.45,
+     105.64
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     204.45,
+     106.66
+    ],
+    "2": [
+     "AIN7N",
+     204.45,
+     105.64
+    ]
+   }
+  },
+  "C413": {
+   "bounds": [
+    140.175,
+    101.275,
+    144.825,
+    104.525
+   ],
+   "value": "22u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_1210_3225Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     141.025,
+     102.9
+    ],
+    [
+     "2",
+     "GND",
+     143.975,
+     102.9
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     141.025,
+     102.9
+    ],
+    "2": [
+     "GND",
+     143.975,
+     102.9
+    ]
+   }
+  },
+  "R404": {
+   "bounds": [
+    107.345,
+    108.645,
+    108.855,
+    111.655
+   ],
+   "value": "49.9k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/ILIM_SET",
+     108.1,
+     110.975
+    ],
+    [
+     "2",
+     "/RTN",
+     108.1,
+     109.325
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/ILIM_SET",
+     108.1,
+     110.975
+    ],
+    "2": [
+     "/RTN",
+     108.1,
+     109.325
+    ]
+   }
+  },
+  "C603": {
+   "bounds": [
+    165.465,
+    111.965,
+    167.335,
+    112.935
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U11-IN-)",
+     166.88,
+     112.45
+    ],
+    [
+     "2",
+     "Net-(U11-OUT)",
+     165.92,
+     112.45
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U11-IN-)",
+     166.88,
+     112.45
+    ],
+    "2": [
+     "Net-(U11-OUT)",
+     165.92,
+     112.45
+    ]
+   }
+  },
+  "C633": {
+   "bounds": [
+    182.665,
+    87.065,
+    184.535,
+    88.035
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U14-IN-)",
+     183.12,
+     87.55
+    ],
+    [
+     "2",
+     "Net-(U14-OUT)",
+     184.08,
+     87.55
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U14-IN-)",
+     183.12,
+     87.55
+    ],
+    "2": [
+     "Net-(U14-OUT)",
+     184.08,
+     87.55
+    ]
+   }
+  },
+  "C421": {
+   "bounds": [
+    133.745,
+    81.395,
+    135.255,
+    84.405
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     134.5,
+     83.675
+    ],
+    [
+     "2",
+     "GND",
+     134.5,
+     82.125
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     134.5,
+     83.675
+    ],
+    "2": [
+     "GND",
+     134.5,
+     82.125
+    ]
+   }
+  },
+  "R33": {
+   "bounds": [
+    202.045,
+    91.405,
+    203.955,
+    92.395
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C16-Pad2)",
+     202.49,
+     91.9
+    ],
+    [
+     "2",
+     "AIN3P",
+     203.51,
+     91.9
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C16-Pad2)",
+     202.49,
+     91.9
+    ],
+    "2": [
+     "AIN3P",
+     203.51,
+     91.9
+    ]
+   }
+  },
+  "C407": {
+   "bounds": [
+    136.425,
+    86.575,
+    138.775,
+    91.225
+   ],
+   "value": "10u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_1206_3216Metric",
+   "pad_instances": [
+    [
+     "1",
+     "BIAS",
+     137.6,
+     90.375
+    ],
+    [
+     "2",
+     "GND",
+     137.6,
+     87.425
+    ]
+   ],
+   "pads": {
+    "1": [
+     "BIAS",
+     137.6,
+     90.375
+    ],
+    "2": [
+     "GND",
+     137.6,
+     87.425
+    ]
+   }
+  },
+  "R46": {
+   "bounds": [
+    206.905,
+    85.545,
+    207.895,
+    87.455
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN4N",
+     207.4,
+     87.01
+    ],
+    [
+     "2",
+     "GND",
+     207.4,
+     85.99
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN4N",
+     207.4,
+     87.01
+    ],
+    "2": [
+     "GND",
+     207.4,
+     85.99
+    ]
+   }
+  },
+  "C601": {
+   "bounds": [
+    168.845,
+    107.545,
+    171.855,
+    109.055
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D11-K)",
+     171.125,
+     108.3
+    ],
+    [
+     "2",
+     "GND",
+     169.575,
+     108.3
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D11-K)",
+     171.125,
+     108.3
+    ],
+    "2": [
+     "GND",
+     169.575,
+     108.3
+    ]
+   }
+  },
+  "H5": {
+   "bounds": [
+    151.525,
+    108.025,
+    156.475,
+    112.975
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     154.0,
+     110.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     154.0,
+     110.5
+    ]
+   }
+  },
+  "R4": {
+   "bounds": [
+    209.095,
+    102.755,
+    211.005,
+    103.745
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     210.56,
+     103.25
+    ],
+    [
+     "2",
+     "AIN0N",
+     209.54,
+     103.25
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     210.56,
+     103.25
+    ],
+    "2": [
+     "AIN0N",
+     209.54,
+     103.25
+    ]
+   }
+  },
+  "D13": {
+   "bounds": [
+    175.725,
+    108.205,
+    177.875,
+    112.895
+   ],
+   "value": "FDS1010",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "FDS1010_Path3",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D13-A)",
+     176.8,
+     109.28
+    ],
+    [
+     "2",
+     "Net-(D13-K)",
+     176.8,
+     111.82
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D13-A)",
+     176.8,
+     109.28
+    ],
+    "2": [
+     "Net-(D13-K)",
+     176.8,
+     111.82
+    ]
+   }
+  },
+  "R511": {
+   "bounds": [
+    114.945,
+    107.995,
+    116.455,
+    111.005
+   ],
+   "value": "10k 0.1%",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     115.7,
+     110.325
+    ],
+    [
+     "2",
+     "Net-(R511-Pad2)",
+     115.7,
+     108.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     115.7,
+     110.325
+    ],
+    "2": [
+     "Net-(R511-Pad2)",
+     115.7,
+     108.675
+    ]
+   }
+  },
+  "U13": {
+   "bounds": [
+    181.875,
+    109.445,
+    186.025,
+    113.07
+   ],
+   "value": "OPA365AIDBVR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "SOT-23-5",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U13-OUT)",
+     185.0875,
+     112.12
+    ],
+    [
+     "2",
+     "GND",
+     185.0875,
+     111.17
+    ],
+    [
+     "3",
+     "VMID",
+     185.0875,
+     110.22
+    ],
+    [
+     "4",
+     "Net-(U13-IN-)",
+     182.8125,
+     110.22
+    ],
+    [
+     "5",
+     "AVDD",
+     182.8125,
+     112.12
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U13-OUT)",
+     185.0875,
+     112.12
+    ],
+    "2": [
+     "GND",
+     185.0875,
+     111.17
+    ],
+    "3": [
+     "VMID",
+     185.0875,
+     110.22
+    ],
+    "4": [
+     "Net-(U13-IN-)",
+     182.8125,
+     110.22
+    ],
+    "5": [
+     "AVDD",
+     182.8125,
+     112.12
+    ]
+   }
+  },
+  "C404": {
+   "bounds": [
+    123.425,
+    105.775,
+    125.775,
+    110.425
+   ],
+   "value": "10u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_1206_3216Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/PROTECTED",
+     124.6,
+     109.575
+    ],
+    [
+     "2",
+     "GND",
+     124.6,
+     106.625
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/PROTECTED",
+     124.6,
+     109.575
+    ],
+    "2": [
+     "GND",
+     124.6,
+     106.625
+    ]
+   }
+  },
+  "R411": {
+   "bounds": [
+    139.095,
+    87.645,
+    142.105,
+    89.155
+   ],
+   "value": "2k 0.1%",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/FB43",
+     141.425,
+     88.4
+    ],
+    [
+     "2",
+     "GND",
+     139.775,
+     88.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/FB43",
+     141.425,
+     88.4
+    ],
+    "2": [
+     "GND",
+     139.775,
+     88.4
+    ]
+   }
+  },
+  "R56": {
+   "bounds": [
+    202.895,
+    84.005,
+    204.805,
+    84.995
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN5N",
+     203.34,
+     84.5
+    ],
+    [
+     "2",
+     "GND",
+     204.36,
+     84.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN5N",
+     203.34,
+     84.5
+    ],
+    "2": [
+     "GND",
+     204.36,
+     84.5
+    ]
+   }
+  },
+  "C2": {
+   "bounds": [
+    208.665,
+    97.105,
+    209.635,
+    98.975
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN0P",
+     209.15,
+     98.52
+    ],
+    [
+     "2",
+     "AIN0N",
+     209.15,
+     97.56
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN0P",
+     209.15,
+     98.52
+    ],
+    "2": [
+     "AIN0N",
+     209.15,
+     97.56
+    ]
+   }
+  },
+  "R602": {
+   "bounds": [
+    168.595,
+    113.395,
+    171.605,
+    114.905
+   ],
+   "value": "3M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D11-A)",
+     170.925,
+     114.15
+    ],
+    [
+     "2",
+     "GND",
+     169.275,
+     114.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D11-A)",
+     170.925,
+     114.15
+    ],
+    "2": [
+     "GND",
+     169.275,
+     114.15
+    ]
+   }
+  },
+  "R75": {
+   "bounds": [
+    187.555,
+    105.595,
+    188.545,
+    107.505
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     188.05,
+     107.06
+    ],
+    [
+     "2",
+     "AIN7P",
+     188.05,
+     106.04
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     188.05,
+     107.06
+    ],
+    "2": [
+     "AIN7P",
+     188.05,
+     106.04
+    ]
+   }
+  },
+  "C70": {
+   "bounds": [
+    149.795,
+    117.745,
+    152.805,
+    119.255
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT1A",
+     150.525,
+     118.5
+    ],
+    [
+     "2",
+     "Net-(C70-Pad2)",
+     152.075,
+     118.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT1A",
+     150.525,
+     118.5
+    ],
+    "2": [
+     "Net-(C70-Pad2)",
+     152.075,
+     118.5
+    ]
+   }
+  },
+  "U47": {
+   "bounds": [
+    126.375,
+    97.06,
+    134.125,
+    102.775
+   ],
+   "value": "TXU0304PWR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "TSSOP-14_4.4x5mm_P0.65mm",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     127.3875,
+     98.05
+    ],
+    [
+     "10",
+     "/CARD_DAT0",
+     133.1125,
+     100.65
+    ],
+    [
+     "11",
+     "/SD_CS_DR",
+     133.1125,
+     100.0
+    ],
+    [
+     "12",
+     "/SD_CMD_DR",
+     133.1125,
+     99.35
+    ],
+    [
+     "13",
+     "/SD_CLK_DR",
+     133.1125,
+     98.7
+    ],
+    [
+     "14",
+     "SD_3V3",
+     133.1125,
+     98.05
+    ],
+    [
+     "2",
+     "GP10",
+     127.3875,
+     98.7
+    ],
+    [
+     "3",
+     "GP11",
+     127.3875,
+     99.35
+    ],
+    [
+     "4",
+     "GP13",
+     127.3875,
+     100.0
+    ],
+    [
+     "5",
+     "/SD_RX",
+     127.3875,
+     100.65
+    ],
+    [
+     "6",
+     "unconnected-(U47-NC-Pad6)",
+     127.3875,
+     101.3
+    ],
+    [
+     "7",
+     "GND",
+     127.3875,
+     101.95
+    ],
+    [
+     "8",
+     "GP14",
+     133.1125,
+     101.95
+    ],
+    [
+     "9",
+     "unconnected-(U47-NC-Pad9)",
+     133.1125,
+     101.3
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     127.3875,
+     98.05
+    ],
+    "2": [
+     "GP10",
+     127.3875,
+     98.7
+    ],
+    "3": [
+     "GP11",
+     127.3875,
+     99.35
+    ],
+    "4": [
+     "GP13",
+     127.3875,
+     100.0
+    ],
+    "5": [
+     "/SD_RX",
+     127.3875,
+     100.65
+    ],
+    "6": [
+     "unconnected-(U47-NC-Pad6)",
+     127.3875,
+     101.3
+    ],
+    "7": [
+     "GND",
+     127.3875,
+     101.95
+    ],
+    "8": [
+     "GP14",
+     133.1125,
+     101.95
+    ],
+    "9": [
+     "unconnected-(U47-NC-Pad9)",
+     133.1125,
+     101.3
+    ],
+    "10": [
+     "/CARD_DAT0",
+     133.1125,
+     100.65
+    ],
+    "11": [
+     "/SD_CS_DR",
+     133.1125,
+     100.0
+    ],
+    "12": [
+     "/SD_CMD_DR",
+     133.1125,
+     99.35
+    ],
+    "13": [
+     "/SD_CLK_DR",
+     133.1125,
+     98.7
+    ],
+    "14": [
+     "SD_3V3",
+     133.1125,
+     98.05
+    ]
+   }
+  },
+  "R24": {
+   "bounds": [
+    206.455,
+    90.445,
+    207.445,
+    92.355
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     206.95,
+     91.91
+    ],
+    [
+     "2",
+     "AIN2N",
+     206.95,
+     90.89
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     206.95,
+     91.91
+    ],
+    "2": [
+     "AIN2N",
+     206.95,
+     90.89
+    ]
+   }
+  },
+  "H4": {
+   "bounds": [
+    192.525,
+    93.425,
+    197.475,
+    98.375
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     195.0,
+     95.9
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     195.0,
+     95.9
+    ]
+   }
+  },
+  "C427": {
+   "bounds": [
+    107.445,
+    87.795,
+    108.955,
+    90.805
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     108.2,
+     90.075
+    ],
+    [
+     "2",
+     "GND",
+     108.2,
+     88.525
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     108.2,
+     90.075
+    ],
+    "2": [
+     "GND",
+     108.2,
+     88.525
+    ]
+   }
+  },
+  "R420": {
+   "bounds": [
+    130.495,
+    82.645,
+    133.505,
+    84.155
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/CLK_DRIVE",
+     131.175,
+     83.4
+    ],
+    [
+     "2",
+     "ADC_SCLK",
+     132.825,
+     83.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/CLK_DRIVE",
+     131.175,
+     83.4
+    ],
+    "2": [
+     "ADC_SCLK",
+     132.825,
+     83.4
+    ]
+   }
+  },
+  "C624": {
+   "bounds": [
+    179.464999,
+    110.515,
+    181.334999,
+    111.485
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL",
+     179.919999,
+     111.0
+    ],
+    [
+     "2",
+     "Net-(U13-IN-)",
+     180.879999,
+     111.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL",
+     179.919999,
+     111.0
+    ],
+    "2": [
+     "Net-(U13-IN-)",
+     180.879999,
+     111.0
+    ]
+   }
+  },
+  "R612": {
+   "bounds": [
+    168.595,
+    92.295,
+    171.605,
+    93.805
+   ],
+   "value": "3M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D12-A)",
+     170.925,
+     93.05
+    ],
+    [
+     "2",
+     "GND",
+     169.275,
+     93.05
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D12-A)",
+     170.925,
+     93.05
+    ],
+    "2": [
+     "GND",
+     169.275,
+     93.05
+    ]
+   }
+  },
+  "J4": {
+   "bounds": [
+    128.625,
+    105.625,
+    144.375,
+    120.675
+   ],
+   "value": "Waveform card",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Connector_Card.3dshapes/microSD_HC_Molex_47219-2001.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Connector_Card.3dshapes/microSD_HC_Molex_47219-2001.step"
+   ],
+   "orientation_degrees": 0.0,
+   "library": "microSD_HC_Molex_47219-2001_Hand",
+   "pad_instances": [
+    [
+     "1",
+     "/CARD_DAT2",
+     133.295,
+     111.05
+    ],
+    [
+     "2",
+     "/CARD_CS",
+     134.395,
+     111.05
+    ],
+    [
+     "3",
+     "/CARD_CMD",
+     135.495,
+     111.05
+    ],
+    [
+     "4",
+     "SD_3V3",
+     136.595,
+     111.05
+    ],
+    [
+     "5",
+     "/CARD_CLK",
+     137.695,
+     111.05
+    ],
+    [
+     "6",
+     "GND",
+     138.795,
+     111.05
+    ],
+    [
+     "7",
+     "/CARD_DAT0",
+     139.895,
+     111.05
+    ],
+    [
+     "8",
+     "/CARD_DAT1",
+     140.995,
+     111.05
+    ],
+    [
+     "SH",
+     "GND",
+     129.625,
+     108.45
+    ],
+    [
+     "SH",
+     "GND",
+     129.625,
+     116.75
+    ],
+    [
+     "SH",
+     "GND",
+     143.375,
+     108.45
+    ],
+    [
+     "SH",
+     "GND",
+     143.375,
+     116.75
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/CARD_DAT2",
+     133.295,
+     111.05
+    ],
+    "2": [
+     "/CARD_CS",
+     134.395,
+     111.05
+    ],
+    "3": [
+     "/CARD_CMD",
+     135.495,
+     111.05
+    ],
+    "4": [
+     "SD_3V3",
+     136.595,
+     111.05
+    ],
+    "5": [
+     "/CARD_CLK",
+     137.695,
+     111.05
+    ],
+    "6": [
+     "GND",
+     138.795,
+     111.05
+    ],
+    "7": [
+     "/CARD_DAT0",
+     139.895,
+     111.05
+    ],
+    "8": [
+     "/CARD_DAT1",
+     140.995,
+     111.05
+    ],
+    "SH": [
+     "GND",
+     143.375,
+     116.75
+    ]
+   }
+  },
+  "C26": {
+   "bounds": [
+    190.265,
+    109.815,
+    192.135,
+    110.785
+   ],
+   "value": "220p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U3B--)",
+     191.68,
+     110.3
+    ],
+    [
+     "2",
+     "Net-(C26-Pad2)",
+     190.72,
+     110.3
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U3B--)",
+     191.68,
+     110.3
+    ],
+    "2": [
+     "Net-(C26-Pad2)",
+     190.72,
+     110.3
+    ]
+   }
+  },
+  "C424": {
+   "bounds": [
+    127.045,
+    103.345,
+    130.055,
+    104.855
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     129.325,
+     104.1
+    ],
+    [
+     "2",
+     "GND",
+     127.775,
+     104.1
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     129.325,
+     104.1
+    ],
+    "2": [
+     "GND",
+     127.775,
+     104.1
+    ]
+   }
+  },
+  "R436": {
+   "bounds": [
+    124.745,
+    88.345,
+    127.755,
+    89.855
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP12",
+     127.075,
+     89.1
+    ],
+    [
+     "2",
+     "GND",
+     125.425,
+     89.1
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP12",
+     127.075,
+     89.1
+    ],
+    "2": [
+     "GND",
+     125.425,
+     89.1
+    ]
+   }
+  },
+  "C635": {
+   "bounds": [
+    182.295,
+    92.065,
+    185.305,
+    93.575
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     183.025,
+     92.82
+    ],
+    [
+     "2",
+     "GND",
+     184.575,
+     92.82
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     183.025,
+     92.82
+    ],
+    "2": [
+     "GND",
+     184.575,
+     92.82
+    ]
+   }
+  },
+  "R54": {
+   "bounds": [
+    198.395,
+    84.905,
+    200.305,
+    85.895
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     198.84,
+     85.4
+    ],
+    [
+     "2",
+     "AIN5N",
+     199.86,
+     85.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     198.84,
+     85.4
+    ],
+    "2": [
+     "AIN5N",
+     199.86,
+     85.4
+    ]
+   }
+  },
+  "R437": {
+   "bounds": [
+    130.295,
+    103.845,
+    133.305,
+    105.355
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     132.625,
+     104.6
+    ],
+    [
+     "2",
+     "/CARD_DAT2",
+     130.975,
+     104.6
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     132.625,
+     104.6
+    ],
+    "2": [
+     "/CARD_DAT2",
+     130.975,
+     104.6
+    ]
+   }
+  },
+  "C408": {
+   "bounds": [
+    147.145,
+    84.095,
+    148.655,
+    87.105
+   ],
+   "value": "10n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/NR43",
+     147.9,
+     86.375
+    ],
+    [
+     "2",
+     "GND",
+     147.9,
+     84.825
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/NR43",
+     147.9,
+     86.375
+    ],
+    "2": [
+     "GND",
+     147.9,
+     84.825
+    ]
+   }
+  },
+  "C59": {
+   "bounds": [
+    208.745,
+    99.195,
+    210.255,
+    102.205
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     209.5,
+     99.925
+    ],
+    [
+     "2",
+     "GND",
+     209.5,
+     101.475
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     209.5,
+     99.925
+    ],
+    "2": [
+     "GND",
+     209.5,
+     101.475
+    ]
+   }
+  },
+  "R15": {
+   "bounds": [
+    207.495,
+    106.755,
+    209.405,
+    107.745
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     208.96,
+     107.25
+    ],
+    [
+     "2",
+     "AIN1P",
+     207.94,
+     107.25
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     208.96,
+     107.25
+    ],
+    "2": [
+     "AIN1P",
+     207.94,
+     107.25
+    ]
+   }
+  },
+  "R51": {
+   "bounds": [
+    190.445,
+    106.295,
+    191.955,
+    109.305
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT3B",
+     191.2,
+     108.625
+    ],
+    [
+     "2",
+     "Net-(U3B--)",
+     191.2,
+     106.975
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT3B",
+     191.2,
+     108.625
+    ],
+    "2": [
+     "Net-(U3B--)",
+     191.2,
+     106.975
+    ]
+   }
+  },
+  "R52": {
+   "bounds": [
+    193.195,
+    114.245,
+    196.205,
+    115.755
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U3B--)",
+     195.525,
+     115.0
+    ],
+    [
+     "2",
+     "Net-(C26-Pad2)",
+     193.875,
+     115.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U3B--)",
+     195.525,
+     115.0
+    ],
+    "2": [
+     "Net-(C26-Pad2)",
+     193.875,
+     115.0
+    ]
+   }
+  },
+  "C12": {
+   "bounds": [
+    206.445,
+    92.665,
+    208.315,
+    93.635
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN2P",
+     207.86,
+     93.15
+    ],
+    [
+     "2",
+     "AIN2N",
+     206.9,
+     93.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN2P",
+     207.86,
+     93.15
+    ],
+    "2": [
+     "AIN2N",
+     206.9,
+     93.15
+    ]
+   }
+  },
+  "R85": {
+   "bounds": [
+    209.705,
+    89.545,
+    210.695,
+    91.455
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U5A-+)",
+     210.2,
+     91.01
+    ],
+    [
+     "2",
+     "GND",
+     210.2,
+     89.99
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U5A-+)",
+     210.2,
+     91.01
+    ],
+    "2": [
+     "GND",
+     210.2,
+     89.99
+    ]
+   }
+  },
+  "R613": {
+   "bounds": [
+    164.695,
+    92.095,
+    168.105,
+    94.045
+   ],
+   "value": "20M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U12-IN-)",
+     167.3125,
+     93.07
+    ],
+    [
+     "2",
+     "Net-(U12-OUT)",
+     165.4875,
+     93.07
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U12-IN-)",
+     167.3125,
+     93.07
+    ],
+    "2": [
+     "Net-(U12-OUT)",
+     165.4875,
+     93.07
+    ]
+   }
+  },
+  "R414": {
+   "bounds": [
+    148.695,
+    100.895,
+    151.705,
+    102.405
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_ENABLE",
+     149.375,
+     101.65
+    ],
+    [
+     "2",
+     "GND",
+     151.025,
+     101.65
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_ENABLE",
+     149.375,
+     101.65
+    ],
+    "2": [
+     "GND",
+     151.025,
+     101.65
+    ]
+   }
+  },
+  "C426": {
+   "bounds": [
+    145.295,
+    105.795,
+    148.305,
+    107.305
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     147.575,
+     106.55
+    ],
+    [
+     "2",
+     "GND",
+     146.025,
+     106.55
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     147.575,
+     106.55
+    ],
+    "2": [
+     "GND",
+     146.025,
+     106.55
+    ]
+   }
+  },
+  "C402": {
+   "bounds": [
+    116.795,
+    110.625,
+    119.805,
+    112.135
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/BOOT",
+     117.525,
+     111.38
+    ],
+    [
+     "2",
+     "/SW",
+     119.075,
+     111.38
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/BOOT",
+     117.525,
+     111.38
+    ],
+    "2": [
+     "/SW",
+     119.075,
+     111.38
+    ]
+   }
+  },
+  "C615": {
+   "bounds": [
+    164.695,
+    85.325,
+    167.705,
+    86.835
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     166.975,
+     86.08
+    ],
+    [
+     "2",
+     "GND",
+     165.425,
+     86.08
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     166.975,
+     86.08
+    ],
+    "2": [
+     "GND",
+     165.425,
+     86.08
+    ]
+   }
+  },
+  "R35": {
+   "bounds": [
+    201.505,
+    87.545,
+    202.495,
+    89.455
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     202.0,
+     89.01
+    ],
+    [
+     "2",
+     "AIN3P",
+     202.0,
+     87.99
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     202.0,
+     89.01
+    ],
+    "2": [
+     "AIN3P",
+     202.0,
+     87.99
+    ]
+   }
+  },
+  "R61": {
+   "bounds": [
+    185.495,
+    92.245,
+    188.505,
+    93.755
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C73-Pad2)",
+     186.175,
+     93.0
+    ],
+    [
+     "2",
+     "Net-(U4A--)",
+     187.825,
+     93.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C73-Pad2)",
+     186.175,
+     93.0
+    ],
+    "2": [
+     "Net-(U4A--)",
+     187.825,
+     93.0
+    ]
+   }
+  },
+  "R44": {
+   "bounds": [
+    199.905,
+    87.945,
+    200.895,
+    89.855
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     200.4,
+     89.41
+    ],
+    [
+     "2",
+     "AIN4N",
+     200.4,
+     88.39
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     200.4,
+     89.41
+    ],
+    "2": [
+     "AIN4N",
+     200.4,
+     88.39
+    ]
+   }
+  },
+  "R76": {
+   "bounds": [
+    185.555,
+    95.695,
+    186.545,
+    97.605
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN7N",
+     186.05,
+     97.16
+    ],
+    [
+     "2",
+     "GND",
+     186.05,
+     96.14
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN7N",
+     186.05,
+     97.16
+    ],
+    "2": [
+     "GND",
+     186.05,
+     96.14
+    ]
+   }
+  },
+  "H6": {
+   "bounds": [
+    151.525,
+    87.025,
+    156.475,
+    91.975
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     154.0,
+     89.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     154.0,
+     89.5
+    ]
+   }
+  },
+  "C425": {
+   "bounds": [
+    145.575,
+    107.825,
+    148.825,
+    112.475
+   ],
+   "value": "22u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_1210_3225Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     147.2,
+     111.625
+    ],
+    [
+     "2",
+     "GND",
+     147.2,
+     108.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     147.2,
+     111.625
+    ],
+    "2": [
+     "GND",
+     147.2,
+     108.675
+    ]
+   }
+  },
+  "R421": {
+   "bounds": [
+    126.995,
+    82.645,
+    130.005,
+    84.155
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/DIN_DRIVE",
+     127.675,
+     83.4
+    ],
+    [
+     "2",
+     "ADC_DIN",
+     129.325,
+     83.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/DIN_DRIVE",
+     127.675,
+     83.4
+    ],
+    "2": [
+     "ADC_DIN",
+     129.325,
+     83.4
+    ]
+   }
+  },
+  "R433": {
+   "bounds": [
+    135.995,
+    92.895,
+    137.505,
+    95.905
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/SD_RX",
+     136.75,
+     95.225
+    ],
+    [
+     "2",
+     "GP12",
+     136.75,
+     93.575
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SD_RX",
+     136.75,
+     95.225
+    ],
+    "2": [
+     "GP12",
+     136.75,
+     93.575
+    ]
+   }
+  },
+  "U12": {
+   "bounds": [
+    163.975,
+    86.93,
+    168.125,
+    90.555
+   ],
+   "value": "OPA365AIDBVR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "SOT-23-5",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U12-OUT)",
+     164.9125,
+     87.88
+    ],
+    [
+     "2",
+     "GND",
+     164.9125,
+     88.83
+    ],
+    [
+     "3",
+     "VMID",
+     164.9125,
+     89.78
+    ],
+    [
+     "4",
+     "Net-(U12-IN-)",
+     167.1875,
+     89.78
+    ],
+    [
+     "5",
+     "AVDD",
+     167.1875,
+     87.88
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U12-OUT)",
+     164.9125,
+     87.88
+    ],
+    "2": [
+     "GND",
+     164.9125,
+     88.83
+    ],
+    "3": [
+     "VMID",
+     164.9125,
+     89.78
+    ],
+    "4": [
+     "Net-(U12-IN-)",
+     167.1875,
+     89.78
+    ],
+    "5": [
+     "AVDD",
+     167.1875,
+     87.88
+    ]
+   }
+  },
+  "C17": {
+   "bounds": [
+    204.435,
+    92.665,
+    206.305,
+    93.635
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN3P",
+     204.89,
+     93.15
+    ],
+    [
+     "2",
+     "AIN3N",
+     205.85,
+     93.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN3P",
+     204.89,
+     93.15
+    ],
+    "2": [
+     "AIN3N",
+     205.85,
+     93.15
+    ]
+   }
+  },
+  "C32": {
+   "bounds": [
+    198.315,
+    94.965,
+    199.285,
+    96.835
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN6P",
+     198.8,
+     95.42
+    ],
+    [
+     "2",
+     "AIN6N",
+     198.8,
+     96.38
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN6P",
+     198.8,
+     95.42
+    ],
+    "2": [
+     "AIN6N",
+     198.8,
+     96.38
+    ]
+   }
+  },
+  "R32": {
+   "bounds": [
+    163.495,
+    83.245,
+    166.505,
+    84.755
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U2B--)",
+     165.825,
+     84.0
+    ],
+    [
+     "2",
+     "Net-(C16-Pad2)",
+     164.175,
+     84.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U2B--)",
+     165.825,
+     84.0
+    ],
+    "2": [
+     "Net-(C16-Pad2)",
+     164.175,
+     84.0
+    ]
+   }
+  },
+  "R31": {
+   "bounds": [
+    162.995,
+    81.045,
+    166.005,
+    82.555
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT2B",
+     163.675,
+     81.8
+    ],
+    [
+     "2",
+     "Net-(U2B--)",
+     165.325,
+     81.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT2B",
+     163.675,
+     81.8
+    ],
+    "2": [
+     "Net-(U2B--)",
+     165.325,
+     81.8
+    ]
+   }
+  },
+  "C58": {
+   "bounds": [
+    206.895,
+    83.845,
+    209.905,
+    85.355
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     209.175,
+     84.6
+    ],
+    [
+     "2",
+     "GND",
+     207.625,
+     84.6
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     209.175,
+     84.6
+    ],
+    "2": [
+     "GND",
+     207.625,
+     84.6
+    ]
+   }
+  },
+  "C401": {
+   "bounds": [
+    123.445,
+    100.845,
+    124.955,
+    103.855
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/SLEW",
+     124.2,
+     103.125
+    ],
+    [
+     "2",
+     "/RTN",
+     124.2,
+     101.575
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SLEW",
+     124.2,
+     103.125
+    ],
+    "2": [
+     "/RTN",
+     124.2,
+     101.575
+    ]
+   }
+  },
+  "R12": {
+   "bounds": [
+    162.745,
+    112.995,
+    164.255,
+    116.005
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U1B--)",
+     163.5,
+     115.325
+    ],
+    [
+     "2",
+     "Net-(C6-Pad2)",
+     163.5,
+     113.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U1B--)",
+     163.5,
+     115.325
+    ],
+    "2": [
+     "Net-(C6-Pad2)",
+     163.5,
+     113.675
+    ]
+   }
+  },
+  "R45": {
+   "bounds": [
+    200.545,
+    86.005,
+    202.455,
+    86.995
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     200.99,
+     86.5
+    ],
+    [
+     "2",
+     "AIN4P",
+     202.01,
+     86.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     200.99,
+     86.5
+    ],
+    "2": [
+     "AIN4P",
+     202.01,
+     86.5
+    ]
+   }
+  },
+  "R16": {
+   "bounds": [
+    208.455,
+    91.395,
+    209.445,
+    93.305
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN1N",
+     208.95,
+     92.86
+    ],
+    [
+     "2",
+     "GND",
+     208.95,
+     91.84
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN1N",
+     208.95,
+     92.86
+    ],
+    "2": [
+     "GND",
+     208.95,
+     91.84
+    ]
+   }
+  },
+  "C50": {
+   "bounds": [
+    198.045,
+    99.095,
+    199.555,
+    102.105
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U6-REFIN)",
+     198.8,
+     99.825
+    ],
+    [
+     "2",
+     "GND",
+     198.8,
+     101.375
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U6-REFIN)",
+     198.8,
+     99.825
+    ],
+    "2": [
+     "GND",
+     198.8,
+     101.375
+    ]
+   }
+  },
+  "D14": {
+   "bounds": [
+    175.725,
+    87.105,
+    177.875,
+    91.795
+   ],
+   "value": "FDS1010",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "FDS1010_Path4",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D14-A)",
+     176.8,
+     88.18
+    ],
+    [
+     "2",
+     "Net-(D14-K)",
+     176.8,
+     90.72
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D14-A)",
+     176.8,
+     88.18
+    ],
+    "2": [
+     "Net-(D14-K)",
+     176.8,
+     90.72
+    ]
+   }
+  },
+  "RT1": {
+   "bounds": [
+    107.995,
+    81.425,
+    111.405,
+    83.375
+   ],
+   "value": "10k NTC",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(R510-Pad2)",
+     108.7875,
+     82.4
+    ],
+    [
+     "2",
+     "GND",
+     110.6125,
+     82.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(R510-Pad2)",
+     108.7875,
+     82.4
+    ],
+    "2": [
+     "GND",
+     110.6125,
+     82.4
+    ]
+   }
+  },
+  "C31": {
+   "bounds": [
+    186.815,
+    86.365,
+    187.785,
+    88.235
+   ],
+   "value": "100p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U4A--)",
+     187.3,
+     87.78
+    ],
+    [
+     "2",
+     "Net-(C31-Pad2)",
+     187.3,
+     86.82
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U4A--)",
+     187.3,
+     87.78
+    ],
+    "2": [
+     "Net-(C31-Pad2)",
+     187.3,
+     86.82
+    ]
+   }
+  },
+  "R441": {
+   "bounds": [
+    145.145,
+    102.095,
+    146.655,
+    105.105
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     145.9,
+     104.425
+    ],
+    [
+     "2",
+     "/CARD_CMD",
+     145.9,
+     102.775
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     145.9,
+     104.425
+    ],
+    "2": [
+     "/CARD_CMD",
+     145.9,
+     102.775
+    ]
+   }
+  },
+  "C409": {
+   "bounds": [
+    140.975,
+    81.825,
+    145.625,
+    84.175
+   ],
+   "value": "10u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_1206_3216Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     141.825,
+     83.0
+    ],
+    [
+     "2",
+     "GND",
+     144.775,
+     83.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     141.825,
+     83.0
+    ],
+    "2": [
+     "GND",
+     144.775,
+     83.0
+    ]
+   }
+  },
+  "U44": {
+   "bounds": [
+    142.225,
+    96.75,
+    146.175,
+    100.725
+   ],
+   "value": "TPS7A8101DRBT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DRB0008A.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DRB0008A.step"
+   ],
+   "orientation_degrees": 0.0,
+   "library": "Texas_DRB0008A",
+   "pad_instances": [
+    [
+     "",
+     "",
+     143.875,
+     97.413
+    ],
+    [
+     "",
+     "",
+     143.875,
+     100.087
+    ],
+    [
+     "",
+     "",
+     144.2,
+     98.75
+    ],
+    [
+     "",
+     "",
+     144.525,
+     97.413
+    ],
+    [
+     "",
+     "",
+     144.525,
+     100.087
+    ],
+    [
+     "1",
+     "SD_3V3",
+     142.8,
+     97.775
+    ],
+    [
+     "2",
+     "SD_3V3",
+     142.8,
+     98.425
+    ],
+    [
+     "3",
+     "/FB44",
+     142.8,
+     99.075
+    ],
+    [
+     "4",
+     "GND",
+     142.8,
+     99.725
+    ],
+    [
+     "5",
+     "/SD_LDO_EN",
+     145.6,
+     99.725
+    ],
+    [
+     "6",
+     "/NR44",
+     145.6,
+     99.075
+    ],
+    [
+     "7",
+     "/V5",
+     145.6,
+     98.425
+    ],
+    [
+     "8",
+     "/V5",
+     145.6,
+     97.775
+    ],
+    [
+     "9",
+     "GND",
+     143.7,
+     98.75
+    ],
+    [
+     "9",
+     "GND",
+     143.875,
+     97.5625
+    ],
+    [
+     "9",
+     "GND",
+     143.875,
+     99.9375
+    ],
+    [
+     "9",
+     "GND",
+     144.2,
+     98.125
+    ],
+    [
+     "9",
+     "GND",
+     144.2,
+     98.75
+    ],
+    [
+     "9",
+     "GND",
+     144.2,
+     98.75
+    ],
+    [
+     "9",
+     "GND",
+     144.2,
+     99.375
+    ],
+    [
+     "9",
+     "GND",
+     144.525,
+     97.5625
+    ],
+    [
+     "9",
+     "GND",
+     144.525,
+     99.9375
+    ],
+    [
+     "9",
+     "GND",
+     144.7,
+     98.75
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     144.525,
+     100.087
+    ],
+    "1": [
+     "SD_3V3",
+     142.8,
+     97.775
+    ],
+    "2": [
+     "SD_3V3",
+     142.8,
+     98.425
+    ],
+    "3": [
+     "/FB44",
+     142.8,
+     99.075
+    ],
+    "4": [
+     "GND",
+     142.8,
+     99.725
+    ],
+    "5": [
+     "/SD_LDO_EN",
+     145.6,
+     99.725
+    ],
+    "6": [
+     "/NR44",
+     145.6,
+     99.075
+    ],
+    "7": [
+     "/V5",
+     145.6,
+     98.425
+    ],
+    "8": [
+     "/V5",
+     145.6,
+     97.775
+    ],
+    "9": [
+     "GND",
+     144.7,
+     98.75
+    ]
+   }
+  },
+  "U43": {
+   "bounds": [
+    142.625,
+    84.5,
+    146.575,
+    88.475
+   ],
+   "value": "TPS7A8101DRBT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DRB0008A.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DRB0008A.step"
+   ],
+   "orientation_degrees": 0.0,
+   "library": "Texas_DRB0008A",
+   "pad_instances": [
+    [
+     "",
+     "",
+     144.275,
+     85.163
+    ],
+    [
+     "",
+     "",
+     144.275,
+     87.837
+    ],
+    [
+     "",
+     "",
+     144.6,
+     86.5
+    ],
+    [
+     "",
+     "",
+     144.925,
+     85.163
+    ],
+    [
+     "",
+     "",
+     144.925,
+     87.837
+    ],
+    [
+     "1",
+     "AVDD",
+     143.2,
+     85.525
+    ],
+    [
+     "2",
+     "AVDD",
+     143.2,
+     86.175
+    ],
+    [
+     "3",
+     "/FB43",
+     143.2,
+     86.825
+    ],
+    [
+     "4",
+     "GND",
+     143.2,
+     87.475
+    ],
+    [
+     "5",
+     "/V5",
+     146.0,
+     87.475
+    ],
+    [
+     "6",
+     "/NR43",
+     146.0,
+     86.825
+    ],
+    [
+     "7",
+     "/V5",
+     146.0,
+     86.175
+    ],
+    [
+     "8",
+     "/V5",
+     146.0,
+     85.525
+    ],
+    [
+     "9",
+     "GND",
+     144.1,
+     86.5
+    ],
+    [
+     "9",
+     "GND",
+     144.275,
+     85.3125
+    ],
+    [
+     "9",
+     "GND",
+     144.275,
+     87.6875
+    ],
+    [
+     "9",
+     "GND",
+     144.6,
+     85.875
+    ],
+    [
+     "9",
+     "GND",
+     144.6,
+     86.5
+    ],
+    [
+     "9",
+     "GND",
+     144.6,
+     86.5
+    ],
+    [
+     "9",
+     "GND",
+     144.6,
+     87.125
+    ],
+    [
+     "9",
+     "GND",
+     144.925,
+     85.3125
+    ],
+    [
+     "9",
+     "GND",
+     144.925,
+     87.6875
+    ],
+    [
+     "9",
+     "GND",
+     145.1,
+     86.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     144.925,
+     87.837
+    ],
+    "1": [
+     "AVDD",
+     143.2,
+     85.525
+    ],
+    "2": [
+     "AVDD",
+     143.2,
+     86.175
+    ],
+    "3": [
+     "/FB43",
+     143.2,
+     86.825
+    ],
+    "4": [
+     "GND",
+     143.2,
+     87.475
+    ],
+    "5": [
+     "/V5",
+     146.0,
+     87.475
+    ],
+    "6": [
+     "/NR43",
+     146.0,
+     86.825
+    ],
+    "7": [
+     "/V5",
+     146.0,
+     86.175
+    ],
+    "8": [
+     "/V5",
+     146.0,
+     85.525
+    ],
+    "9": [
+     "GND",
+     145.1,
+     86.5
+    ]
+   }
+  },
+  "R55": {
+   "bounds": [
+    200.495,
+    84.505,
+    202.405,
+    85.495
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GND",
+     200.94,
+     85.0
+    ],
+    [
+     "2",
+     "AIN5P",
+     201.96,
+     85.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GND",
+     200.94,
+     85.0
+    ],
+    "2": [
+     "AIN5P",
+     201.96,
+     85.0
+    ]
+   }
+  },
+  "R62": {
+   "bounds": [
+    188.345,
+    88.795,
+    189.855,
+    91.805
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U4A--)",
+     189.1,
+     91.125
+    ],
+    [
+     "2",
+     "Net-(C31-Pad2)",
+     189.1,
+     89.475
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U4A--)",
+     189.1,
+     91.125
+    ],
+    "2": [
+     "Net-(C31-Pad2)",
+     189.1,
+     89.475
+    ]
+   }
+  },
+  "R623": {
+   "bounds": [
+    181.895,
+    105.955,
+    185.305,
+    107.905
+   ],
+   "value": "20M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U13-IN-)",
+     182.6875,
+     106.93
+    ],
+    [
+     "2",
+     "Net-(U13-OUT)",
+     184.5125,
+     106.93
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U13-IN-)",
+     182.6875,
+     106.93
+    ],
+    "2": [
+     "Net-(U13-OUT)",
+     184.5125,
+     106.93
+    ]
+   }
+  },
+  "R624": {
+   "bounds": [
+    186.495,
+    109.715,
+    188.005,
+    112.725
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U13-OUT)",
+     187.25,
+     110.395
+    ],
+    [
+     "2",
+     "OUT3B",
+     187.25,
+     112.045
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U13-OUT)",
+     187.25,
+     110.395
+    ],
+    "2": [
+     "OUT3B",
+     187.25,
+     112.045
+    ]
+   }
+  },
+  "J2": {
+   "bounds": [
+    161.625,
+    100.375,
+    188.375,
+    102.625
+   ],
+   "value": "Upright solder joint",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "Upright_Joint_18",
+   "pad_instances": [
+    [
+     "1",
+     "OUT1A",
+     162.25,
+     101.5
+    ],
+    [
+     "10",
+     "GND",
+     175.75,
+     101.5
+    ],
+    [
+     "11",
+     "BIAS",
+     177.25,
+     101.5
+    ],
+    [
+     "12",
+     "GND",
+     178.75,
+     101.5
+    ],
+    [
+     "13",
+     "VMID",
+     180.25,
+     101.5
+    ],
+    [
+     "14",
+     "GND",
+     181.75,
+     101.5
+    ],
+    [
+     "15",
+     "TEMP_UP",
+     183.25,
+     101.5
+    ],
+    [
+     "16",
+     "GND",
+     184.75,
+     101.5
+    ],
+    [
+     "17",
+     "CAL",
+     186.25,
+     101.5
+    ],
+    [
+     "18",
+     "GND",
+     187.75,
+     101.5
+    ],
+    [
+     "2",
+     "GND",
+     163.75,
+     101.5
+    ],
+    [
+     "3",
+     "OUT2A",
+     165.25,
+     101.5
+    ],
+    [
+     "4",
+     "GND",
+     166.75,
+     101.5
+    ],
+    [
+     "5",
+     "OUT3A",
+     168.25,
+     101.5
+    ],
+    [
+     "6",
+     "GND",
+     169.75,
+     101.5
+    ],
+    [
+     "7",
+     "OUT4A",
+     171.25,
+     101.5
+    ],
+    [
+     "8",
+     "GND",
+     172.75,
+     101.5
+    ],
+    [
+     "9",
+     "AVDD",
+     174.25,
+     101.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT1A",
+     162.25,
+     101.5
+    ],
+    "2": [
+     "GND",
+     163.75,
+     101.5
+    ],
+    "3": [
+     "OUT2A",
+     165.25,
+     101.5
+    ],
+    "4": [
+     "GND",
+     166.75,
+     101.5
+    ],
+    "5": [
+     "OUT3A",
+     168.25,
+     101.5
+    ],
+    "6": [
+     "GND",
+     169.75,
+     101.5
+    ],
+    "7": [
+     "OUT4A",
+     171.25,
+     101.5
+    ],
+    "8": [
+     "GND",
+     172.75,
+     101.5
+    ],
+    "9": [
+     "AVDD",
+     174.25,
+     101.5
+    ],
+    "10": [
+     "GND",
+     175.75,
+     101.5
+    ],
+    "11": [
+     "BIAS",
+     177.25,
+     101.5
+    ],
+    "12": [
+     "GND",
+     178.75,
+     101.5
+    ],
+    "13": [
+     "VMID",
+     180.25,
+     101.5
+    ],
+    "14": [
+     "GND",
+     181.75,
+     101.5
+    ],
+    "15": [
+     "TEMP_UP",
+     183.25,
+     101.5
+    ],
+    "16": [
+     "GND",
+     184.75,
+     101.5
+    ],
+    "17": [
+     "CAL",
+     186.25,
+     101.5
+    ],
+    "18": [
+     "GND",
+     187.75,
+     101.5
+    ]
+   }
+  },
+  "C632": {
+   "bounds": [
+    178.075,
+    87.175,
+    181.525,
+    89.185
+   ],
+   "value": "10n C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D14-A)",
+     178.85,
+     88.18
+    ],
+    [
+     "2",
+     "Net-(U14-IN-)",
+     180.75,
+     88.18
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D14-A)",
+     178.85,
+     88.18
+    ],
+    "2": [
+     "Net-(U14-IN-)",
+     180.75,
+     88.18
+    ]
+   }
+  },
+  "R405": {
+   "bounds": [
+    109.895,
+    88.595,
+    112.905,
+    90.105
+   ],
+   "value": "270R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     110.575,
+     89.35
+    ],
+    [
+     "2",
+     "/LED_A",
+     112.225,
+     89.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     110.575,
+     89.35
+    ],
+    "2": [
+     "/LED_A",
+     112.225,
+     89.35
+    ]
+   }
+  },
+  "R83": {
+   "bounds": [
+    134.245,
+    86.995,
+    135.755,
+    90.005
+   ],
+   "value": "100R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL",
+     135.0,
+     89.325
+    ],
+    [
+     "2",
+     "GND",
+     135.0,
+     87.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL",
+     135.0,
+     89.325
+    ],
+    "2": [
+     "GND",
+     135.0,
+     87.675
+    ]
+   }
+  },
+  "C625": {
+   "bounds": [
+    182.295,
+    113.165,
+    185.305,
+    114.675
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     183.025,
+     113.92
+    ],
+    [
+     "2",
+     "GND",
+     184.575,
+     113.92
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     183.025,
+     113.92
+    ],
+    "2": [
+     "GND",
+     184.575,
+     113.92
+    ]
+   }
+  },
+  "C6": {
+   "bounds": [
+    162.065,
+    111.815,
+    163.935,
+    112.785
+   ],
+   "value": "220p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U1B--)",
+     163.48,
+     112.3
+    ],
+    [
+     "2",
+     "Net-(C6-Pad2)",
+     162.52,
+     112.3
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U1B--)",
+     163.48,
+     112.3
+    ],
+    "2": [
+     "Net-(C6-Pad2)",
+     162.52,
+     112.3
+    ]
+   }
+  },
+  "C634": {
+   "bounds": [
+    179.464999,
+    89.415,
+    181.334999,
+    90.385
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL",
+     179.919999,
+     89.9
+    ],
+    [
+     "2",
+     "Net-(U14-IN-)",
+     180.879999,
+     89.9
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL",
+     179.919999,
+     89.9
+    ],
+    "2": [
+     "Net-(U14-IN-)",
+     180.879999,
+     89.9
+    ]
+   }
+  },
+  "C613": {
+   "bounds": [
+    165.465,
+    90.865,
+    167.335,
+    91.835
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U12-IN-)",
+     166.88,
+     91.35
+    ],
+    [
+     "2",
+     "Net-(U12-OUT)",
+     165.92,
+     91.35
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U12-IN-)",
+     166.88,
+     91.35
+    ],
+    "2": [
+     "Net-(U12-OUT)",
+     165.92,
+     91.35
+    ]
+   }
+  },
+  "C614": {
+   "bounds": [
+    168.665,
+    88.515,
+    170.535,
+    89.485
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL",
+     170.08,
+     89.0
+    ],
+    [
+     "2",
+     "Net-(U12-IN-)",
+     169.12,
+     89.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL",
+     170.08,
+     89.0
+    ],
+    "2": [
+     "Net-(U12-IN-)",
+     169.12,
+     89.0
+    ]
+   }
+  },
+  "R442": {
+   "bounds": [
+    136.945,
+    102.095,
+    138.455,
+    105.105
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/CARD_CLK",
+     137.7,
+     104.425
+    ],
+    [
+     "2",
+     "GND",
+     137.7,
+     102.775
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/CARD_CLK",
+     137.7,
+     104.425
+    ],
+    "2": [
+     "GND",
+     137.7,
+     102.775
+    ]
+   }
+  },
+  "R427": {
+   "bounds": [
+    124.995,
+    90.345,
+    128.005,
+    91.855
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "GP4",
+     127.325,
+     91.1
+    ],
+    [
+     "2",
+     "GND",
+     125.675,
+     91.1
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP4",
+     127.325,
+     91.1
+    ],
+    "2": [
+     "GND",
+     125.675,
+     91.1
+    ]
+   }
+  },
+  "R42": {
+   "bounds": [
+    183.595,
+    115.045,
+    186.605,
+    116.555
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U3A--)",
+     185.925,
+     115.8
+    ],
+    [
+     "2",
+     "Net-(C21-Pad2)",
+     184.275,
+     115.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U3A--)",
+     185.925,
+     115.8
+    ],
+    "2": [
+     "Net-(C21-Pad2)",
+     184.275,
+     115.8
+    ]
+   }
+  },
+  "R633": {
+   "bounds": [
+    181.895,
+    84.855,
+    185.305,
+    86.805
+   ],
+   "value": "20M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U14-IN-)",
+     182.6875,
+     85.83
+    ],
+    [
+     "2",
+     "Net-(U14-OUT)",
+     184.5125,
+     85.83
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U14-IN-)",
+     182.6875,
+     85.83
+    ],
+    "2": [
+     "Net-(U14-OUT)",
+     184.5125,
+     85.83
+    ]
+   }
+  },
+  "C605": {
+   "bounds": [
+    164.695,
+    106.425,
+    167.705,
+    107.935
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     166.975,
+     107.18
+    ],
+    [
+     "2",
+     "GND",
+     165.425,
+     107.18
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     166.975,
+     107.18
+    ],
+    "2": [
+     "GND",
+     165.425,
+     107.18
+    ]
+   }
+  },
+  "C22": {
+   "bounds": [
+    202.415,
+    92.665,
+    204.285,
+    93.635
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN4P",
+     203.83,
+     93.15
+    ],
+    [
+     "2",
+     "AIN4N",
+     202.87,
+     93.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN4P",
+     203.83,
+     93.15
+    ],
+    "2": [
+     "AIN4N",
+     202.87,
+     93.15
+    ]
+   }
+  },
+  "C602": {
+   "bounds": [
+    168.475,
+    110.815,
+    171.925,
+    112.825
+   ],
+   "value": "10n C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D11-A)",
+     171.15,
+     111.82
+    ],
+    [
+     "2",
+     "Net-(U11-IN-)",
+     169.25,
+     111.82
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D11-A)",
+     171.15,
+     111.82
+    ],
+    "2": [
+     "Net-(U11-IN-)",
+     169.25,
+     111.82
+    ]
+   }
+  },
+  "H7": {
+   "bounds": [
+    193.525,
+    108.025,
+    198.475,
+    112.975
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     196.0,
+     110.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     196.0,
+     110.5
+    ]
+   }
+  },
+  "R510": {
+   "bounds": [
+    112.695,
+    102.395,
+    115.705,
+    103.905
+   ],
+   "value": "10k 0.1%",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     113.375,
+     103.15
+    ],
+    [
+     "2",
+     "Net-(R510-Pad2)",
+     115.025,
+     103.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     113.375,
+     103.15
+    ],
+    "2": [
+     "Net-(R510-Pad2)",
+     115.025,
+     103.15
+    ]
+   }
+  },
+  "R432": {
+   "bounds": [
+    133.795,
+    102.995,
+    136.805,
+    104.505
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/SD_CS_DR",
+     134.475,
+     103.75
+    ],
+    [
+     "2",
+     "/CARD_CS",
+     136.125,
+     103.75
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SD_CS_DR",
+     134.475,
+     103.75
+    ],
+    "2": [
+     "/CARD_CS",
+     136.125,
+     103.75
+    ]
+   }
+  },
+  "C406": {
+   "bounds": [
+    111.575,
+    115.875,
+    116.225,
+    119.125
+   ],
+   "value": "22u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_1210_3225Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     115.375,
+     117.5
+    ],
+    [
+     "2",
+     "GND",
+     112.425,
+     117.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     115.375,
+     117.5
+    ],
+    "2": [
+     "GND",
+     112.425,
+     117.5
+    ]
+   }
+  },
+  "C611": {
+   "bounds": [
+    168.845,
+    86.445,
+    171.855,
+    87.955
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D12-K)",
+     171.125,
+     87.2
+    ],
+    [
+     "2",
+     "GND",
+     169.575,
+     87.2
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D12-K)",
+     171.125,
+     87.2
+    ],
+    "2": [
+     "GND",
+     169.575,
+     87.2
+    ]
+   }
+  },
+  "R63": {
+   "bounds": [
+    190.955,
+    92.395,
+    191.945,
+    94.305
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C31-Pad2)",
+     191.45,
+     93.86
+    ],
+    [
+     "2",
+     "AIN6P",
+     191.45,
+     92.84
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C31-Pad2)",
+     191.45,
+     93.86
+    ],
+    "2": [
+     "AIN6P",
+     191.45,
+     92.84
+    ]
+   }
+  },
+  "U46": {
+   "bounds": [
+    116.36,
+    81.275,
+    122.075,
+    89.025
+   ],
+   "value": "TXU0304PWR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "TSSOP-14_4.4x5mm_P0.65mm",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     117.35,
+     88.0125
+    ],
+    [
+     "10",
+     "ADC_DRDY_N",
+     119.95,
+     82.2875
+    ],
+    [
+     "11",
+     "SD_ENABLE",
+     119.3,
+     82.2875
+    ],
+    [
+     "12",
+     "CAL_CTL",
+     118.65,
+     82.2875
+    ],
+    [
+     "13",
+     "ADC_RESET_N",
+     118.0,
+     82.2875
+    ],
+    [
+     "14",
+     "AVDD",
+     117.35,
+     82.2875
+    ],
+    [
+     "2",
+     "GP7",
+     118.0,
+     88.0125
+    ],
+    [
+     "3",
+     "GP9",
+     118.65,
+     88.0125
+    ],
+    [
+     "4",
+     "GP14",
+     119.3,
+     88.0125
+    ],
+    [
+     "5",
+     "GP6",
+     119.95,
+     88.0125
+    ],
+    [
+     "6",
+     "unconnected-(U46-NC-Pad6)",
+     120.6,
+     88.0125
+    ],
+    [
+     "7",
+     "GND",
+     121.25,
+     88.0125
+    ],
+    [
+     "8",
+     "GP15",
+     121.25,
+     82.2875
+    ],
+    [
+     "9",
+     "unconnected-(U46-NC-Pad9)",
+     120.6,
+     82.2875
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     117.35,
+     88.0125
+    ],
+    "2": [
+     "GP7",
+     118.0,
+     88.0125
+    ],
+    "3": [
+     "GP9",
+     118.65,
+     88.0125
+    ],
+    "4": [
+     "GP14",
+     119.3,
+     88.0125
+    ],
+    "5": [
+     "GP6",
+     119.95,
+     88.0125
+    ],
+    "6": [
+     "unconnected-(U46-NC-Pad6)",
+     120.6,
+     88.0125
+    ],
+    "7": [
+     "GND",
+     121.25,
+     88.0125
+    ],
+    "8": [
+     "GP15",
+     121.25,
+     82.2875
+    ],
+    "9": [
+     "unconnected-(U46-NC-Pad9)",
+     120.6,
+     82.2875
+    ],
+    "10": [
+     "ADC_DRDY_N",
+     119.95,
+     82.2875
+    ],
+    "11": [
+     "SD_ENABLE",
+     119.3,
+     82.2875
+    ],
+    "12": [
+     "CAL_CTL",
+     118.65,
+     82.2875
+    ],
+    "13": [
+     "ADC_RESET_N",
+     118.0,
+     82.2875
+    ],
+    "14": [
+     "AVDD",
+     117.35,
+     82.2875
+    ]
+   }
+  },
+  "R66": {
+   "bounds": [
+    190.595,
+    91.255,
+    192.505,
+    92.245
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN6N",
+     192.06,
+     91.75
+    ],
+    [
+     "2",
+     "GND",
+     191.04,
+     91.75
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN6N",
+     192.06,
+     91.75
+    ],
+    "2": [
+     "GND",
+     191.04,
+     91.75
+    ]
+   }
+  },
+  "R21": {
+   "bounds": [
+    158.045,
+    90.995,
+    159.555,
+    94.005
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C71-Pad2)",
+     158.8,
+     93.325
+    ],
+    [
+     "2",
+     "Net-(U2A--)",
+     158.8,
+     91.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C71-Pad2)",
+     158.8,
+     93.325
+    ],
+    "2": [
+     "Net-(U2A--)",
+     158.8,
+     91.675
+    ]
+   }
+  },
+  "R86": {
+   "bounds": [
+    202.495,
+    82.145,
+    205.505,
+    83.655
+   ],
+   "value": "33R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U5A--)",
+     204.825,
+     82.9
+    ],
+    [
+     "2",
+     "VMID",
+     203.175,
+     82.9
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U5A--)",
+     204.825,
+     82.9
+    ],
+    "2": [
+     "VMID",
+     203.175,
+     82.9
+    ]
+   }
+  },
+  "R410": {
+   "bounds": [
+    140.845,
+    84.495,
+    142.355,
+    87.505
+   ],
+   "value": "5.90k 0.1%",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     141.6,
+     86.825
+    ],
+    [
+     "2",
+     "/FB43",
+     141.6,
+     85.175
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     141.6,
+     86.825
+    ],
+    "2": [
+     "/FB43",
+     141.6,
+     85.175
+    ]
+   }
+  },
+  "R2": {
+   "bounds": [
+    154.145,
+    114.295,
+    155.655,
+    117.305
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U1A--)",
+     154.9,
+     116.625
+    ],
+    [
+     "2",
+     "Net-(C1-Pad2)",
+     154.9,
+     114.975
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U1A--)",
+     154.9,
+     116.625
+    ],
+    "2": [
+     "Net-(C1-Pad2)",
+     154.9,
+     114.975
+    ]
+   }
+  },
+  "R73": {
+   "bounds": [
+    188.955,
+    105.595,
+    189.945,
+    107.505
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(C36-Pad2)",
+     189.45,
+     107.06
+    ],
+    [
+     "2",
+     "AIN7P",
+     189.45,
+     106.04
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(C36-Pad2)",
+     189.45,
+     107.06
+    ],
+    "2": [
+     "AIN7P",
+     189.45,
+     106.04
+    ]
+   }
+  },
+  "R11": {
+   "bounds": [
+    161.495,
+    106.545,
+    164.505,
+    108.055
+   ],
+   "value": "3.16k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "OUT1B",
+     162.175,
+     107.3
+    ],
+    [
+     "2",
+     "Net-(U1B--)",
+     163.825,
+     107.3
+    ]
+   ],
+   "pads": {
+    "1": [
+     "OUT1B",
+     162.175,
+     107.3
+    ],
+    "2": [
+     "Net-(U1B--)",
+     163.825,
+     107.3
+    ]
+   }
+  },
+  "C403": {
+   "bounds": [
+    116.795,
+    115.895,
+    119.805,
+    117.405
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/PROTECTED",
+     119.075,
+     116.65
+    ],
+    [
+     "2",
+     "GND",
+     117.525,
+     116.65
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/PROTECTED",
+     119.075,
+     116.65
+    ],
+    "2": [
+     "GND",
+     117.525,
+     116.65
+    ]
+   }
+  },
+  "R512": {
+   "bounds": [
+    111.195,
+    114.095,
+    114.205,
+    115.605
+   ],
+   "value": "10k 0.1%",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     111.875,
+     114.85
+    ],
+    [
+     "2",
+     "TEMP_UP",
+     113.525,
+     114.85
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     111.875,
+     114.85
+    ],
+    "2": [
+     "TEMP_UP",
+     113.525,
+     114.85
+    ]
+   }
+  },
+  "RT2": {
+   "bounds": [
+    204.295,
+    113.825,
+    207.705,
+    115.775
+   ],
+   "value": "10k NTC",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(R511-Pad2)",
+     205.0875,
+     114.8
+    ],
+    [
+     "2",
+     "GND",
+     206.9125,
+     114.8
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(R511-Pad2)",
+     205.0875,
+     114.8
+    ],
+    "2": [
+     "GND",
+     206.9125,
+     114.8
+    ]
+   }
+  },
+  "J1": {
+   "bounds": [
+    100.1,
+    83.4,
+    104.85,
+    116.6
+   ],
+   "value": "MicroLab",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": -90.0,
+   "library": "MicroLab_34_Straddle",
+   "pad_instances": [
+    [
+     "1",
+     "GP1",
+     102.6,
+     84.0
+    ],
+    [
+     "10",
+     "GP8",
+     102.6,
+     92.0
+    ],
+    [
+     "11",
+     "GP11",
+     102.6,
+     94.0
+    ],
+    [
+     "12",
+     "GP10",
+     102.6,
+     94.0
+    ],
+    [
+     "13",
+     "GP13",
+     102.6,
+     96.0
+    ],
+    [
+     "14",
+     "GP12",
+     102.6,
+     96.0
+    ],
+    [
+     "15",
+     "GP15",
+     102.6,
+     98.0
+    ],
+    [
+     "16",
+     "GP14",
+     102.6,
+     98.0
+    ],
+    [
+     "17",
+     "unconnected-(J1-Pin_17-Pad17)",
+     102.6,
+     100.0
+    ],
+    [
+     "18",
+     "GND",
+     102.6,
+     100.0
+    ],
+    [
+     "19",
+     "unconnected-(J1-Pin_19-Pad19)",
+     102.6,
+     102.0
+    ],
+    [
+     "2",
+     "GP0",
+     102.6,
+     84.0
+    ],
+    [
+     "20",
+     "unconnected-(J1-Pin_20-Pad20)",
+     102.6,
+     102.0
+    ],
+    [
+     "21",
+     "unconnected-(J1-Pin_21-Pad21)",
+     102.6,
+     104.0
+    ],
+    [
+     "22",
+     "unconnected-(J1-Pin_22-Pad22)",
+     102.6,
+     104.0
+    ],
+    [
+     "23",
+     "GP26",
+     102.6,
+     106.0
+    ],
+    [
+     "24",
+     "GP27",
+     102.6,
+     106.0
+    ],
+    [
+     "25",
+     "GP28",
+     102.6,
+     108.0
+    ],
+    [
+     "26",
+     "GP29",
+     102.6,
+     108.0
+    ],
+    [
+     "27",
+     "HOST_3V3",
+     102.6,
+     110.0
+    ],
+    [
+     "28",
+     "HOST_3V3",
+     102.6,
+     110.0
+    ],
+    [
+     "29",
+     "GND",
+     102.6,
+     112.0
+    ],
+    [
+     "3",
+     "GP3",
+     102.6,
+     86.0
+    ],
+    [
+     "30",
+     "HOST_3V3",
+     102.6,
+     112.0
+    ],
+    [
+     "31",
+     "GND",
+     102.6,
+     114.0
+    ],
+    [
+     "32",
+     "HOST_12V",
+     102.6,
+     114.0
+    ],
+    [
+     "33",
+     "HOST_12V",
+     102.6,
+     116.0
+    ],
+    [
+     "34",
+     "HOST_12V",
+     102.6,
+     116.0
+    ],
+    [
+     "4",
+     "GP2",
+     102.6,
+     86.0
+    ],
+    [
+     "5",
+     "GP5",
+     102.6,
+     88.0
+    ],
+    [
+     "6",
+     "GP4",
+     102.6,
+     88.0
+    ],
+    [
+     "7",
+     "GP7",
+     102.6,
+     90.0
+    ],
+    [
+     "8",
+     "GP6",
+     102.6,
+     90.0
+    ],
+    [
+     "9",
+     "GP9",
+     102.6,
+     92.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "GP1",
+     102.6,
+     84.0
+    ],
+    "2": [
+     "GP0",
+     102.6,
+     84.0
+    ],
+    "3": [
+     "GP3",
+     102.6,
+     86.0
+    ],
+    "4": [
+     "GP2",
+     102.6,
+     86.0
+    ],
+    "5": [
+     "GP5",
+     102.6,
+     88.0
+    ],
+    "6": [
+     "GP4",
+     102.6,
+     88.0
+    ],
+    "7": [
+     "GP7",
+     102.6,
+     90.0
+    ],
+    "8": [
+     "GP6",
+     102.6,
+     90.0
+    ],
+    "9": [
+     "GP9",
+     102.6,
+     92.0
+    ],
+    "10": [
+     "GP8",
+     102.6,
+     92.0
+    ],
+    "11": [
+     "GP11",
+     102.6,
+     94.0
+    ],
+    "12": [
+     "GP10",
+     102.6,
+     94.0
+    ],
+    "13": [
+     "GP13",
+     102.6,
+     96.0
+    ],
+    "14": [
+     "GP12",
+     102.6,
+     96.0
+    ],
+    "15": [
+     "GP15",
+     102.6,
+     98.0
+    ],
+    "16": [
+     "GP14",
+     102.6,
+     98.0
+    ],
+    "17": [
+     "unconnected-(J1-Pin_17-Pad17)",
+     102.6,
+     100.0
+    ],
+    "18": [
+     "GND",
+     102.6,
+     100.0
+    ],
+    "19": [
+     "unconnected-(J1-Pin_19-Pad19)",
+     102.6,
+     102.0
+    ],
+    "20": [
+     "unconnected-(J1-Pin_20-Pad20)",
+     102.6,
+     102.0
+    ],
+    "21": [
+     "unconnected-(J1-Pin_21-Pad21)",
+     102.6,
+     104.0
+    ],
+    "22": [
+     "unconnected-(J1-Pin_22-Pad22)",
+     102.6,
+     104.0
+    ],
+    "23": [
+     "GP26",
+     102.6,
+     106.0
+    ],
+    "24": [
+     "GP27",
+     102.6,
+     106.0
+    ],
+    "25": [
+     "GP28",
+     102.6,
+     108.0
+    ],
+    "26": [
+     "GP29",
+     102.6,
+     108.0
+    ],
+    "27": [
+     "HOST_3V3",
+     102.6,
+     110.0
+    ],
+    "28": [
+     "HOST_3V3",
+     102.6,
+     110.0
+    ],
+    "29": [
+     "GND",
+     102.6,
+     112.0
+    ],
+    "30": [
+     "HOST_3V3",
+     102.6,
+     112.0
+    ],
+    "31": [
+     "GND",
+     102.6,
+     114.0
+    ],
+    "32": [
+     "HOST_12V",
+     102.6,
+     114.0
+    ],
+    "33": [
+     "HOST_12V",
+     102.6,
+     116.0
+    ],
+    "34": [
+     "HOST_12V",
+     102.6,
+     116.0
+    ]
+   }
+  },
+  "U6": {
+   "bounds": [
+    199.825,
+    94.725,
+    208.175,
+    103.075
+   ],
+   "value": "ADS131M08IPBSR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/TQFP-32_5x5mm_P0.5mm.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/TQFP-32_5x5mm_P0.5mm.step"
+   ],
+   "orientation_degrees": -90.0,
+   "library": "TQFP-32_5x5mm_P0.5mm",
+   "pad_instances": [
+    [
+     "1",
+     "AIN2P",
+     205.75,
+     95.7375
+    ],
+    [
+     "10",
+     "AIN6N",
+     200.8375,
+     97.65
+    ],
+    [
+     "11",
+     "AIN7N",
+     200.8375,
+     98.15
+    ],
+    [
+     "12",
+     "AIN7P",
+     200.8375,
+     98.65
+    ],
+    [
+     "13",
+     "GND",
+     200.8375,
+     99.15
+    ],
+    [
+     "14",
+     "Net-(U6-REFIN)",
+     200.8375,
+     99.65
+    ],
+    [
+     "15",
+     "AVDD",
+     200.8375,
+     100.15
+    ],
+    [
+     "16",
+     "ADC_RESET_N",
+     200.8375,
+     100.65
+    ],
+    [
+     "17",
+     "ADC_CS_N",
+     202.25,
+     102.0625
+    ],
+    [
+     "18",
+     "ADC_DRDY_N",
+     202.75,
+     102.0625
+    ],
+    [
+     "19",
+     "ADC_SCLK",
+     203.25,
+     102.0625
+    ],
+    [
+     "2",
+     "AIN2N",
+     205.25,
+     95.7375
+    ],
+    [
+     "20",
+     "ADC_DOUT",
+     203.75,
+     102.0625
+    ],
+    [
+     "21",
+     "ADC_DIN",
+     204.25,
+     102.0625
+    ],
+    [
+     "22",
+     "unconnected-(U6-XTAL2-Pad22)",
+     204.75,
+     102.0625
+    ],
+    [
+     "23",
+     "MCLK",
+     205.25,
+     102.0625
+    ],
+    [
+     "24",
+     "Net-(U6-CAP)",
+     205.75,
+     102.0625
+    ],
+    [
+     "25",
+     "GND",
+     207.1625,
+     100.65
+    ],
+    [
+     "26",
+     "AVDD",
+     207.1625,
+     100.15
+    ],
+    [
+     "27",
+     "GND",
+     207.1625,
+     99.65
+    ],
+    [
+     "28",
+     "GND",
+     207.1625,
+     99.15
+    ],
+    [
+     "29",
+     "AIN0P",
+     207.1625,
+     98.65
+    ],
+    [
+     "3",
+     "AIN3N",
+     204.75,
+     95.7375
+    ],
+    [
+     "30",
+     "AIN0N",
+     207.1625,
+     98.15
+    ],
+    [
+     "31",
+     "AIN1N",
+     207.1625,
+     97.65
+    ],
+    [
+     "32",
+     "AIN1P",
+     207.1625,
+     97.15
+    ],
+    [
+     "4",
+     "AIN3P",
+     204.25,
+     95.7375
+    ],
+    [
+     "5",
+     "AIN4P",
+     203.75,
+     95.7375
+    ],
+    [
+     "6",
+     "AIN4N",
+     203.25,
+     95.7375
+    ],
+    [
+     "7",
+     "AIN5N",
+     202.75,
+     95.7375
+    ],
+    [
+     "8",
+     "AIN5P",
+     202.25,
+     95.7375
+    ],
+    [
+     "9",
+     "AIN6P",
+     200.8375,
+     97.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN2P",
+     205.75,
+     95.7375
+    ],
+    "2": [
+     "AIN2N",
+     205.25,
+     95.7375
+    ],
+    "3": [
+     "AIN3N",
+     204.75,
+     95.7375
+    ],
+    "4": [
+     "AIN3P",
+     204.25,
+     95.7375
+    ],
+    "5": [
+     "AIN4P",
+     203.75,
+     95.7375
+    ],
+    "6": [
+     "AIN4N",
+     203.25,
+     95.7375
+    ],
+    "7": [
+     "AIN5N",
+     202.75,
+     95.7375
+    ],
+    "8": [
+     "AIN5P",
+     202.25,
+     95.7375
+    ],
+    "9": [
+     "AIN6P",
+     200.8375,
+     97.15
+    ],
+    "10": [
+     "AIN6N",
+     200.8375,
+     97.65
+    ],
+    "11": [
+     "AIN7N",
+     200.8375,
+     98.15
+    ],
+    "12": [
+     "AIN7P",
+     200.8375,
+     98.65
+    ],
+    "13": [
+     "GND",
+     200.8375,
+     99.15
+    ],
+    "14": [
+     "Net-(U6-REFIN)",
+     200.8375,
+     99.65
+    ],
+    "15": [
+     "AVDD",
+     200.8375,
+     100.15
+    ],
+    "16": [
+     "ADC_RESET_N",
+     200.8375,
+     100.65
+    ],
+    "17": [
+     "ADC_CS_N",
+     202.25,
+     102.0625
+    ],
+    "18": [
+     "ADC_DRDY_N",
+     202.75,
+     102.0625
+    ],
+    "19": [
+     "ADC_SCLK",
+     203.25,
+     102.0625
+    ],
+    "20": [
+     "ADC_DOUT",
+     203.75,
+     102.0625
+    ],
+    "21": [
+     "ADC_DIN",
+     204.25,
+     102.0625
+    ],
+    "22": [
+     "unconnected-(U6-XTAL2-Pad22)",
+     204.75,
+     102.0625
+    ],
+    "23": [
+     "MCLK",
+     205.25,
+     102.0625
+    ],
+    "24": [
+     "Net-(U6-CAP)",
+     205.75,
+     102.0625
+    ],
+    "25": [
+     "GND",
+     207.1625,
+     100.65
+    ],
+    "26": [
+     "AVDD",
+     207.1625,
+     100.15
+    ],
+    "27": [
+     "GND",
+     207.1625,
+     99.65
+    ],
+    "28": [
+     "GND",
+     207.1625,
+     99.15
+    ],
+    "29": [
+     "AIN0P",
+     207.1625,
+     98.65
+    ],
+    "30": [
+     "AIN0N",
+     207.1625,
+     98.15
+    ],
+    "31": [
+     "AIN1N",
+     207.1625,
+     97.65
+    ],
+    "32": [
+     "AIN1P",
+     207.1625,
+     97.15
+    ]
+   }
+  },
+  "R422": {
+   "bounds": [
+    107.295,
+    85.745,
+    110.305,
+    87.255
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     109.625,
+     86.5
+    ],
+    [
+     "2",
+     "GP15",
+     107.975,
+     86.5
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     109.625,
+     86.5
+    ],
+    "2": [
+     "GP15",
+     107.975,
+     86.5
+    ]
+   }
+  },
+  "R440": {
+   "bounds": [
+    137.495,
+    96.345,
+    140.505,
+    97.855
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "SD_3V3",
+     139.825,
+     97.1
+    ],
+    [
+     "2",
+     "/CARD_CS",
+     138.175,
+     97.1
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_3V3",
+     139.825,
+     97.1
+    ],
+    "2": [
+     "/CARD_CS",
+     138.175,
+     97.1
+    ]
+   }
+  },
+  "C21": {
+   "bounds": [
+    186.815,
+    114.865,
+    187.785,
+    116.735
+   ],
+   "value": "100p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U3A--)",
+     187.3,
+     116.28
+    ],
+    [
+     "2",
+     "Net-(C21-Pad2)",
+     187.3,
+     115.32
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U3A--)",
+     187.3,
+     116.28
+    ],
+    "2": [
+     "Net-(C21-Pad2)",
+     187.3,
+     115.32
+    ]
+   }
+  },
+  "H2": {
+   "bounds": [
+    152.525,
+    93.425,
+    157.475,
+    98.375
+   ],
+   "value": "M1.4",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "MountingHole_1.6mm_M1.4",
+   "pad_instances": [
+    [
+     "",
+     "",
+     155.0,
+     95.9
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     155.0,
+     95.9
+    ]
+   }
+  },
+  "R409": {
+   "bounds": [
+    138.845,
+    82.995,
+    140.355,
+    86.005
+   ],
+   "value": "100R",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/V5",
+     139.6,
+     85.325
+    ],
+    [
+     "2",
+     "BIAS",
+     139.6,
+     83.675
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/V5",
+     139.6,
+     85.325
+    ],
+    "2": [
+     "BIAS",
+     139.6,
+     83.675
+    ]
+   }
+  },
+  "R423": {
+   "bounds": [
+    130.895,
+    92.945,
+    133.905,
+    94.455
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "HOST_3V3",
+     133.225,
+     93.7
+    ],
+    [
+     "2",
+     "GP5",
+     131.575,
+     93.7
+    ]
+   ],
+   "pads": {
+    "1": [
+     "HOST_3V3",
+     133.225,
+     93.7
+    ],
+    "2": [
+     "GP5",
+     131.575,
+     93.7
+    ]
+   }
+  },
+  "C61": {
+   "bounds": [
+    199.945,
+    109.445,
+    201.455,
+    112.455
+   ],
+   "value": "100n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AVDD",
+     200.7,
+     111.725
+    ],
+    [
+     "2",
+     "GND",
+     200.7,
+     110.175
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AVDD",
+     200.7,
+     111.725
+    ],
+    "2": [
+     "GND",
+     200.7,
+     110.175
+    ]
+   }
+  },
+  "C27": {
+   "bounds": [
+    200.394999,
+    92.665,
+    202.264999,
+    93.635
+   ],
+   "value": "1n",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN5P",
+     200.849999,
+     93.15
+    ],
+    [
+     "2",
+     "AIN5N",
+     201.809999,
+     93.15
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN5P",
+     200.849999,
+     93.15
+    ],
+    "2": [
+     "AIN5N",
+     201.809999,
+     93.15
+    ]
+   }
+  },
+  "R14": {
+   "bounds": [
+    209.555,
+    105.395,
+    210.545,
+    107.305
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     210.05,
+     106.86
+    ],
+    [
+     "2",
+     "AIN1N",
+     210.05,
+     105.84
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     210.05,
+     106.86
+    ],
+    "2": [
+     "AIN1N",
+     210.05,
+     105.84
+    ]
+   }
+  },
+  "C612": {
+   "bounds": [
+    168.475,
+    89.715,
+    171.925,
+    91.725
+   ],
+   "value": "10n C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0805_2012Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D12-A)",
+     171.15,
+     90.72
+    ],
+    [
+     "2",
+     "Net-(U12-IN-)",
+     169.25,
+     90.72
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D12-A)",
+     171.15,
+     90.72
+    ],
+    "2": [
+     "Net-(U12-IN-)",
+     169.25,
+     90.72
+    ]
+   }
+  },
+  "U3": {
+   "bounds": [
+    188.225,
+    111.345,
+    191.775,
+    116.03
+   ],
+   "value": "OPA2320AIDRGT",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "missing_models": [
+    "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm.step"
+   ],
+   "orientation_degrees": 90.0,
+   "library": "WSON-8-1EP_3x3mm_P0.5mm_EP1.2x2mm",
+   "pad_instances": [
+    [
+     "",
+     "",
+     189.5,
+     113.5
+    ],
+    [
+     "",
+     "",
+     190.5,
+     113.5
+    ],
+    [
+     "1",
+     "Net-(C21-Pad2)",
+     189.25,
+     114.8875
+    ],
+    [
+     "2",
+     "Net-(U3A--)",
+     189.75,
+     114.8875
+    ],
+    [
+     "3",
+     "VMID",
+     190.25,
+     114.8875
+    ],
+    [
+     "4",
+     "GND",
+     190.75,
+     114.8875
+    ],
+    [
+     "5",
+     "VMID",
+     190.75,
+     112.1125
+    ],
+    [
+     "6",
+     "Net-(U3B--)",
+     190.25,
+     112.1125
+    ],
+    [
+     "7",
+     "Net-(C26-Pad2)",
+     189.75,
+     112.1125
+    ],
+    [
+     "8",
+     "AVDD",
+     189.25,
+     112.1125
+    ],
+    [
+     "9",
+     "GND",
+     190.0,
+     113.5
+    ]
+   ],
+   "pads": {
+    "": [
+     "",
+     190.5,
+     113.5
+    ],
+    "1": [
+     "Net-(C21-Pad2)",
+     189.25,
+     114.8875
+    ],
+    "2": [
+     "Net-(U3A--)",
+     189.75,
+     114.8875
+    ],
+    "3": [
+     "VMID",
+     190.25,
+     114.8875
+    ],
+    "4": [
+     "GND",
+     190.75,
+     114.8875
+    ],
+    "5": [
+     "VMID",
+     190.75,
+     112.1125
+    ],
+    "6": [
+     "Net-(U3B--)",
+     190.25,
+     112.1125
+    ],
+    "7": [
+     "Net-(C26-Pad2)",
+     189.75,
+     112.1125
+    ],
+    "8": [
+     "AVDD",
+     189.25,
+     112.1125
+    ],
+    "9": [
+     "GND",
+     190.0,
+     113.5
+    ]
+   }
+  },
+  "R622": {
+   "bounds": [
+    178.394999,
+    106.195,
+    181.404999,
+    107.705
+   ],
+   "value": "3M",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D13-A)",
+     179.074999,
+     106.95
+    ],
+    [
+     "2",
+     "GND",
+     180.724999,
+     106.95
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D13-A)",
+     179.074999,
+     106.95
+    ],
+    "2": [
+     "GND",
+     180.724999,
+     106.95
+    ]
+   }
+  },
+  "D11": {
+   "bounds": [
+    172.125,
+    108.205,
+    174.275,
+    112.895
+   ],
+   "value": "FDS1010",
+   "side": "front",
+   "models": [],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "FDS1010_Path1",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D11-A)",
+     173.2,
+     111.82
+    ],
+    [
+     "2",
+     "Net-(D11-K)",
+     173.2,
+     109.28
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D11-A)",
+     173.2,
+     111.82
+    ],
+    "2": [
+     "Net-(D11-K)",
+     173.2,
+     109.28
+    ]
+   }
+  },
+  "R26": {
+   "bounds": [
+    206.955,
+    88.045,
+    207.945,
+    89.955
+   ],
+   "value": "2k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "AIN2N",
+     207.45,
+     89.51
+    ],
+    [
+     "2",
+     "GND",
+     207.45,
+     88.49
+    ]
+   ],
+   "pads": {
+    "1": [
+     "AIN2N",
+     207.45,
+     89.51
+    ],
+    "2": [
+     "GND",
+     207.45,
+     88.49
+    ]
+   }
+  },
+  "U42": {
+   "bounds": [
+    116.125,
+    112.1,
+    120.275,
+    115.725
+   ],
+   "value": "LMR51610YFDBVR",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "SOT-23-6",
+   "pad_instances": [
+    [
+     "1",
+     "/BOOT",
+     117.0625,
+     113.05
+    ],
+    [
+     "2",
+     "GND",
+     117.0625,
+     114.0
+    ],
+    [
+     "3",
+     "/BUCK_FB",
+     117.0625,
+     114.95
+    ],
+    [
+     "4",
+     "/PROTECTED",
+     119.3375,
+     114.95
+    ],
+    [
+     "5",
+     "/PROTECTED",
+     119.3375,
+     114.0
+    ],
+    [
+     "6",
+     "/SW",
+     119.3375,
+     113.05
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/BOOT",
+     117.0625,
+     113.05
+    ],
+    "2": [
+     "GND",
+     117.0625,
+     114.0
+    ],
+    "3": [
+     "/BUCK_FB",
+     117.0625,
+     114.95
+    ],
+    "4": [
+     "/PROTECTED",
+     119.3375,
+     114.95
+    ],
+    "5": [
+     "/PROTECTED",
+     119.3375,
+     114.0
+    ],
+    "6": [
+     "/SW",
+     119.3375,
+     113.05
+    ]
+   }
+  },
+  "C52": {
+   "bounds": [
+    197.195,
+    83.245,
+    200.205,
+    84.755
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U5A-+)",
+     199.475,
+     84.0
+    ],
+    [
+     "2",
+     "GND",
+     197.925,
+     84.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U5A-+)",
+     199.475,
+     84.0
+    ],
+    "2": [
+     "GND",
+     197.925,
+     84.0
+    ]
+   }
+  },
+  "R82": {
+   "bounds": [
+    124.295,
+    86.245,
+    127.305,
+    87.755
+   ],
+   "value": "100k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL_CTL",
+     126.625,
+     87.0
+    ],
+    [
+     "2",
+     "CAL",
+     124.975,
+     87.0
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL_CTL",
+     126.625,
+     87.0
+    ],
+    "2": [
+     "CAL",
+     124.975,
+     87.0
+    ]
+   }
+  },
+  "C623": {
+   "bounds": [
+    182.665,
+    108.165,
+    184.535,
+    109.135
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U13-IN-)",
+     183.12,
+     108.65
+    ],
+    [
+     "2",
+     "Net-(U13-OUT)",
+     184.08,
+     108.65
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U13-IN-)",
+     183.12,
+     108.65
+    ],
+    "2": [
+     "Net-(U13-OUT)",
+     184.08,
+     108.65
+    ]
+   }
+  },
+  "R34": {
+   "bounds": [
+    201.945,
+    89.905,
+    203.855,
+    90.895
+   ],
+   "value": "1k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "R_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "ADC_MID",
+     202.39,
+     90.4
+    ],
+    [
+     "2",
+     "AIN3N",
+     203.41,
+     90.4
+    ]
+   ],
+   "pads": {
+    "1": [
+     "ADC_MID",
+     202.39,
+     90.4
+    ],
+    "2": [
+     "AIN3N",
+     203.41,
+     90.4
+    ]
+   }
+  },
+  "C631": {
+   "bounds": [
+    178.144999,
+    90.945,
+    181.154999,
+    92.455
+   ],
+   "value": "1u",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 0.0,
+   "library": "C_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(D14-K)",
+     178.874999,
+     91.7
+    ],
+    [
+     "2",
+     "GND",
+     180.424999,
+     91.7
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(D14-K)",
+     178.874999,
+     91.7
+    ],
+    "2": [
+     "GND",
+     180.424999,
+     91.7
+    ]
+   }
+  },
+  "C604": {
+   "bounds": [
+    168.665,
+    109.615,
+    170.535,
+    110.585
+   ],
+   "value": "2.2p C0G",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 180.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "CAL",
+     170.08,
+     110.1
+    ],
+    [
+     "2",
+     "Net-(U11-IN-)",
+     169.12,
+     110.1
+    ]
+   ],
+   "pads": {
+    "1": [
+     "CAL",
+     170.08,
+     110.1
+    ],
+    "2": [
+     "Net-(U11-IN-)",
+     169.12,
+     110.1
+    ]
+   }
+  },
+  "C11": {
+   "bounds": [
+    157.615,
+    88.865,
+    158.585,
+    90.735
+   ],
+   "value": "100p",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "C_0402_1005Metric",
+   "pad_instances": [
+    [
+     "1",
+     "Net-(U2A--)",
+     158.1,
+     90.28
+    ],
+    [
+     "2",
+     "Net-(C11-Pad2)",
+     158.1,
+     89.32
+    ]
+   ],
+   "pads": {
+    "1": [
+     "Net-(U2A--)",
+     158.1,
+     90.28
+    ],
+    "2": [
+     "Net-(C11-Pad2)",
+     158.1,
+     89.32
+    ]
+   }
+  },
+  "Q42": {
+   "bounds": [
+    148.475,
+    102.795,
+    151.925,
+    106.705
+   ],
+   "value": "AO3400A",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "SOT-23",
+   "pad_instances": [
+    [
+     "1",
+     "/SD_INHIBIT",
+     149.25,
+     105.6875
+    ],
+    [
+     "2",
+     "GND",
+     151.15,
+     105.6875
+    ],
+    [
+     "3",
+     "/SD_LDO_EN",
+     150.2,
+     103.8125
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/SD_INHIBIT",
+     149.25,
+     105.6875
+    ],
+    "2": [
+     "GND",
+     151.15,
+     105.6875
+    ],
+    "3": [
+     "/SD_LDO_EN",
+     150.2,
+     103.8125
+    ]
+   }
+  },
+  "R403": {
+   "bounds": [
+    126.245,
+    105.845,
+    127.755,
+    108.855
+   ],
+   "value": "10k",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "R_0603_1608Metric",
+   "pad_instances": [
+    [
+     "1",
+     "/OV_SET",
+     127.0,
+     108.175
+    ],
+    [
+     "2",
+     "/RTN",
+     127.0,
+     106.525
+    ]
+   ],
+   "pads": {
+    "1": [
+     "/OV_SET",
+     127.0,
+     108.175
+    ],
+    "2": [
+     "/RTN",
+     127.0,
+     106.525
+    ]
+   }
+  },
+  "Q41": {
+   "bounds": [
+    139.675,
+    89.895,
+    143.125,
+    93.805
+   ],
+   "value": "AO3400A",
+   "side": "front",
+   "models": [
+    "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+   ],
+   "missing_models": [],
+   "orientation_degrees": 90.0,
+   "library": "SOT-23",
+   "pad_instances": [
+    [
+     "1",
+     "SD_ENABLE",
+     140.45,
+     92.7875
+    ],
+    [
+     "2",
+     "GND",
+     142.35,
+     92.7875
+    ],
+    [
+     "3",
+     "/SD_INHIBIT",
+     141.4,
+     90.9125
+    ]
+   ],
+   "pads": {
+    "1": [
+     "SD_ENABLE",
+     140.45,
+     92.7875
+    ],
+    "2": [
+     "GND",
+     142.35,
+     92.7875
+    ],
+    "3": [
+     "/SD_INHIBIT",
+     141.4,
+     90.9125
+    ]
+   }
+  }
+ },
+ "layers": 4
+}

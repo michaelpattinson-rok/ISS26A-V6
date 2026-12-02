@@ -1,0 +1,90 @@
+{
+  "command": {
+    "after": "None",
+    "before": "None",
+    "board": null,
+    "command": "doctor",
+    "editor": "kicad",
+    "region": null
+  },
+  "dependencies": {
+    "Tools/Electrical/README.md": "8b41caeef86a98cb7ed8453c309bd4732333b6bbbd18872912f4152bef0ef83d",
+    "Tools/Electrical/assembly.py": "4cacd0d2b7ab879e07cdfb7b9c83422e9eae9ecfda22452ed964464f0bf48da5",
+    "Tools/Electrical/bootstrap": "fb193ebb619c68f14d789881e95c97b89459889ddad4e551b4d82cbbdffeafca",
+    "Tools/Electrical/build-spice": "2823cb75db240da0c97b321626787d4483566b6c32950a6eec06b5aec3b0ce86",
+    "Tools/Electrical/common.py": "5afd3e17152f6677b7b70066a4f10836e1e3241f3f3a3d9eea40259788545771",
+    "Tools/Electrical/contact.py": "facb65668c72a6e908b98488f5d6346dc0fc06aca53418dfc277bc693cc0e50c",
+    "Tools/Electrical/demo.py": "d65c303504c3e61f87aca6df73e0916639cdafb0370b88cf094a1046cd563fb9",
+    "Tools/Electrical/ee": "91a2aab955b89488586e80c6f2c3d40d83a12a567673171b175ce11e885bda1a",
+    "Tools/Electrical/fonts.conf": "6386b6c642ca5b39b2714a9bf1f6c57e9fc7c43c345cf9af9062ab354a69a602",
+    "Tools/Electrical/gallery.py": "fd5c72d63bb94e59b6d98b1cbb4101851f7ca8523abd0ad4b4db2675f1cb28cb",
+    "Tools/Electrical/native.py": "32b34f3148e77662f603202012db39581807271cc133ded31ba864799f98c711",
+    "Tools/Electrical/parts.html": "b6e2be55ee72005dc17dd7fae75b8d0c343bc3b04d1f6123393822a71b98a650",
+    "Tools/Electrical/pixels.py": "346b8368f88e95a5091fdd5db85ce30ac6505cb8ba9d25b1de62ebd75accdf4b",
+    "Tools/Electrical/pyproject.toml": "ccaf1933a779e5ccfe1fb11dd2e1dea9f2a9a9156fde9403ed761e24de889496",
+    "Tools/Electrical/sweep.py": "c6ca544d706f0fa25d98b886d3681208ce2388cd8de07a20c4965bf53422425b",
+    "Tools/Electrical/uv.lock": "111bf0571528a2dcb0b1ebcf27a4ec172154c09e8b84f6ad3ba8b7011a7945e8",
+    "Tools/Electrical/views.py": "e43d7b567c928ac60c5dd80e34fcaab556ebd046e49dd8895a9a5d1df5f2a746",
+    "Tools/Electrical/workspace.py": "eb7144f15ba78f191c0ec1e4b6c2326badf70e549de41fa49c722725dbcaa183",
+    "Tools/check_analog.py": "4ad386a49f52add5bd145ff2698b4e069a75452d96a8e532866c9fa88224ece7",
+    "Tools/check_cam.py": "7a31b368512e59d3defa1748992a622c8eae21d4f67a3e6bb4a5e2eb844edff5",
+    "Tools/check_detector_marks.py": "ebb4f06602bb4f96faf03946eea2f61b0571f9ba5566c59930ea637b11a0850d",
+    "Tools/check_electrical.py": "01badb9b4278e71769e31fa41e9e56738d3595bf0536ef252112b13f9e852f4d",
+    "Tools/check_hand_outlines.py": "b55a4ef24f109142cfb0339d0e80ea6dcd11715257c27060e3e2e6441cdb8db1",
+    "Tools/check_joint.py": "688993b0f9cea91c02eff881ee7473d617a0114d1d7eec5dd3a3ff6d34aebd42",
+    "Tools/check_lower_fit.py": "ec75171ad3c9f7e96ff1dbfec91a269c899aeb8858a2108c338bfd9ab0ea9d32",
+    "Tools/check_receiver_spice.py": "3e0bd08fa55a8ce049e5cbde199e922c71cf955316f2e3829f0ff5a9cadb2be4",
+    "Tools/check_upright.py": "4cabd36cdc5cb74c3f694a173f01dac302aecc5f06d69d7549ad1f5caa0a816f",
+    "Tools/check_upright_fit.py": "16ff03f03bad224b29549009eb1b3f99d4ead0eff88388808d0511a7f3489dfd",
+    "Tools/receiver_noise.py": "92060c67e39baea65898c46acfc0d5a178a25982bf14430d71f8f6d32d9d8607"
+  },
+  "exit_status": 0,
+  "git": {
+    "dirty": null,
+    "reason": "fatal: not a git repository (or any of the parent directories): .git",
+    "revision": null
+  },
+  "outputs": {
+    "capabilities.log": "9e36e8b6abfa371193cf6bbc2d2adaadd87f227001a5780ac1d144b58cefea53",
+    "environment.json": "c8a5875cf9668e41201650d2cee9b351cee460c2c347bb61aee68d07bc55e635",
+    "kicad.log": "1ffe58dba50e0e537a59bc7cfa2dce80f78e3739cf9ec13a830cf06181e54294",
+    "ngspice.log": "97628ea57c485688e6298744df192dc97553b27d04cebe2e0eab64f206d4e231",
+    "pcbnew.log": "77007947d523b88772a81cb39a101fdfc0924f8b119d3f612dea90bb8c0d00b5",
+    "python.log": "f02da9d0d780b8b5690a0d8580e924b4b4ab5d1c78ad996251a33f9876659eb5",
+    "sources.json": "848e31994f78e837a0a5bf44df7ffa4b12502eb1d117a3785cead8adcd17e3fc",
+    "uv.log": "35f549ac661402587ce5eb8f4942b831d3078a9ab5aab01f5d742e12cebf6911"
+  },
+  "results": {
+    "configuration": {
+      "status": "passed"
+    },
+    "doctor": {
+      "status": "passed"
+    },
+    "production hash guard": {
+      "status": "passed"
+    }
+  },
+  "scope": {
+    "full_detector_and_cassette_3d": "unsupported",
+    "measured_hardware": "not run",
+    "vendor_amplifier_thermal_and_overload_model": "unsupported"
+  },
+  "source_manifest": "sources.json",
+  "support_inputs": {
+    "Mechanical/Fit/.work/mesh.json": "24d741f40bdca18996442fb3bf1681a2eb40ac3f821df91406bce627bfae4d55",
+    "Mechanical/Fit/Source/dimensions.py": "e959d8e3d9b67a570dc5038159e2dc05606e926f60cf3df7af9246e95ea42da0"
+  },
+  "toolchain": {
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/bin/uv": "7dad6047467a9d6b081c033cb3efed9ba39a4799c698d09e6cd598f3a6a32338",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3": "6617e445c2156798c252e52a4ce965c0d7a2dfdce7106116bb4eddd2d63d9446",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli": "91c839356ea59f531a61bcfeb21cec23afa3361cb6471ed42cebb2d85aa24c4d",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/spice/bin/ngspice": "8075069e12d4ada24564670c2f0ed3652c65a127262ef5b3100b93089bd9c18a",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python": "8255b46f6de3ed938594a87dd24c77b548888fcfb4c94b63a28990dbc5c40db6"
+  },
+  "versions": {
+    "KiCad": "10.0.8",
+    "macOS": "27.2.1",
+    "uv": "uv 0.13.5 (46776a95d 2026-10-21 aarch64-apple-darwin)"
+  }
+}

@@ -1,0 +1,1108 @@
+{
+  "project_sha256": "5dfd7a921506f9b049e83341e1e2a21fa965540a3a96077028826914e0e0ceaf",
+  "studio_return_code": 0,
+  "studio_plates": {
+    "Motherboard": {
+      "warning_message": "",
+      "estimated_total_grams": 52.38,
+      "triangles": 885662
+    },
+    "Daughterboard": {
+      "warning_message": "",
+      "estimated_total_grams": 20.85,
+      "triangles": 253888
+    }
+  },
+  "assembly": {
+    "Motherboard": {
+      "checked_packages": 225,
+      "max_package_bound_difference_mm": 7e-06,
+      "mount_axes_mm": {
+        "H1": 0.00321,
+        "H3": 0.00321,
+        "H8": 0.00321,
+        "H5": 0.00321,
+        "H4": 0.00321,
+        "H6": 0.00321,
+        "H7": 0.00321,
+        "H2": 0.00321
+      },
+      "detector_centers_mm": [
+        [
+          "D12",
+          "1",
+          73.2,
+          9.28
+        ],
+        [
+          "D12",
+          "2",
+          73.2,
+          11.82
+        ],
+        [
+          "D13",
+          "1",
+          76.8,
+          -9.28
+        ],
+        [
+          "D13",
+          "2",
+          76.8,
+          -11.82
+        ],
+        [
+          "D14",
+          "1",
+          76.8,
+          11.82
+        ],
+        [
+          "D14",
+          "2",
+          76.8,
+          9.28
+        ],
+        [
+          "D11",
+          "1",
+          73.2,
+          -11.82
+        ],
+        [
+          "D11",
+          "2",
+          73.2,
+          -9.28
+        ]
+      ],
+      "bracket_crossings": [],
+      "mesh_boundary_edges": 0,
+      "mesh_nonmanifold_edges": 0,
+      "outline_mm": [
+        112.0,
+        43.8
+      ],
+      "through_drills": 16
+    },
+    "Daughterboard": {
+      "checked_packages": 29,
+      "max_package_bound_difference_mm": 4e-06,
+      "mount_axes_mm": {
+        "M2": 0.00321,
+        "M1": 0.00321,
+        "M4": 0.00321,
+        "M3": 0.00321
+      },
+      "detector_centers_mm": [
+        [
+          "D41",
+          "1",
+          87.5,
+          32.1
+        ],
+        [
+          "D41",
+          "2",
+          89.5,
+          32.1
+        ],
+        [
+          "D41",
+          "3",
+          91.5,
+          32.1
+        ],
+        [
+          "D21",
+          "1",
+          67.5,
+          32.1
+        ],
+        [
+          "D21",
+          "2",
+          69.5,
+          32.1
+        ],
+        [
+          "D21",
+          "3",
+          71.5,
+          32.1
+        ],
+        [
+          "D31",
+          "1",
+          78.5,
+          32.1
+        ],
+        [
+          "D31",
+          "2",
+          80.5,
+          32.1
+        ],
+        [
+          "D31",
+          "3",
+          82.5,
+          32.1
+        ],
+        [
+          "D11",
+          "1",
+          58.5,
+          32.1
+        ],
+        [
+          "D11",
+          "2",
+          60.5,
+          32.1
+        ],
+        [
+          "D11",
+          "3",
+          62.5,
+          32.1
+        ]
+      ],
+      "bracket_crossings": [],
+      "mesh_boundary_edges": 0,
+      "mesh_nonmanifold_edges": 0,
+      "outline_mm": [
+        57.0,
+        36.4
+      ],
+      "through_drills": 16
+    },
+    "seam": {
+      "lands": 18,
+      "angle_degrees": 90,
+      "pitch_mm": 1.5,
+      "max_center_mismatch_mm": 3e-06,
+      "fillet_positions_overlapping_both_lands": 18,
+      "saved_assembly_view_checked": true
+    }
+  },
+  "extrusions": {
+    "Motherboard": {
+      "gcode_sha256": "e935c4d57ccccac7a2d5c6badd5b1dab5ae18864ea82471a0b58594f62f2e499",
+      "native_pcb_sha256": "4ad552a0744b949a22437bada24ad60410b93b1db695d1e25bc13f64ed545617",
+      "placements": {
+        "Factory": 223,
+        "Hand": 2
+      },
+      "time": "4h 30m 50s",
+      "filament_grams": [
+        7.77,
+        13.3,
+        11.5,
+        9.39,
+        10.43
+      ],
+      "holes": [
+        {
+          "ref": "H1",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.546,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H3",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.544,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H8",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.544,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D12",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.707,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D12",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H5",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.544,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D13",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.707,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D13",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H4",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.544,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H6",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.544,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D14",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.707,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D14",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H7",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.545,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "H2",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.548,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D11",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.707,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D11",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        }
+      ],
+      "seam": [
+        {
+          "pin": 1,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 2,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 3,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 4,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 5,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 6,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 7,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 8,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 9,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 10,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 11,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 12,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 13,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 14,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 15,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 16,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 17,
+          "gold_face_layers": 2
+        },
+        {
+          "pin": 18,
+          "gold_face_layers": 2
+        }
+      ],
+      "substrate_layers_checked": 13,
+      "min_distance_from_seam_midgap_to_gold_mm": 0.302,
+      "plug_positions": [
+        {
+          "row": "lower",
+          "y": -16,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -14,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -12,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -10,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -8,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -6,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -4,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": -2,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 0,
+          "layers": 0,
+          "filaments": []
+        },
+        {
+          "row": "lower",
+          "y": 2,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 4,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 6,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 8,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 10,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 12,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 14,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "lower",
+          "y": 16,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -16,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -14,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -12,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -10,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -8,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -6,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -4,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": -2,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 0,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 2,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 4,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 6,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 8,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 10,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 12,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 14,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        },
+        {
+          "row": "upper",
+          "y": 16,
+          "layers": 4,
+          "filaments": [
+            4
+          ]
+        }
+      ],
+      "plug_pin_midgap_clearance_mm": 0.75,
+      "key_land_has_gold": true,
+      "filaments_with_extrusion": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "components_with_model_extrusion": 225,
+      "missing_component_center_witness": [],
+      "rear_package_support_at_centerline": {},
+      "interior_gold_moves": 0,
+      "socket": {
+        "trapped_support_samples": 0,
+        "detached_islands_over_0.05_mm2": []
+      },
+      "silk_coverage": {
+        "Front": {
+          "area_percent": 97.3,
+          "text_boxes_checked": 65,
+          "lowest_coverage": [
+            [
+              79.4,
+              "1"
+            ],
+            [
+              79.6,
+              "A"
+            ],
+            [
+              81.0,
+              "11"
+            ],
+            [
+              81.1,
+              "A"
+            ]
+          ]
+        },
+        "Back": {
+          "area_percent": 94.8,
+          "text_boxes_checked": 97,
+          "lowest_coverage": [
+            [
+              79.4,
+              "A"
+            ],
+            [
+              81.0,
+              "A"
+            ],
+            [
+              81.9,
+              "A"
+            ],
+            [
+              82.0,
+              "A"
+            ]
+          ]
+        }
+      }
+    },
+    "Daughterboard": {
+      "gcode_sha256": "ffa9333a0a2f10f99c9b3e1a52846ccca5b459c5a5891aca7d5707471eab12b7",
+      "native_pcb_sha256": "a6f553c0eed306265b4de523536918472062d89ff22533a74cb9f24c0090cd83",
+      "placements": {
+        "Hand": 14,
+        "Factory": 15
+      },
+      "time": "1h 36m 55s",
+      "filament_grams": [
+        3.61,
+        4.36,
+        6.57,
+        4.92,
+        1.4
+      ],
+      "holes": [
+        {
+          "ref": "M2",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.533,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D41",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.676,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D41",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D41",
+          "pin": "3",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "M1",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.542,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D21",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.676,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D21",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D21",
+          "pin": "3",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "M4",
+          "pin": "",
+          "nominal_mm": [
+            2.2,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.52,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D31",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.676,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D31",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D31",
+          "pin": "3",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "M3",
+          "pin": "",
+          "nominal_mm": [
+            1.6,
+            1.6
+          ],
+          "clear_bead_diameter_mm": 1.543,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D11",
+          "pin": "1",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.676,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D11",
+          "pin": "2",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        },
+        {
+          "ref": "D11",
+          "pin": "3",
+          "nominal_mm": [
+            0.8,
+            0.8
+          ],
+          "clear_bead_diameter_mm": 0.744,
+          "PETG_in_opening": false
+        }
+      ],
+      "seam": [
+        {
+          "pin": 1,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 2,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 3,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 4,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 5,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 6,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 7,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 8,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 9,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 10,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 11,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 12,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 13,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 14,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 15,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 16,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 17,
+          "gold_face_layers": 1
+        },
+        {
+          "pin": 18,
+          "gold_face_layers": 1
+        }
+      ],
+      "substrate_layers_checked": 13,
+      "min_distance_from_seam_midgap_to_gold_mm": 0.3,
+      "filaments_with_extrusion": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "components_with_model_extrusion": 29,
+      "missing_component_center_witness": [],
+      "rear_package_support_at_centerline": {
+        "R104": 1.0,
+        "R301": 1.0,
+        "C104": 1.0,
+        "U11": 1.0,
+        "R303": 1.0,
+        "C304": 1.0,
+        "R103": 1.0,
+        "R304": 1.0,
+        "C303": 1.0,
+        "R204": 1.0,
+        "C105": 1.0,
+        "U31": 1.0,
+        "C305": 1.0,
+        "C101": 1.0,
+        "C103": 1.0
+      },
+      "interior_gold_moves": 0,
+      "silk_coverage": {
+        "Front": {
+          "area_percent": 95.4,
+          "text_boxes_checked": 55,
+          "lowest_coverage": [
+            [
+              81.0,
+              "A"
+            ],
+            [
+              81.0,
+              "A"
+            ],
+            [
+              81.1,
+              "A"
+            ],
+            [
+              81.1,
+              "A"
+            ]
+          ]
+        },
+        "Back": {
+          "area_percent": 96.2,
+          "text_boxes_checked": 24,
+          "lowest_coverage": [
+            [
+              81.0,
+              "A"
+            ],
+            [
+              81.1,
+              "A"
+            ],
+            [
+              81.1,
+              "A"
+            ],
+            [
+              81.1,
+              "A"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

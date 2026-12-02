@@ -1,0 +1,51 @@
+{
+  "kicad": "10.0.8",
+  "before": "20261130-221924-inventory-b36af8",
+  "compare": "20261130-222554-compare-2636a4",
+  "boards": {
+    "Motherboard": {
+      "prior_board_sha256": "0cbc3d4008049a470b742fa4eb869eb8fd97623fd3e8ca7c784e79bf84e2f1a8",
+      "board_sha256": "aca06c5c4b130742eaa772e4be51d7cdd9e5afe3a60d9d72e18b48ea0d24bc7c",
+      "factory_archive_sha256": "19f1e3708462059309c719be1db1faa64c887d27b915a2f90e4a8e4391f9af52",
+      "changed_fabrication_members": [
+        "Motherboard-B_Silkscreen.gbr",
+        "Motherboard-F_Silkscreen.gbr"
+      ],
+      "non_silkscreen_board_source_equal": true,
+      "comparison": {
+        "added_pin_groups": [],
+        "changed_footprints": [],
+        "new_violations": [],
+        "old_or_retained_violations": [],
+        "pin_groups_equal": true,
+        "removed_pin_groups": [],
+        "resolved_violations": []
+      }
+    },
+    "Daughterboard": {
+      "prior_board_sha256": "cda249af89f96f9df14c38d8c8b6cfd079a2464aa87bad8be384f7eaf9b09cae",
+      "board_sha256": "5fafef19a5f7fe2f8055d4e40bb0f119924cffe097bc16ff301e54ddd6f0eabe",
+      "factory_archive_sha256": "6c3574e462ad1948083fcae1dde9f779ea7c4f80b97db674d5d3b09d05dca845",
+      "changed_fabrication_members": [
+        "Daughterboard-B_Silkscreen.gbr",
+        "Daughterboard-F_Silkscreen.gbr"
+      ],
+      "non_silkscreen_board_source_equal": true,
+      "comparison": {
+        "added_pin_groups": [],
+        "changed_footprints": [],
+        "new_violations": [],
+        "old_or_retained_violations": [],
+        "pin_groups_equal": true,
+        "removed_pin_groups": [],
+        "resolved_violations": []
+      }
+    }
+  },
+  "checks": {
+    "check_electrical.py": "58c7584fdbf6a1470e45c6cb3681487a8445c41436d45a5d6b987ce08e081e1e",
+    "check_joint.py": "0f7e910a3886098434a4c985646046bdc93018b9ca8a0fb3b8ffb2a546a691ca",
+    "check_cam.py": "debbb213c3e5596970a8917c2cbf68b3fff0136c16f5cc3de1bf993f40c338c2"
+  },
+  "run_directory": ".tools/electrical/label-review"
+}

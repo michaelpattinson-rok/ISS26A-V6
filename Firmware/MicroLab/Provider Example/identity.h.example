@@ -1,0 +1,3 @@
+// These must be set or else your code will not upload
+#define HARDWARE_ID A1B2C3 // Your MicroLab ID
+#define UPLOAD_PASSWORD changeme // The Upload Password set for your microlab

@@ -1,0 +1,14 @@
+Board,Manufacturer part,Source,References,Quantity per instrument
+Daughterboard,C0805C229C5GACTU,DigiKey,"C203, C204, C403, C404",4
+Daughterboard,CC0805KRX7R9BB104,DigiKey,"C205, C405",2
+Daughterboard,CRCW080520M0JPEAHR,DigiKey,"R203, R403",2
+Daughterboard,FDS100,Thorlabs,"D11, D21, D31, D41",4
+Daughterboard,GRM219R71E105KA88D,DigiKey,C301,1
+Daughterboard,NTCS0805E3103FMT,DigiKey,TH1,1
+Daughterboard,OPA365AIDBVR,LCSC,"U21, U41",2
+Daughterboard,RC0805FR-0710KL,DigiKey,R101,1
+Daughterboard,RC0805FR-0733RL,DigiKey,R404,1
+Motherboard,0877583416,DigiKey,J1,1
+Motherboard,AQY410S,DigiKey,U41,1
+Motherboard,FDS1010,Thorlabs,"D11, D12, D13, D14",4
+Motherboard,Amazon Basics 256 GB microSD,Team stock,Removable card,1

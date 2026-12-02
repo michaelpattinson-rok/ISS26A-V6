@@ -1,0 +1,8258 @@
+{
+  "native_kiCad": {
+    "Motherboard": {
+      "source": "Motherboard/Motherboard.kicad_pcb",
+      "sha256": "931c4a99ce249761e82ca779796b69e47bb5e0ee371f6a3b9e3461040999160a",
+      "board_thickness_mm": 1.6,
+      "mounts": {
+        "H1": {
+          "native_mm": [
+            155.0,
+            104.1
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H3": {
+          "native_mm": [
+            195.0,
+            104.1
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H8": {
+          "native_mm": [
+            196.0,
+            89.5
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H5": {
+          "native_mm": [
+            154.0,
+            110.5
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H4": {
+          "native_mm": [
+            195.0,
+            95.9
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H6": {
+          "native_mm": [
+            154.0,
+            89.5
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H7": {
+          "native_mm": [
+            196.0,
+            110.5
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H2": {
+          "native_mm": [
+            155.0,
+            95.9
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        }
+      },
+      "joint": {
+        "J2": {
+          "1": [
+            162.25,
+            101.5
+          ],
+          "2": [
+            163.75,
+            101.5
+          ],
+          "3": [
+            165.25,
+            101.5
+          ],
+          "4": [
+            166.75,
+            101.5
+          ],
+          "5": [
+            168.25,
+            101.5
+          ],
+          "6": [
+            169.75,
+            101.5
+          ],
+          "7": [
+            171.25,
+            101.5
+          ],
+          "8": [
+            172.75,
+            101.5
+          ],
+          "9": [
+            174.25,
+            101.5
+          ],
+          "10": [
+            175.75,
+            101.5
+          ],
+          "11": [
+            177.25,
+            101.5
+          ],
+          "12": [
+            178.75,
+            101.5
+          ],
+          "13": [
+            180.25,
+            101.5
+          ],
+          "14": [
+            181.75,
+            101.5
+          ],
+          "15": [
+            183.25,
+            101.5
+          ],
+          "16": [
+            184.75,
+            101.5
+          ],
+          "17": [
+            186.25,
+            101.5
+          ],
+          "18": [
+            187.75,
+            101.5
+          ]
+        }
+      }
+    },
+    "Daughterboard": {
+      "source": "Daughterboard/Daughterboard.kicad_pcb",
+      "sha256": "019ab4263d2c60a71953d2bca7ffc7ddcb25107ff5277bcb8837370803f75533",
+      "board_thickness_mm": 1.6,
+      "mounts": {
+        "M2": {
+          "native_mm": [
+            90.0,
+            65.45
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "M1": {
+          "native_mm": [
+            60.0,
+            65.45
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "M4": {
+          "native_mm": [
+            101.0,
+            43.0
+          ],
+          "drill_mm": [
+            2.2,
+            1.6
+          ]
+        },
+        "M3": {
+          "native_mm": [
+            50.0,
+            43.0
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        }
+      },
+      "joint": {
+        "J1": {
+          "1": [
+            62.25,
+            68.65
+          ],
+          "2": [
+            63.75,
+            68.65
+          ],
+          "3": [
+            65.25,
+            68.65
+          ],
+          "4": [
+            66.75,
+            68.65
+          ],
+          "5": [
+            68.25,
+            68.65
+          ],
+          "6": [
+            69.75,
+            68.65
+          ],
+          "7": [
+            71.25,
+            68.65
+          ],
+          "8": [
+            72.75,
+            68.65
+          ],
+          "9": [
+            74.25,
+            68.65
+          ],
+          "10": [
+            75.75,
+            68.65
+          ],
+          "11": [
+            77.25,
+            68.65
+          ],
+          "12": [
+            78.75,
+            68.65
+          ],
+          "13": [
+            80.25,
+            68.65
+          ],
+          "14": [
+            81.75,
+            68.65
+          ],
+          "15": [
+            83.25,
+            68.65
+          ],
+          "16": [
+            84.75,
+            68.65
+          ],
+          "17": [
+            86.25,
+            68.65
+          ],
+          "18": [
+            87.75,
+            68.65
+          ]
+        }
+      }
+    },
+    "Base coupon": {
+      "source": "Mechanical/Fit/Joint coupon/Base coupon.kicad_pcb",
+      "sha256": "b71d5493c7cb7a3f09a051df65dc22a25d929253d9b769fc468f7798354b8dcf",
+      "board_thickness_mm": 1.6,
+      "mounts": {
+        "H1": {
+          "native_mm": [
+            155.0,
+            104.1
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H4": {
+          "native_mm": [
+            195.0,
+            95.9
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H2": {
+          "native_mm": [
+            155.0,
+            95.9
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H3": {
+          "native_mm": [
+            195.0,
+            104.1
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        }
+      },
+      "joint": {
+        "J2": {
+          "1": [
+            162.25,
+            110.5
+          ],
+          "2": [
+            163.75,
+            114.2
+          ],
+          "3": [
+            165.25,
+            110.5
+          ],
+          "4": [
+            166.75,
+            114.2
+          ],
+          "5": [
+            168.25,
+            110.5
+          ],
+          "6": [
+            169.75,
+            114.2
+          ],
+          "7": [
+            171.25,
+            110.5
+          ],
+          "8": [
+            172.75,
+            114.2
+          ],
+          "9": [
+            174.25,
+            110.5
+          ],
+          "10": [
+            175.75,
+            114.2
+          ],
+          "11": [
+            177.25,
+            110.5
+          ],
+          "12": [
+            178.75,
+            114.2
+          ],
+          "13": [
+            180.25,
+            110.5
+          ],
+          "14": [
+            181.75,
+            114.2
+          ],
+          "15": [
+            183.25,
+            110.5
+          ],
+          "16": [
+            184.75,
+            114.2
+          ],
+          "17": [
+            186.25,
+            110.5
+          ],
+          "18": [
+            187.75,
+            114.2
+          ]
+        },
+        "J1": {
+          "1": [
+            162.25,
+            101.5
+          ],
+          "2": [
+            163.75,
+            101.5
+          ],
+          "3": [
+            165.25,
+            101.5
+          ],
+          "4": [
+            166.75,
+            101.5
+          ],
+          "5": [
+            168.25,
+            101.5
+          ],
+          "6": [
+            169.75,
+            101.5
+          ],
+          "7": [
+            171.25,
+            101.5
+          ],
+          "8": [
+            172.75,
+            101.5
+          ],
+          "9": [
+            174.25,
+            101.5
+          ],
+          "10": [
+            175.75,
+            101.5
+          ],
+          "11": [
+            177.25,
+            101.5
+          ],
+          "12": [
+            178.75,
+            101.5
+          ],
+          "13": [
+            180.25,
+            101.5
+          ],
+          "14": [
+            181.75,
+            101.5
+          ],
+          "15": [
+            183.25,
+            101.5
+          ],
+          "16": [
+            184.75,
+            101.5
+          ],
+          "17": [
+            186.25,
+            101.5
+          ],
+          "18": [
+            187.75,
+            101.5
+          ]
+        }
+      }
+    },
+    "Base coupon 2.30 mm": {
+      "source": "Mechanical/Fit/Joint coupon/Base coupon 2.30 mm.kicad_pcb",
+      "sha256": "06af4d1c9b147da0b01bfe30e11473c4e18dd91b94d81f04eb3ca4bbbd2e44fc",
+      "board_thickness_mm": 1.6,
+      "mounts": {
+        "H1": {
+          "native_mm": [
+            155.0,
+            104.1
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H4": {
+          "native_mm": [
+            195.0,
+            95.9
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H2": {
+          "native_mm": [
+            155.0,
+            95.9
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H3": {
+          "native_mm": [
+            195.0,
+            104.1
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        }
+      },
+      "joint": {
+        "J2": {
+          "1": [
+            162.25,
+            110.5
+          ],
+          "2": [
+            163.75,
+            114.2
+          ],
+          "3": [
+            165.25,
+            110.5
+          ],
+          "4": [
+            166.75,
+            114.2
+          ],
+          "5": [
+            168.25,
+            110.5
+          ],
+          "6": [
+            169.75,
+            114.2
+          ],
+          "7": [
+            171.25,
+            110.5
+          ],
+          "8": [
+            172.75,
+            114.2
+          ],
+          "9": [
+            174.25,
+            110.5
+          ],
+          "10": [
+            175.75,
+            114.2
+          ],
+          "11": [
+            177.25,
+            110.5
+          ],
+          "12": [
+            178.75,
+            114.2
+          ],
+          "13": [
+            180.25,
+            110.5
+          ],
+          "14": [
+            181.75,
+            114.2
+          ],
+          "15": [
+            183.25,
+            110.5
+          ],
+          "16": [
+            184.75,
+            114.2
+          ],
+          "17": [
+            186.25,
+            110.5
+          ],
+          "18": [
+            187.75,
+            114.2
+          ]
+        },
+        "J1": {
+          "1": [
+            162.25,
+            101.75
+          ],
+          "2": [
+            163.75,
+            101.75
+          ],
+          "3": [
+            165.25,
+            101.75
+          ],
+          "4": [
+            166.75,
+            101.75
+          ],
+          "5": [
+            168.25,
+            101.75
+          ],
+          "6": [
+            169.75,
+            101.75
+          ],
+          "7": [
+            171.25,
+            101.75
+          ],
+          "8": [
+            172.75,
+            101.75
+          ],
+          "9": [
+            174.25,
+            101.75
+          ],
+          "10": [
+            175.75,
+            101.75
+          ],
+          "11": [
+            177.25,
+            101.75
+          ],
+          "12": [
+            178.75,
+            101.75
+          ],
+          "13": [
+            180.25,
+            101.75
+          ],
+          "14": [
+            181.75,
+            101.75
+          ],
+          "15": [
+            183.25,
+            101.75
+          ],
+          "16": [
+            184.75,
+            101.75
+          ],
+          "17": [
+            186.25,
+            101.75
+          ],
+          "18": [
+            187.75,
+            101.75
+          ]
+        }
+      }
+    },
+    "Upright coupon": {
+      "source": "Mechanical/Fit/Joint coupon/Upright coupon.kicad_pcb",
+      "sha256": "326118437cc565f6a0bcf17048a569c1b0471ed412acdd71cc061d20d0229ad3",
+      "board_thickness_mm": 1.6,
+      "mounts": {
+        "H1": {
+          "native_mm": [
+            60.0,
+            65.45
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        },
+        "H2": {
+          "native_mm": [
+            90.0,
+            65.45
+          ],
+          "drill_mm": [
+            1.6,
+            1.6
+          ]
+        }
+      },
+      "joint": {
+        "J2": {
+          "1": [
+            62.25,
+            59.5
+          ],
+          "2": [
+            63.75,
+            55.8
+          ],
+          "3": [
+            65.25,
+            59.5
+          ],
+          "4": [
+            66.75,
+            55.8
+          ],
+          "5": [
+            68.25,
+            59.5
+          ],
+          "6": [
+            69.75,
+            55.8
+          ],
+          "7": [
+            71.25,
+            59.5
+          ],
+          "8": [
+            72.75,
+            55.8
+          ],
+          "9": [
+            74.25,
+            59.5
+          ],
+          "10": [
+            75.75,
+            55.8
+          ],
+          "11": [
+            77.25,
+            59.5
+          ],
+          "12": [
+            78.75,
+            55.8
+          ],
+          "13": [
+            80.25,
+            59.5
+          ],
+          "14": [
+            81.75,
+            55.8
+          ],
+          "15": [
+            83.25,
+            59.5
+          ],
+          "16": [
+            84.75,
+            55.8
+          ],
+          "17": [
+            86.25,
+            59.5
+          ],
+          "18": [
+            87.75,
+            55.8
+          ]
+        },
+        "J1": {
+          "1": [
+            62.25,
+            68.65
+          ],
+          "2": [
+            63.75,
+            68.65
+          ],
+          "3": [
+            65.25,
+            68.65
+          ],
+          "4": [
+            66.75,
+            68.65
+          ],
+          "5": [
+            68.25,
+            68.65
+          ],
+          "6": [
+            69.75,
+            68.65
+          ],
+          "7": [
+            71.25,
+            68.65
+          ],
+          "8": [
+            72.75,
+            68.65
+          ],
+          "9": [
+            74.25,
+            68.65
+          ],
+          "10": [
+            75.75,
+            68.65
+          ],
+          "11": [
+            77.25,
+            68.65
+          ],
+          "12": [
+            78.75,
+            68.65
+          ],
+          "13": [
+            80.25,
+            68.65
+          ],
+          "14": [
+            81.75,
+            68.65
+          ],
+          "15": [
+            83.25,
+            68.65
+          ],
+          "16": [
+            84.75,
+            68.65
+          ],
+          "17": [
+            86.25,
+            68.65
+          ],
+          "18": [
+            87.75,
+            68.65
+          ]
+        }
+      }
+    }
+  },
+  "fusion": {
+    "vers": "2706.1.17",
+    "boards": {
+      "Motherboard": [
+        [
+          0.0,
+          -21.9,
+          -1.6
+        ],
+        [
+          112.0,
+          21.9,
+          -0.09
+        ]
+      ],
+      "Daughterboard": [
+        [
+          47.0,
+          -0.71,
+          0.0
+        ],
+        [
+          104.0,
+          0.8,
+          36.4
+        ]
+      ],
+      "Base coupon": [
+        [
+          50.0,
+          -17.0,
+          -1.6
+        ],
+        [
+          100.0,
+          9.0,
+          -0.09
+        ]
+      ],
+      "Base coupon 2.30 mm": [
+        [
+          50.0,
+          -17.0,
+          -1.6
+        ],
+        [
+          100.0,
+          9.0,
+          -0.09
+        ]
+      ],
+      "Upright coupon": [
+        [
+          54.0,
+          -0.71,
+          0.0
+        ],
+        [
+          96.0,
+          0.8,
+          18.5
+        ]
+      ]
+    },
+    "overlaps": [],
+    "hardware": {
+      "Motherboard": {
+        "H1": {
+          "axis": "Z",
+          "center_mm": [
+            55.0,
+            -4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H2": {
+          "axis": "Z",
+          "center_mm": [
+            55.0,
+            4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H3": {
+          "axis": "Z",
+          "center_mm": [
+            95.0,
+            -4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H4": {
+          "axis": "Z",
+          "center_mm": [
+            95.0,
+            4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H5": {
+          "axis": "Z",
+          "center_mm": [
+            54.0,
+            -10.5
+          ],
+          "part": "Shared lower holder feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H6": {
+          "axis": "Z",
+          "center_mm": [
+            54.0,
+            10.5
+          ],
+          "part": "Shared lower holder feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H7": {
+          "axis": "Z",
+          "center_mm": [
+            96.0,
+            -10.5
+          ],
+          "part": "Shared lower holder feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H8": {
+          "axis": "Z",
+          "center_mm": [
+            96.0,
+            10.5
+          ],
+          "part": "Shared lower holder feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        }
+      },
+      "Daughterboard": {
+        "M1": {
+          "axis": "Y",
+          "center_mm": [
+            60.0,
+            4.549999999999997
+          ],
+          "part": "Lower upright clamp",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "M2": {
+          "axis": "Y",
+          "center_mm": [
+            90.0,
+            4.549999999999997
+          ],
+          "part": "Lower upright clamp",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "M3": {
+          "axis": "Y",
+          "center_mm": [
+            50.0,
+            27.0
+          ],
+          "part": "Upper restraint",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "M4": {
+          "axis": "Y",
+          "center_mm": [
+            101.0,
+            27.0
+          ],
+          "part": "Upper restraint",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        }
+      },
+      "Base coupon": {
+        "H1": {
+          "axis": "Z",
+          "center_mm": [
+            55.0,
+            -4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H2": {
+          "axis": "Z",
+          "center_mm": [
+            55.0,
+            4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H3": {
+          "axis": "Z",
+          "center_mm": [
+            95.0,
+            -4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H4": {
+          "axis": "Z",
+          "center_mm": [
+            95.0,
+            4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        }
+      },
+      "Base coupon 2.30 mm": {
+        "H1": {
+          "axis": "Z",
+          "center_mm": [
+            55.0,
+            -4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H2": {
+          "axis": "Z",
+          "center_mm": [
+            55.0,
+            4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H3": {
+          "axis": "Z",
+          "center_mm": [
+            95.0,
+            -4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H4": {
+          "axis": "Z",
+          "center_mm": [
+            95.0,
+            4.099999999999994
+          ],
+          "part": "Upright bracket feet",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        }
+      },
+      "Upright coupon": {
+        "H1": {
+          "axis": "Y",
+          "center_mm": [
+            60.0,
+            4.549999999999997
+          ],
+          "part": "Lower upright clamp",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        },
+        "H2": {
+          "axis": "Y",
+          "center_mm": [
+            90.0,
+            4.549999999999997
+          ],
+          "part": "Lower upright clamp",
+          "length_mm": 5,
+          "board_stack_mm": 1.6,
+          "plastic_stack_mm": 1.65,
+          "head_to_nut_mm": 3.25,
+          "engagement_mm": 1.2,
+          "thread_pitch_mm": 0.3,
+          "tip_past_nut_mm": 0.55
+        }
+      }
+    },
+    "reopened_solids": 595,
+    "prints": {
+      "Inverted tower 1": {
+        "build_axis": "-Z",
+        "triangles": 3412
+      },
+      "Shared lower holder": {
+        "build_axis": "-Z",
+        "triangles": 3256
+      },
+      "Removable upper restraint": {
+        "build_axis": "-Z",
+        "triangles": 920
+      }
+    },
+    "fixtures": {
+      "prints": {
+        "Central bracket M1.4": {
+          "build_axis": "-Z",
+          "triangles": 1114
+        },
+        "Upright bench nest M1.4": {
+          "build_axis": "+Z",
+          "triangles": 1316
+        }
+      },
+      "reopened_solids": 7,
+      "step_solids": 2
+    }
+  },
+  "sweeps": {
+    "instrument": {
+      "operations": [
+        {
+          "operation": "H1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H1 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H1 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H2 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H2 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H3 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H3 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H3 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H3 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H3 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H4 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H4 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H4 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H4 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H4 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H5 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H5 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H5 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H5 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H5 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H5 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H5 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H5 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H6 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H6 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H6 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H6 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H6 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H6 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H6 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H6 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H7 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H7 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H7 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H7 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H7 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H7 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H7 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H7 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H8 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H8 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H8 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H8 2.0 mm driver",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H8 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H8 generous head gauge",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H8 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H8 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 2.0 mm driver",
+            "Shared lower holder",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 generous head gauge",
+            "Shared lower holder",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M1 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 2.0 mm driver",
+            "Shared lower holder",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 generous head gauge",
+            "Shared lower holder",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M2 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 nut",
+            "Shared lower holder",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M3 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M3 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M3 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M3 2.0 mm driver",
+            "Removable upper restraint",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M3 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M3 generous head gauge",
+            "Removable upper restraint",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M3 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M3 nut",
+            "Removable upper restraint",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 screw",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 2.0 mm driver",
+            "Removable upper restraint",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 generous head gauge",
+            "Removable upper restraint",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 nut",
+            "Removable upper restraint",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 slot at -0.30 mm",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 nominal shank",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 slot at +0.00 mm",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 nominal shank",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "M4 slot at +0.30 mm",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M4 nominal shank",
+            "Routed FR4 core",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        }
+      ],
+      "result": [
+        {
+          "offset_mm": -0.3,
+          "bearing_area_mm2": 2.0798
+        },
+        {
+          "offset_mm": 0,
+          "bearing_area_mm2": 1.9381
+        },
+        {
+          "offset_mm": 0.3,
+          "bearing_area_mm2": 2.0798
+        }
+      ]
+    },
+    "fixtures": {
+      "operations": [
+        {
+          "operation": "Bench nest with production upright",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "Upright bench nest M1.4",
+            "Daughterboard",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon bracket overlap",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "Central bracket M1.4",
+            "Upright coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 screw",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H1 2.0 mm driver",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 generous head gauge",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H1 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 screw",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H2 2.0 mm driver",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 generous head gauge",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H2 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H3 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 screw",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H3 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H3 2.0 mm driver",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H3 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 generous head gauge",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H3 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H4 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 screw",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H4 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H4 2.0 mm driver",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H4 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 generous head gauge",
+            "Base coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon \u00b7 H4 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm bracket overlap",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "Central bracket M1.4",
+            "Upright coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 screw",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H1 2.0 mm driver",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 generous head gauge",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H1 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 screw",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H2 2.0 mm driver",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 generous head gauge",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H2 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H3 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 screw",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H3 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H3 2.0 mm driver",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H3 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 generous head gauge",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H3 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H3 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H4 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 screw",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H4 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            1.02,
+            "H4 2.0 mm driver",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H4 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 generous head gauge",
+            "Base coupon 2.30 mm",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Base coupon 2.30 mm \u00b7 H4 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H4 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 screw",
+            "Upright coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 2.0 mm driver",
+            "Central bracket M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 generous head gauge",
+            "Central bracket M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H1 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 screw",
+            "Upright coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 2.0 mm driver",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 generous head gauge",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H1 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H1 nut",
+            "Upright bench nest M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H1 probe plate approach",
+          "n_samples": 6,
+          "collisions": [],
+          "minimum_aabb_mm": null,
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 screw",
+            "Upright coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 2.0 mm driver",
+            "Central bracket M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 generous head gauge",
+            "Central bracket M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Practice upright \u00b7 H2 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 nut",
+            "Central bracket M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 screw",
+            "Upright coupon",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 2.0 mm driver",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 generous head gauge",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with practice upright \u00b7 H2 nut loading",
+          "n_samples": 29,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "H2 nut",
+            "Upright bench nest M1.4",
+            0.0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "H2 probe plate approach",
+          "n_samples": 6,
+          "collisions": [],
+          "minimum_aabb_mm": null,
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with production upright \u00b7 M1 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 screw",
+            "Daughterboard",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with production upright \u00b7 M1 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 2.0 mm driver",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with production upright \u00b7 M1 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M1 generous head gauge",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with production upright \u00b7 M2 screw insertion",
+          "n_samples": 37,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 screw",
+            "Daughterboard",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with production upright \u00b7 M2 driver",
+          "n_samples": 4,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 2.0 mm driver",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        },
+        {
+          "operation": "Bench with production upright \u00b7 M2 seated head envelope",
+          "n_samples": 1,
+          "collisions": [],
+          "minimum_aabb_mm": [
+            0.0,
+            "M2 generous head gauge",
+            "Upright bench nest M1.4",
+            0
+          ],
+          "minimum_body_distance_mm": null,
+          "collision_count": 0
+        }
+      ],
+      "result": {
+        "Base coupon": [
+          [
+            [
+              50.0,
+              -17.0,
+              -1.6
+            ],
+            [
+              100.0,
+              9.0,
+              -0.09
+            ]
+          ]
+        ],
+        "Base coupon 2.30 mm": [
+          [
+            [
+              50.0,
+              -17.0,
+              -1.6
+            ],
+            [
+              100.0,
+              9.0,
+              -0.09
+            ]
+          ]
+        ],
+        "Upright coupon": [
+          [
+            [
+              54.0,
+              -0.71,
+              0.0
+            ],
+            [
+              96.0,
+              0.8,
+              18.5
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "unchanged_geometry": {
+    "matching_unchanged_solids": 566,
+    "body_changes": {
+      "Inverted tower 1": {
+        "bounds_mm": [
+          [
+            51.1,
+            -20.18,
+            6.45
+          ],
+          [
+            98.9,
+            -3.5,
+            35.2
+          ]
+        ],
+        "added_mm3": 0.0,
+        "removed_mm3": 17.2201
+      },
+      "Removable upper restraint": {
+        "bounds_mm": [
+          [
+            48.175,
+            -8.05,
+            24.58
+          ],
+          [
+            102.9,
+            8.05,
+            38.22
+          ]
+        ],
+        "added_mm3": 21.07131,
+        "removed_mm3": 6.03044
+      },
+      "Shared lower holder": {
+        "bounds_mm": [
+          [
+            50.95,
+            -16.45,
+            0.0
+          ],
+          [
+            99.05,
+            16.45,
+            6.45
+          ]
+        ],
+        "added_mm3": 200.6646,
+        "removed_mm3": 128.16834
+      }
+    }
+  },
+  "provider_guide": {
+    "source": "Assembly 1 - EnclosureMetalPrinted.stl",
+    "tube_sign": 1,
+    "registered_sample_sections": [
+      20,
+      50,
+      85,
+      102
+    ],
+    "groove_height_samples_mm": [
+      1.90568,
+      1.90582,
+      1.90568,
+      1.90582,
+      1.90568,
+      1.90582,
+      1.90568,
+      1.90582
+    ],
+    "sample_points": 105295,
+    "full_stroke_ray_axis": "+X",
+    "intersections": 0,
+    "witnesses": [],
+    "installed_surface_clearance_rays": {
+      "guide roof": [
+        1.0632246732711792,
+        "Removable upper restraint",
+        [
+          97.76179,
+          0.77,
+          38.22
+        ],
+        [
+          97.76178741455078,
+          0.7699999809265137,
+          39.283226013183594
+        ]
+      ],
+      "guide floor": [
+        1.6167876720428467,
+        "Eight M2 underside head gauges",
+        [
+          94.1,
+          10.5,
+          -3.6
+        ],
+        [
+          94.0999984741211,
+          10.5,
+          -5.216787338256836
+        ]
+      ],
+      "card bottom lip": [
+        0.12263203412294388,
+        "Full width card gauge including mask",
+        [
+          8.5,
+          -21.9,
+          -1.6
+        ],
+        [
+          8.5,
+          -21.899999618530273,
+          -1.7226320505142212
+        ]
+      ]
+    }
+  },
+  "optical_screen": {
+    "closed": {
+      "external_screen": [
+        34200,
+        0
+      ],
+      "internal_axial_without_sample_material": [
+        [
+          1,
+          9,
+          9
+        ],
+        [
+          2,
+          9,
+          9
+        ],
+        [
+          3,
+          9,
+          9
+        ],
+        [
+          4,
+          9,
+          9
+        ]
+      ],
+      "external_results": [
+        [
+          1,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ]
+      ]
+    },
+    "tape removed": {
+      "external_screen": [
+        34200,
+        0
+      ],
+      "internal_axial_without_sample_material": [
+        [
+          1,
+          9,
+          9
+        ],
+        [
+          2,
+          9,
+          9
+        ],
+        [
+          3,
+          9,
+          9
+        ],
+        [
+          4,
+          9,
+          9
+        ]
+      ],
+      "external_results": [
+        [
+          1,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "board side slot",
+          1134,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "opposite tower",
+          810,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "board side slot",
+          648,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "opposite tower",
+          675,
+          0,
+          []
+        ]
+      ]
+    },
+    "open shell control": {
+      "external_screen": [
+        34200,
+        8204
+      ],
+      "internal_axial_without_sample_material": [
+        [
+          1,
+          9,
+          9
+        ],
+        [
+          2,
+          9,
+          9
+        ],
+        [
+          3,
+          9,
+          9
+        ],
+        [
+          4,
+          9,
+          9
+        ]
+      ],
+      "external_results": [
+        [
+          1,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          291,
+          [
+            [
+              [
+                53,
+                -20.2,
+                38.0
+              ],
+              [
+                65,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                53,
+                -20.2,
+                38.0
+              ],
+              [
+                69.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                -20.2,
+                38.0
+              ],
+              [
+                65,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                -20.2,
+                38.0
+              ],
+              [
+                69.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -6,
+                38.0
+              ],
+              [
+                69.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -8,
+                38.0
+              ],
+              [
+                69.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -8,
+                38.0
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -10.55,
+                38.0
+              ],
+              [
+                69.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -10.55,
+                38.0
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -10.55,
+                38.0
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -13,
+                38.0
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -13,
+                38.0
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          408,
+          [
+            [
+              [
+                56.0,
+                -22.4,
+                13.1
+              ],
+              [
+                69.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                13.1
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                18.6
+              ],
+              [
+                65,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                18.6
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                18.6
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                18.6
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                22.75
+              ],
+              [
+                65,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                22.75
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                22.75
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                22.75
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                23.89
+              ],
+              [
+                65,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                23.89
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "FDS1010",
+          "board side slot",
+          1134,
+          186,
+          [
+            [
+              [
+                57.45,
+                -3.0,
+                10.4
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                12.8
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                16
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                24.9
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                26.3
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                30.9
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                31.37
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                31.55
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                32
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.45,
+                -3.0,
+                32.3
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.7,
+                -3.0,
+                10.4
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57.7,
+                -3.0,
+                12.8
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS1010",
+          "opposite tower",
+          810,
+          215,
+          [
+            [
+              [
+                57,
+                4.5,
+                10.3
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                10.3
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                10.3
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                12.8
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                12.8
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                12.8
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                21.5
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                21.5
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                21.5
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                25
+              ],
+              [
+                65,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                25
+              ],
+              [
+                69.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                4.5,
+                25
+              ],
+              [
+                69.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          682,
+          [
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                63.28,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                63.28,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                63.28,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                65,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                65,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                65,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                66.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                66.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                10.52
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                11.45
+              ],
+              [
+                63.28,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                11.45
+              ],
+              [
+                63.28,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                -22.4,
+                11.45
+              ],
+              [
+                63.28,
+                -8.83,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "FDS100",
+          "board side slot",
+          648,
+          50,
+          [
+            [
+              [
+                63.04,
+                -3.0,
+                8.55
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                9.03
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                10.4
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                12.8
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                16
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                20
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                24.9
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.04,
+                -3.0,
+                26.3
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.3,
+                -3.0,
+                8.55
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.3,
+                -3.0,
+                9.03
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.3,
+                -3.0,
+                10.4
+              ],
+              [
+                66.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                63.3,
+                -3.0,
+                10.4
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          1,
+          "FDS100",
+          "opposite tower",
+          675,
+          224,
+          [
+            [
+              [
+                57,
+                18,
+                25
+              ],
+              [
+                66.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                18,
+                25
+              ],
+              [
+                66.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                18,
+                25
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                8.3
+              ],
+              [
+                66.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                8.3
+              ],
+              [
+                66.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                8.3
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                10.3
+              ],
+              [
+                66.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                10.3
+              ],
+              [
+                66.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                10.3
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                12.8
+              ],
+              [
+                66.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                12.8
+              ],
+              [
+                66.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                61,
+                4.5,
+                12.8
+              ],
+              [
+                66.72,
+                -8.83,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          289,
+          [
+            [
+              [
+                53,
+                20.2,
+                38.0
+              ],
+              [
+                65,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                53,
+                20.2,
+                38.0
+              ],
+              [
+                69.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                3.25,
+                38.0
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                3.25,
+                38.0
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                3.25,
+                38.0
+              ],
+              [
+                69.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                20.2,
+                38.0
+              ],
+              [
+                65,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                55,
+                20.2,
+                38.0
+              ],
+              [
+                69.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                3.25,
+                38.0
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                3.25,
+                38.0
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                3.25,
+                38.0
+              ],
+              [
+                69.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                6,
+                38.0
+              ],
+              [
+                69.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                8,
+                38.0
+              ],
+              [
+                69.85,
+                10.55,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          409,
+          [
+            [
+              [
+                56.0,
+                22.4,
+                13.1
+              ],
+              [
+                69.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                13.1
+              ],
+              [
+                69.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                18.6
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                18.6
+              ],
+              [
+                65,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                18.6
+              ],
+              [
+                69.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                18.6
+              ],
+              [
+                69.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                22.75
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                22.75
+              ],
+              [
+                65,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                22.75
+              ],
+              [
+                69.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                22.75
+              ],
+              [
+                69.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                23.89
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                23.89
+              ],
+              [
+                65,
+                10.55,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS1010",
+          "board side slot",
+          1134,
+          186,
+          [
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                60.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                60.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                60.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                16
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                16
+              ],
+              [
+                60.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                16
+              ],
+              [
+                60.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                16
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                20
+              ],
+              [
+                60.15,
+                10.55,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS1010",
+          "opposite tower",
+          810,
+          208,
+          [
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                65,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                65,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                69.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                69.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                12.8
+              ],
+              [
+                60.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                12.8
+              ],
+              [
+                60.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                12.8
+              ],
+              [
+                60.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                12.8
+              ],
+              [
+                65,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                12.8
+              ],
+              [
+                65,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                12.8
+              ],
+              [
+                65,
+                15.4,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          682,
+          [
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                63.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                63.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                65,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                65,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                65,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                66.72,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                66.72,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                10.52
+              ],
+              [
+                66.72,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                11.45
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                11.45
+              ],
+              [
+                63.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                56.0,
+                22.4,
+                11.45
+              ],
+              [
+                63.28,
+                12.270000000000001,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS100",
+          "board side slot",
+          648,
+          50,
+          [
+            [
+              [
+                66.45,
+                3.0,
+                8.55
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                8.55
+              ],
+              [
+                63.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                8.55
+              ],
+              [
+                65,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                9.03
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                9.03
+              ],
+              [
+                65,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                63.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                10.4
+              ],
+              [
+                65,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                63.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                63.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                66.45,
+                3.0,
+                12.8
+              ],
+              [
+                65,
+                8.83,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          2,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          2,
+          "FDS100",
+          "opposite tower",
+          675,
+          211,
+          [
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                63.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                63.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                65,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                65,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                65,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                66.72,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                66.72,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                8.3
+              ],
+              [
+                66.72,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                63.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                63.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                57,
+                -4.5,
+                10.3
+              ],
+              [
+                63.28,
+                12.270000000000001,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          289,
+          [
+            [
+              [
+                77,
+                -6,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -8,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -8,
+                38.0
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -10.55,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -10.55,
+                38.0
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -10.55,
+                38.0
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -13,
+                38.0
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -13,
+                38.0
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -20.2,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                79,
+                -3.25,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                79,
+                -4.35,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                79,
+                -6,
+                38.0
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          408,
+          [
+            [
+              [
+                76.0,
+                -22.4,
+                10.52
+              ],
+              [
+                85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                10.52
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                10.52
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                11.45
+              ],
+              [
+                85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                11.45
+              ],
+              [
+                85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                11.45
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                11.45
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                11.45
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                13.1
+              ],
+              [
+                85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                13.1
+              ],
+              [
+                85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                13.1
+              ],
+              [
+                89.85,
+                -15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                13.1
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS1010",
+          "board side slot",
+          1134,
+          186,
+          [
+            [
+              [
+                77.45,
+                -3.0,
+                10.4
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                12.8
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                16
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                24.9
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                26.3
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                30.9
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                31.37
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                31.55
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                32
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.45,
+                -3.0,
+                32.3
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.7,
+                -3.0,
+                10.4
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77.7,
+                -3.0,
+                12.8
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS1010",
+          "opposite tower",
+          810,
+          208,
+          [
+            [
+              [
+                77,
+                4.5,
+                10.3
+              ],
+              [
+                85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                10.3
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                10.3
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                12.8
+              ],
+              [
+                85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                12.8
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                12.8
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                21.5
+              ],
+              [
+                85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                21.5
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                21.5
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                25
+              ],
+              [
+                85,
+                -5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                25
+              ],
+              [
+                89.85,
+                -10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                4.5,
+                25
+              ],
+              [
+                89.85,
+                -5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          682,
+          [
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                83.28,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                83.28,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                83.28,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                85,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                85,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                85,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                86.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                86.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                7.9
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                8.1
+              ],
+              [
+                83.28,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                8.1
+              ],
+              [
+                83.28,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                -22.4,
+                8.1
+              ],
+              [
+                83.28,
+                -8.83,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS100",
+          "board side slot",
+          648,
+          50,
+          [
+            [
+              [
+                83.04,
+                -3.0,
+                8.55
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                9.03
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                10.4
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                12.8
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                16
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                20
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                24.9
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.04,
+                -3.0,
+                26.3
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.3,
+                -3.0,
+                8.55
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.3,
+                -3.0,
+                9.03
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.3,
+                -3.0,
+                10.4
+              ],
+              [
+                86.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                83.3,
+                -3.0,
+                10.4
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          3,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          3,
+          "FDS100",
+          "opposite tower",
+          675,
+          211,
+          [
+            [
+              [
+                77,
+                10.55,
+                25
+              ],
+              [
+                86.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                10.55,
+                25
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                8.3
+              ],
+              [
+                86.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                8.3
+              ],
+              [
+                86.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                8.3
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                10.3
+              ],
+              [
+                86.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                10.3
+              ],
+              [
+                86.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                10.3
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                12.8
+              ],
+              [
+                86.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                12.8
+              ],
+              [
+                86.72,
+                -10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                12.8
+              ],
+              [
+                86.72,
+                -8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                81,
+                4.5,
+                21.5
+              ],
+              [
+                86.72,
+                -12.270000000000001,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS1010",
+          "roofs and roof lift",
+          1053,
+          291,
+          [
+            [
+              [
+                73,
+                3.25,
+                38.0
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                73,
+                3.25,
+                38.0
+              ],
+              [
+                89.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                75,
+                3.25,
+                38.0
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                75,
+                3.25,
+                38.0
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                75,
+                3.25,
+                38.0
+              ],
+              [
+                89.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                3.25,
+                38.0
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                3.25,
+                38.0
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                3.25,
+                38.0
+              ],
+              [
+                89.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                6,
+                38.0
+              ],
+              [
+                89.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                8,
+                38.0
+              ],
+              [
+                89.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                8,
+                38.0
+              ],
+              [
+                89.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                10.55,
+                38.0
+              ],
+              [
+                89.85,
+                5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS1010",
+          "outside and screw apertures",
+          810,
+          409,
+          [
+            [
+              [
+                76.0,
+                22.4,
+                10.52
+              ],
+              [
+                85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                10.52
+              ],
+              [
+                89.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                10.52
+              ],
+              [
+                89.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                11.45
+              ],
+              [
+                85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                11.45
+              ],
+              [
+                85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                11.45
+              ],
+              [
+                89.85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                11.45
+              ],
+              [
+                89.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                11.45
+              ],
+              [
+                89.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                13.1
+              ],
+              [
+                85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                13.1
+              ],
+              [
+                85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                13.1
+              ],
+              [
+                89.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                13.1
+              ],
+              [
+                89.85,
+                15.4,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS1010",
+          "board side slot",
+          1134,
+          198,
+          [
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                80.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                80.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                12.8
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                12.8
+              ],
+              [
+                80.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                12.8
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                16
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                16
+              ],
+              [
+                80.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                16
+              ],
+              [
+                80.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                16
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                20
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS1010",
+          "underside and lower lead exits",
+          0,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS1010",
+          "opposite tower",
+          810,
+          222,
+          [
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                80.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                80.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                89.85,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                89.85,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                12.8
+              ],
+              [
+                80.15,
+                5.700000000000001,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                12.8
+              ],
+              [
+                80.15,
+                10.55,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                12.8
+              ],
+              [
+                80.15,
+                15.4,
+                10.104
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                12.8
+              ],
+              [
+                85,
+                5.700000000000001,
+                10.104
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS100",
+          "roofs and roof lift",
+          0,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "outside and screw apertures",
+          891,
+          682,
+          [
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                83.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                85,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                85,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                85,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                86.72,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                86.72,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                7.9
+              ],
+              [
+                86.72,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                8.1
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                8.1
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                76.0,
+                22.4,
+                8.1
+              ],
+              [
+                83.28,
+                12.270000000000001,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS100",
+          "board side slot",
+          648,
+          53,
+          [
+            [
+              [
+                86.45,
+                3.0,
+                8.55
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                8.55
+              ],
+              [
+                83.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                8.55
+              ],
+              [
+                85,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                9.03
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                9.03
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                9.03
+              ],
+              [
+                85,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                83.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                10.4
+              ],
+              [
+                85,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                12.8
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                86.45,
+                3.0,
+                12.8
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ]
+          ]
+        ],
+        [
+          4,
+          "FDS100",
+          "underside and lower lead exits",
+          1521,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "neighbor",
+          504,
+          0,
+          []
+        ],
+        [
+          4,
+          "FDS100",
+          "opposite tower",
+          675,
+          224,
+          [
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                83.28,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                85,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                85,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                85,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                86.72,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                86.72,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                8.3
+              ],
+              [
+                86.72,
+                12.270000000000001,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                83.28,
+                8.83,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                83.28,
+                10.55,
+                26.748
+              ]
+            ],
+            [
+              [
+                77,
+                -4.5,
+                10.3
+              ],
+              [
+                83.28,
+                12.270000000000001,
+                26.748
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "bambu": {
+    "M1.4 instrument supports H2D PETG.3mf": {
+      "plates": 1,
+      "support_moves": 0,
+      "extrusions": {
+        "Shared lower holder": 41032,
+        "Removable upper restraint": 5799
+      }
+    },
+    "M1.4 practice and bench H2D PETG.3mf": {
+      "plates": 1,
+      "support_moves": 0,
+      "extrusions": {
+        "Upright bench nest M1.4": 39989,
+        "Central bracket M1.4": 20457
+      }
+    },
+    "M1.4 inverted towers H2D PETG.3mf": {
+      "plates": 1,
+      "support_moves": 0,
+      "extrusions": {
+        "Inverted tower 2": 73188,
+        "Inverted tower 1": 70582
+      }
+    }
+  },
+  "closed_mesh_edges": {
+    "Central bracket M1.4": 1671,
+    "Inverted tower 1": 5118,
+    "Removable upper restraint": 1380,
+    "Shared lower holder": 4884,
+    "Upright bench nest M1.4": 1974
+  },
+  "sha256": {
+    "Drawings/PCB mounts and screw stack.svg": "d300fb2b9a287596327e8e957a59a96d1f7ee90b97bbde2f6e7e0326e0bb2a07",
+    "Fixtures/Upright bench fixture M1.4.step": "43b9316c85206caff8f5551e174fc0e5b762a1b288935465151f17fb73cc1945",
+    "Fixtures/V6 M1.4 practice and bench.f3d": "40c15d1c3ee293c727c2c6c5e5effa2c0b8a346bde965f4f781dd6088259acbf",
+    "Print/Central bracket M1.4.3mf": "2d6fae7ed06e4dc962582ee11d642cbc3713a53f0f05f60594c1206dafebf86c",
+    "Print/Inverted tower 1.3mf": "d95f8c9f4841fa43b81a5512fdab8517e5432c979827cb06f0ba01ae50186328",
+    "Print/M1.4 instrument supports H2D PETG.3mf": "35e7849ce72f517d9ae0ef6d7e2220d6ddfd5f5eaaca6b61d07eb0c098f4e05c",
+    "Print/M1.4 inverted towers H2D PETG.3mf": "66ce5f137e3aa5b1a70b41a10b8d2e6d1b1ae67187a503718b2f012578c06cb4",
+    "Print/M1.4 practice and bench H2D PETG.3mf": "2e50d58a3e443e23a26c70deacb31a54f12effa973a4e39914b596be2a8e6b4a",
+    "Print/Removable upper restraint.3mf": "f133dbbb6bdea9c62c4fbe0ccdb20b00e0c9861194799973226cbac31cc42726",
+    "Print/Shared lower holder.3mf": "565387c62f50e4c66bd0acc50ced8eb517422bad5881272bb7200369fedfb422",
+    "Print/Upright bench nest M1.4.3mf": "dc8619d706c057627b6859f037e6ead9431b274029715b59f6e9c5a2c90e5d0b",
+    "V6 Rev 2 Mechanical M1.4.f3d": "0492fda33412cd941e278f4b84ff89e826d2b473b1a271ba2ad064e166a1ddca"
+  }
+}

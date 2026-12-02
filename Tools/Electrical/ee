@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+root=$(cd "$here/../.." && pwd -P)
+export EE_ROOT="$root" EE_RUNTIME="$root/.tools/electrical"
+r="$EE_RUNTIME"
+export TMPDIR="$r/tmp" XDG_CACHE_HOME="$r/cache" XDG_CONFIG_HOME="$r/config" XDG_DATA_HOME="$r/data" XDG_STATE_HOME="$r/state"
+export KICAD_CONFIG_HOME="$r/config/kicad" KICAD_DOCUMENTS_HOME="$r/documents" MPLCONFIGDIR="$r/cache/matplotlib" PIP_CACHE_DIR="$r/cache/pip" UV_CACHE_DIR="$r/cache/uv" UV_PYTHON_INSTALL_DIR="$r/python" UV_TOOL_DIR="$r/uv-tools" UV_TOOL_BIN_DIR="$r/bin" UV_PROJECT_ENVIRONMENT="$r/venv" UV_NO_CONFIG=1 UV_LINK_MODE=copy
+export SPICE_SCRIPTS="$r/spice/share/ngspice/scripts" SPICE_USERINIT_DIR="$r/config/ngspice"
+export FONTCONFIG_FILE="$here/fonts.conf"
+export PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+unset PYTHONOPTIMIZE PYTHONPATH PYTHONHOME
+app="$r/mount/KiCad/KiCad.app/Contents"
+export KICAD_CLI="$app/MacOS/kicad-cli" KICAD10_SYMBOL_DIR="$app/SharedSupport/symbols" KICAD10_FOOTPRINT_DIR="$app/SharedSupport/footprints" KICAD10_3DMODEL_DIR="$app/SharedSupport/3dmodels" NGSPICE_LIBRARY="$app/Frameworks/libngspice.0.dylib"
+export PATH="$r/bin:$app/MacOS:$PATH"
+mkdir -p "$TMPDIR" "$r/bin" "$KICAD_CONFIG_HOME" "$KICAD_DOCUMENTS_HOME" "$XDG_CACHE_HOME"
+cd "$root"
+exec /usr/bin/python3 -B "$here/workspace.py" "$@"

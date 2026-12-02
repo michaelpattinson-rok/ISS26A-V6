@@ -1,0 +1,5 @@
+(version 1)
+# The hand soldered 90 degree joint uses a 0.25 mm toe setback from the routed edge.
+(rule "Upright solder joint toe"
+    (condition "A.Type == 'Pad' && A.Reference == 'J1'")
+    (constraint edge_clearance (min 0.25mm)))

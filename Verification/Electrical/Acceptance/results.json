@@ -1,0 +1,83 @@
+{
+  "accepted_runs": {
+    "Baseline": {
+      "checks": 29,
+      "offline_links": 396,
+      "run": "20261130-212017-review-b70ae9",
+      "verified_artifact_hashes": 259
+    },
+    "Doctor": {
+      "checks": 3,
+      "offline_links": 13,
+      "run": "20261130-211935-doctor-7afd4d",
+      "verified_artifact_hashes": 8
+    },
+    "Editing": {
+      "checks": 12,
+      "offline_links": 75,
+      "run": "20261130-211952-demo-c06bb7",
+      "verified_artifact_hashes": 70
+    }
+  },
+  "both_bootstraps_passed": [
+    true,
+    true
+  ],
+  "camera_views_per_board": [
+    "top",
+    "bottom",
+    "oblique"
+  ],
+  "fault": {
+    "Daughterboard": 1,
+    "Motherboard": 1
+  },
+  "gui": "Native process identity, file, scoped configuration and document lock verified. See editors.json.",
+  "locator_browser_tests": [
+    {
+      "board": "Motherboard",
+      "height": 800,
+      "matched": 4,
+      "overflow": false,
+      "reset": true,
+      "selected": "D11",
+      "width": 1200
+    },
+    {
+      "board": "Motherboard",
+      "height": 844,
+      "matched": 4,
+      "overflow": false,
+      "reset": true,
+      "selected": "D11",
+      "width": 390
+    },
+    {
+      "board": "Daughterboard",
+      "height": 800,
+      "matched": 4,
+      "overflow": false,
+      "reset": true,
+      "selected": "D11",
+      "width": 1200
+    },
+    {
+      "board": "Daughterboard",
+      "height": 844,
+      "matched": 4,
+      "overflow": false,
+      "reset": true,
+      "selected": "D11",
+      "width": 390
+    }
+  ],
+  "physical_hardware": "not run",
+  "production_files_verified": 59,
+  "region_lookups": {
+    "20261130-211943-render-9f432e": 0,
+    "20261130-211945-render-8f9605": 0,
+    "20261130-211947-render-094150": 0,
+    "20261130-211950-render-921af7": 0
+  },
+  "writer_lock": "A second launcher exited while the full comparison held the lock."
+}

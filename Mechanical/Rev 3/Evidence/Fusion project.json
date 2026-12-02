@@ -1,0 +1,522 @@
+{
+  "name": "V6 Rev 3 Mechanical",
+  "project": "ISS26A V6",
+  "folder": "ISS26A V6",
+  "id": "urn:adsk.wipprod:dm.lineage:2ujZjpQNSJy-k7OH5Mjvyw",
+  "version": 5,
+  "url": "https://warriorlife196.autodesk360.com/g/projects/202611291175906531/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uT21WbWJpcnlRTkM4enBaRWxyZDVJZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjJ1alpqcFFOU0p5LWs3T0g1TWp2eXc",
+  "complete": true,
+  "cloud_reopen_occurrences": 553,
+  "cloud_reopen_print_count": 29,
+  "cloud_reopen_parameters": [
+    "S1_coupon_thickness",
+    "S2_coupon_thickness",
+    "S3_coupon_thickness",
+    "S4_control_pocket_height"
+  ],
+  "cloud_reopen_legends": {
+    "1": [
+      "PP"
+    ],
+    "2": [
+      "SPECTRUM HDPE"
+    ],
+    "3": [
+      "NEAT HDPE"
+    ],
+    "4": [
+      "EMPTY CONTROL"
+    ]
+  },
+  "registered_host_components": [
+    "Guide tube",
+    "Processor end cover",
+    "Processor back cover",
+    "Distal end cap",
+    "PCB6019 host module"
+  ],
+  "clearance_bodies": [
+    "F1 package envelope",
+    "J4 package envelope",
+    "RT1 package envelope",
+    "RT2 package envelope",
+    "U1 package envelope",
+    "U2 package envelope",
+    "U3 package envelope",
+    "U4 package envelope",
+    "U41 package envelope",
+    "U43 package envelope",
+    "U44 package envelope",
+    "U5 package envelope",
+    "U6 package envelope",
+    "Y1 package envelope"
+  ],
+  "matching_cloud_and_archive_parts": {
+    "Shared lower holder": {
+      "bounds_mm": [
+        [
+          47.72,
+          -16.945,
+          0.0
+        ],
+        [
+          102.28,
+          16.945,
+          7.98
+        ]
+      ],
+      "volume_mm3": 1664.3417,
+      "faces": 517
+    },
+    "Removable upper restraint": {
+      "bounds_mm": [
+        [
+          48.175,
+          -8.05,
+          24.58
+        ],
+        [
+          102.9,
+          8.05,
+          38.22
+        ]
+      ],
+      "volume_mm3": 610.6774,
+      "faces": 103
+    },
+    "Solder access shutter": {
+      "bounds_mm": [
+        [
+          51.35,
+          -19.72,
+          4.72
+        ],
+        [
+          98.65,
+          -18.42,
+          8.55
+        ]
+      ],
+      "volume_mm3": 153.6255,
+      "faces": 28
+    },
+    "Tower 1 and 3": {
+      "bounds_mm": [
+        [
+          48.02,
+          -20.34,
+          6.45
+        ],
+        [
+          101.98,
+          -2.62,
+          35.2
+        ]
+      ],
+      "volume_mm3": 5039.3686,
+      "faces": 386
+    },
+    "Tower 2 and 4": {
+      "bounds_mm": [
+        [
+          48.02,
+          2.62,
+          6.45
+        ],
+        [
+          101.98,
+          20.34,
+          35.2
+        ]
+      ],
+      "volume_mm3": 5013.6276,
+      "faces": 630
+    },
+    "1 Sensor frame": {
+      "bounds_mm": [
+        [
+          51.45,
+          -19.175,
+          4.64
+        ],
+        [
+          74.06,
+          -1.82,
+          34.03
+        ]
+      ],
+      "volume_mm3": 926.0303,
+      "faces": 478
+    },
+    "1 Flange fork": {
+      "bounds_mm": [
+        [
+          55.35,
+          -15.4,
+          26.3
+        ],
+        [
+          65.75,
+          -5.7,
+          27.73
+        ]
+      ],
+      "volume_mm3": 21.0166,
+      "faces": 14
+    },
+    "1 Ceramic keeper": {
+      "bounds_mm": [
+        [
+          55.89,
+          -18.19,
+          9.08
+        ],
+        [
+          70.86,
+          -14.61,
+          10.36
+        ]
+      ],
+      "volume_mm3": 23.6054,
+      "faces": 27
+    },
+    "1 Coupon rail": {
+      "bounds_mm": [
+        [
+          52.17,
+          -18.94,
+          12.23
+        ],
+        [
+          73.23782,
+          -14.17,
+          22.42
+        ]
+      ],
+      "volume_mm3": 67.5478,
+      "faces": 64
+    },
+    "1 Upper lead cap": {
+      "bounds_mm": [
+        [
+          57.74,
+          -3.73,
+          32.1
+        ],
+        [
+          63.26,
+          -1.96,
+          33.38
+        ]
+      ],
+      "volume_mm3": 11.5995,
+      "faces": 35
+    },
+    "1 Lower wire cap": {
+      "bounds_mm": [
+        [
+          74.06,
+          -14.37,
+          7.11
+        ],
+        [
+          74.61,
+          -6.73,
+          8.02
+        ]
+      ],
+      "volume_mm3": 3.3056,
+      "faces": 18
+    },
+    "2 Sensor frame": {
+      "bounds_mm": [
+        [
+          51.45,
+          1.82,
+          4.64
+        ],
+        [
+          74.06,
+          19.175,
+          34.03
+        ]
+      ],
+      "volume_mm3": 925.8782,
+      "faces": 478
+    },
+    "2 Flange fork": {
+      "bounds_mm": [
+        [
+          55.35,
+          5.7,
+          26.3
+        ],
+        [
+          65.75,
+          15.4,
+          27.73
+        ]
+      ],
+      "volume_mm3": 21.0166,
+      "faces": 14
+    },
+    "2 Ceramic keeper": {
+      "bounds_mm": [
+        [
+          55.89,
+          14.61,
+          9.08
+        ],
+        [
+          70.86,
+          18.19,
+          10.36
+        ]
+      ],
+      "volume_mm3": 23.6054,
+      "faces": 27
+    },
+    "2 Coupon rail": {
+      "bounds_mm": [
+        [
+          52.17,
+          14.17,
+          12.23
+        ],
+        [
+          73.23782,
+          18.94,
+          22.42
+        ]
+      ],
+      "volume_mm3": 67.5478,
+      "faces": 64
+    },
+    "2 Upper lead cap": {
+      "bounds_mm": [
+        [
+          66.74,
+          1.96,
+          32.1
+        ],
+        [
+          72.26,
+          3.73,
+          33.38
+        ]
+      ],
+      "volume_mm3": 11.5995,
+      "faces": 35
+    },
+    "2 Lower wire cap": {
+      "bounds_mm": [
+        [
+          74.06,
+          6.73,
+          7.11
+        ],
+        [
+          74.61,
+          14.37,
+          8.02
+        ]
+      ],
+      "volume_mm3": 3.3056,
+      "faces": 18
+    },
+    "3 Sensor frame": {
+      "bounds_mm": [
+        [
+          75.94,
+          -19.175,
+          4.64
+        ],
+        [
+          98.55,
+          -1.82,
+          34.03
+        ]
+      ],
+      "volume_mm3": 925.8783,
+      "faces": 478
+    },
+    "3 Flange fork": {
+      "bounds_mm": [
+        [
+          84.25,
+          -15.4,
+          26.3
+        ],
+        [
+          94.65,
+          -5.7,
+          27.73
+        ]
+      ],
+      "volume_mm3": 21.0166,
+      "faces": 14
+    },
+    "3 Ceramic keeper": {
+      "bounds_mm": [
+        [
+          79.14,
+          -18.19,
+          9.08
+        ],
+        [
+          94.11,
+          -14.61,
+          10.36
+        ]
+      ],
+      "volume_mm3": 23.6054,
+      "faces": 27
+    },
+    "3 Coupon rail": {
+      "bounds_mm": [
+        [
+          76.76218,
+          -18.94,
+          12.23
+        ],
+        [
+          97.83,
+          -14.17,
+          22.42
+        ]
+      ],
+      "volume_mm3": 67.7972,
+      "faces": 65
+    },
+    "3 Upper lead cap": {
+      "bounds_mm": [
+        [
+          77.74,
+          -3.73,
+          32.1
+        ],
+        [
+          83.26,
+          -1.96,
+          33.38
+        ]
+      ],
+      "volume_mm3": 11.5995,
+      "faces": 35
+    },
+    "3 Lower wire cap": {
+      "bounds_mm": [
+        [
+          75.39,
+          -14.37,
+          7.11
+        ],
+        [
+          75.94,
+          -6.73,
+          8.02
+        ]
+      ],
+      "volume_mm3": 3.3056,
+      "faces": 18
+    },
+    "4 Sensor frame": {
+      "bounds_mm": [
+        [
+          75.94,
+          1.82,
+          4.64
+        ],
+        [
+          98.55,
+          19.175,
+          34.03
+        ]
+      ],
+      "volume_mm3": 926.0302,
+      "faces": 478
+    },
+    "4 Flange fork": {
+      "bounds_mm": [
+        [
+          84.25,
+          5.7,
+          26.3
+        ],
+        [
+          94.65,
+          15.4,
+          27.73
+        ]
+      ],
+      "volume_mm3": 21.0166,
+      "faces": 14
+    },
+    "4 Ceramic keeper": {
+      "bounds_mm": [
+        [
+          79.14,
+          14.61,
+          9.08
+        ],
+        [
+          94.11,
+          18.19,
+          10.36
+        ]
+      ],
+      "volume_mm3": 23.6054,
+      "faces": 27
+    },
+    "4 Coupon rail": {
+      "bounds_mm": [
+        [
+          76.76218,
+          14.17,
+          12.23
+        ],
+        [
+          97.83,
+          18.94,
+          22.42
+        ]
+      ],
+      "volume_mm3": 67.7972,
+      "faces": 65
+    },
+    "4 Upper lead cap": {
+      "bounds_mm": [
+        [
+          86.74,
+          1.96,
+          32.1
+        ],
+        [
+          92.26,
+          3.73,
+          33.38
+        ]
+      ],
+      "volume_mm3": 11.5995,
+      "faces": 35
+    },
+    "4 Lower wire cap": {
+      "bounds_mm": [
+        [
+          75.39,
+          6.73,
+          7.11
+        ],
+        [
+          75.94,
+          14.37,
+          8.02
+        ]
+      ],
+      "volume_mm3": 3.3056,
+      "faces": 18
+    }
+  },
+  "local_archive_sha256": "7592cdb5627a33a07989098c272df846828b41451c015693dfeaa148503761f7",
+  "application": "2706.1.17"
+}

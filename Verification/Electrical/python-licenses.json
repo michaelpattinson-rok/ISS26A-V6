@@ -1,0 +1,199 @@
+{
+  "Flask": {
+    "license": "BSD-3-Clause",
+    "license_files": [
+      "flask-3.1.3.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "3.1.3"
+  },
+  "Hypercorn": {
+    "license": "MIT",
+    "license_files": [
+      "hypercorn-0.18.0.dist-info/licenses/LICENSE"
+    ],
+    "version": "0.18.0"
+  },
+  "Jinja2": {
+    "license": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_files": [
+      "jinja2-3.1.6.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "3.1.6"
+  },
+  "MarkupSafe": {
+    "license": "BSD-3-Clause",
+    "license_files": [
+      "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "3.0.4"
+  },
+  "Quart": {
+    "license": "MIT",
+    "license_files": [
+      "quart-0.23.1.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "0.23.1"
+  },
+  "Werkzeug": {
+    "license": "BSD-3-Clause",
+    "license_files": [
+      "werkzeug-3.1.9.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "3.1.9"
+  },
+  "aiofiles": {
+    "license": "Apache-2.0",
+    "license_files": [
+      "aiofiles-25.1.0.dist-info/licenses/LICENSE",
+      "aiofiles-25.1.0.dist-info/licenses/NOTICE"
+    ],
+    "version": "25.1.0"
+  },
+  "blinker": {
+    "license": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "license_files": [
+      "blinker-1.9.0.dist-info/LICENSE.txt"
+    ],
+    "version": "1.9.0"
+  },
+  "click": {
+    "license": "BSD-3-Clause",
+    "license_files": [
+      "click-8.5.1.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "8.5.1"
+  },
+  "gerbonara": {
+    "license": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "license_files": [
+      "gerbonara-1.5.0.dist-info/LICENSE"
+    ],
+    "version": "1.5.0"
+  },
+  "h11": {
+    "license": "MIT",
+    "license_files": [
+      "h11-0.16.0.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "0.16.0"
+  },
+  "h2": {
+    "license": "MIT",
+    "license_files": [
+      "h2-4.4.1.dist-info/licenses/LICENSE"
+    ],
+    "version": "4.4.1"
+  },
+  "hpack": {
+    "license": "MIT",
+    "license_files": [
+      "hpack-4.2.0.dist-info/licenses/LICENSE"
+    ],
+    "version": "4.2.0"
+  },
+  "hyperframe": {
+    "license": "The MIT License (MIT)",
+    "license_files": [
+      "hyperframe-6.1.0.dist-info/LICENSE"
+    ],
+    "version": "6.1.0"
+  },
+  "itsdangerous": {
+    "license": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_files": [
+      "itsdangerous-2.2.0.dist-info/LICENSE.txt"
+    ],
+    "version": "2.2.0"
+  },
+  "numpy": {
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "license_files": [
+      "numpy-2.4.2.dist-info/licenses/LICENSE.txt",
+      "numpy-2.4.2.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "numpy-2.4.2.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "numpy-2.4.2.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "numpy-2.4.2.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "numpy-2.4.2.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "numpy-2.4.2.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "numpy-2.4.2.dist-info/licenses/numpy/ma/LICENSE",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "numpy-2.4.2.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md"
+    ],
+    "version": "2.4.2"
+  },
+  "pillow": {
+    "license": "MIT-CMU",
+    "license_files": [
+      "pillow-12.1.1.dist-info/licenses/LICENSE"
+    ],
+    "version": "12.1.1"
+  },
+  "priority": {
+    "license": "MIT License",
+    "license_files": [
+      "priority-2.0.0.dist-info/LICENSE"
+    ],
+    "version": "2.0.0"
+  },
+  "pypdfium2": {
+    "license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+    "license_files": [
+      "pypdfium2-5.6.0.dist-info/licenses/LICENSES/Apache-2.0.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/abseil.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/agg23.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/fast_float.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/freetype.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/icu.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/lcms.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/libjpeg_turbo.ijg",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/libjpeg_turbo.md",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/libopenjpeg.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/libpng.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/libtiff.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/llvm-libc.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/pdfium-binaries.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/pdfium.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/simdutf.txt",
+      "pypdfium2-5.6.0.dist-info/licenses/data/darwin_arm64/BUILD_LICENSES/zlib.txt"
+    ],
+    "version": "5.6.0"
+  },
+  "resvg_py": {
+    "license": "MIT (installed license text)",
+    "license_files": [
+      "resvg_py-0.2.6.dist-info/licenses/LICENSE"
+    ],
+    "version": "0.2.6"
+  },
+  "rtree": {
+    "license": "MIT",
+    "license_files": [
+      "rtree-1.4.1.dist-info/licenses/LICENSE.txt"
+    ],
+    "version": "1.4.1"
+  },
+  "wsproto": {
+    "license": "MIT",
+    "license_files": [
+      "wsproto-1.3.2.dist-info/licenses/LICENSE"
+    ],
+    "version": "1.3.2"
+  }
+}

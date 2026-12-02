@@ -1,0 +1,20 @@
+{
+  "Daughterboard": {
+    "added_pin_groups": [],
+    "changed_footprints": [],
+    "new_violations": [],
+    "old_or_retained_violations": [],
+    "pin_groups_equal": true,
+    "removed_pin_groups": [],
+    "resolved_violations": []
+  },
+  "Motherboard": {
+    "added_pin_groups": [],
+    "changed_footprints": [],
+    "new_violations": [],
+    "old_or_retained_violations": [],
+    "pin_groups_equal": true,
+    "removed_pin_groups": [],
+    "resolved_violations": []
+  }
+}

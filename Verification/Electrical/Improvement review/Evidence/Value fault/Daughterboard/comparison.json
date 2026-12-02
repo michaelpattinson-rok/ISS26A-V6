@@ -1,0 +1,11 @@
+{
+  "added_pin_groups": [],
+  "changed_footprints": [
+    "R103"
+  ],
+  "new_violations": [],
+  "old_or_retained_violations": [],
+  "pin_groups_equal": true,
+  "removed_pin_groups": [],
+  "resolved_violations": []
+}

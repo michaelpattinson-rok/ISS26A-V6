@@ -1,0 +1,7 @@
+1 kOhm 1 uF step
+V1 in 0 pulse(0 1 0 1n 1n 1 2)
+R1 in out 1k
+C1 out 0 1u
+.tran 10u 5m
+.measure tran vt find v(out) at=1m
+.end

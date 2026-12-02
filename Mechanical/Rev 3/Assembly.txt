@@ -1,0 +1,35 @@
+Rev 3 cassette assembly
+
+Practice with the printed boards, one dummy detector pair and the thickest
+coupon first. Use matched Rev 3 shells and holder. Both detector windows
+face the lid. Check the fit of the screws, nuts, inserts and driver on
+the actual print before fitting a detector.
+
+1. Join the boards with the holder open
+   Fit the four keeper inserts from below. Load the frame nuts from the
+   nearest X end and the tower nuts from the sides. Mount the boards
+   square with M1.4 hardware. With frames, shells and shutter off,
+   solder, clean and inspect all 18 contacts.
+
+2. Build each station on the bench
+   Seat the FDS1010 with its wires straight. Fit the ceramic keeper
+   before the coupon and upper hardware. Support the terminations while
+   forming the insulated wires. Seat the FDS100, engage its tab and
+   secure the flange fork before forming its three leads.
+
+3. Load the coupon and fit the frame
+   Support the coupon as it slides to its stops. Fit the rail at all
+   four stations, including the empty control. Seat and tape the lower
+   wire cap. Check that a gentle pull on the jackets loads the shoulder.
+   Guide the upper leads into the upright and the lower tails through
+   the motherboard. Lock the frame before soldering either detector.
+   Inspect the opposite faces. Practice the station 4 anode beside C301.
+
+4. Close the towers
+   Slide on and tape each upper lead cap. Lower each shell over its
+   two frames and secure it. Install the shutter and upper restraint
+   last. Check that each shell can lift without pulling a lead.
+
+Fit record.md gives the screw sizes, detector pin mapping, dimensions
+and measured CAD clearances. Check light sealing and retention on the
+assembled hardware.

@@ -1,0 +1,1334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212351-review-31b9a7/checkpoint/Daughterboard/Daughterboard.kicad_sch</source>
+    <date>2026-11-30T21:24:15</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>V6 Daughterboard</title>
+        <company>ISS26A</company>
+        <rev>V6</rev>
+        <date/>
+        <source>Daughterboard.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C101">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM219R71E105KA88D</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C86035</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM219R71E105KA88D"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C86035"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb625d91-f23d-5167-afa6-14d3687fafde</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d477336-0220-530f-b0ef-37070dafd83c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C104">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77b797bc-0005-5e49-a691-69f668a0f838</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C105">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CC0805KRX7R9BB104</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C49678</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0805KRX7R9BB104"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C49678"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>164bd301-a20d-58ba-af5d-005a28b90496</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C203">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>01775d91-5a8c-58cd-bcab-d4abf8f7db5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d3c0303-3d29-5d81-a61f-3b4fe9e0d4f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CC0805KRX7R9BB104</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C49678</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0805KRX7R9BB104"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C49678"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b70b608e-9e61-5f65-808a-f9f16b9f416b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C301">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">GRM219R71E105KA88D</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C86035</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM219R71E105KA88D"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C86035"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e6c1155-5d7f-5ea2-9081-5401afc51e5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C303">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a038ea4-e9e2-581a-9ca4-d483b601ac31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C304">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e4a9af0-6203-566a-ab0c-f95aca4a672e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C305">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CC0805KRX7R9BB104</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C49678</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0805KRX7R9BB104"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C49678"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>276e8173-34ee-5349-b531-4dd61c7b811c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C403">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03e22b97-1765-5419-9056-e48bcee3b88f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C404">
+      <value>2.2p C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">C0805C229C5GACTU</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C2172402</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C229C5GACTU"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C2172402"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ca0e8c7-7cd8-5e91-bd84-311270c66bd4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C405">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CC0805KRX7R9BB104</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C49678</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0805KRX7R9BB104"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C49678"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61120b0f-d8ce-514f-8a95-a0890cfcaf97</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>FDS100</value>
+      <footprint>SensorLandings:FDS100_Path1</footprint>
+      <fields>
+        <field name="MPN">FDS100</field>
+        <field name="Assembly">Hand</field>
+        <field name="Source">Thorlabs</field>
+        <field name="Footprint">SensorLandings:FDS100_Path1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="FDS100" description="Photodiode lead landings. A is anode. K is cathode."/>
+      <property name="MPN" value="FDS100"/>
+      <property name="Assembly" value="Hand"/>
+      <property name="Source" value="Thorlabs"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55021e63-1ba0-57d7-b132-7b83362fcb73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D21">
+      <value>FDS100</value>
+      <footprint>SensorLandings:FDS100_Path2</footprint>
+      <fields>
+        <field name="MPN">FDS100</field>
+        <field name="Assembly">Hand</field>
+        <field name="Source">Thorlabs</field>
+        <field name="Footprint">SensorLandings:FDS100_Path2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="FDS100" description="Photodiode lead landings. A is anode. K is cathode."/>
+      <property name="MPN" value="FDS100"/>
+      <property name="Assembly" value="Hand"/>
+      <property name="Source" value="Thorlabs"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e7b7b74-258f-5031-9f69-ac06aefc2104</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D31">
+      <value>FDS100</value>
+      <footprint>SensorLandings:FDS100_Path3</footprint>
+      <fields>
+        <field name="MPN">FDS100</field>
+        <field name="Assembly">Hand</field>
+        <field name="Source">Thorlabs</field>
+        <field name="Footprint">SensorLandings:FDS100_Path3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="FDS100" description="Photodiode lead landings. A is anode. K is cathode."/>
+      <property name="MPN" value="FDS100"/>
+      <property name="Assembly" value="Hand"/>
+      <property name="Source" value="Thorlabs"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70b3a24d-c0fe-5c60-b2da-2f61b811da2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D41">
+      <value>FDS100</value>
+      <footprint>SensorLandings:FDS100_Path4</footprint>
+      <fields>
+        <field name="MPN">FDS100</field>
+        <field name="Assembly">Hand</field>
+        <field name="Source">Thorlabs</field>
+        <field name="Footprint">SensorLandings:FDS100_Path4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="FDS100" description="Photodiode lead landings. A is anode. K is cathode."/>
+      <property name="MPN" value="FDS100"/>
+      <property name="Assembly" value="Hand"/>
+      <property name="Source" value="Thorlabs"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6b768d4-0acd-5bc2-bf82-b822881c4bf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Upright joint</value>
+      <footprint>SensorLandings:UprightJoint18</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Assembly">PCB</field>
+        <field name="Source">Board assembly drawing</field>
+        <field name="Footprint">SensorLandings:UprightJoint18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="SolderJoint18" description="Front face solder lands. Even contacts are the adjacent ground returns."/>
+      <property name="MPN" value=""/>
+      <property name="Assembly" value="PCB"/>
+      <property name="Source" value="Board assembly drawing"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ed22b17-bc27-5f1f-9972-1606863a3aa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+            <pin num="18"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-0710KL</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C84376</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0805FR-0710KL"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C84376"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71ed9078-39d1-5e96-a4a3-77c55f070109</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>20M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CRCW080520M0JPEAHR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">Exact MPN global sourcing</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW080520M0JPEAHR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="Exact MPN global sourcing"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf9bf505-ba77-55a0-90a4-bb6d968811e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>33R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-0733RL</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C126353</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0805FR-0733RL"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C126353"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>279b9265-0a63-5a86-930c-a0bce8eb2edd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>20M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CRCW080520M0JPEAHR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">Exact MPN global sourcing</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW080520M0JPEAHR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="Exact MPN global sourcing"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3171f02-d782-5e6f-b0db-f66766e4133b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R204">
+      <value>33R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-0733RL</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C126353</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0805FR-0733RL"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C126353"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c928fdf-5d3a-5228-92c4-b2ab98b3752f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-0710KL</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C84376</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0805FR-0710KL"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C84376"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d66c5e4-a243-54fe-8fb2-a46d843f3818</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>20M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CRCW080520M0JPEAHR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">Exact MPN global sourcing</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW080520M0JPEAHR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="Exact MPN global sourcing"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98a22bc7-7428-570d-bd13-d61e787c6e0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>33R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-0733RL</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C126353</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0805FR-0733RL"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C126353"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2cefb5c8-87bb-52e1-bbc4-0542abbb1a9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R403">
+      <value>20M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CRCW080520M0JPEAHR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">Exact MPN global sourcing</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW080520M0JPEAHR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="Exact MPN global sourcing"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9fea0983-b043-510e-ba44-29528e4fa8a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R404">
+      <value>33R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">RC0805FR-0733RL</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C126353</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0805FR-0733RL"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C126353"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96a9b3de-7703-5801-8048-3ebfdb7d88db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TH1">
+      <value>10k NTC</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">NTCS0805E3103FMT</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C3195196</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Thermistor_NTC" description="Temperature dependent resistor, negative temperature coefficient"/>
+      <property name="MPN" value="NTCS0805E3103FMT"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C3195196"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <property name="ki_keywords" value="thermistor NTC resistor sensor RTD"/>
+      <property name="ki_fp_filters" value="R_* RV_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e90da7a-e7d6-5662-b275-4101d6f993e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>OPA365</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="MPN">OPA365AIDBVR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C96626</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="OPA365AIDBVR" description="Single charge amplifier. TI DBV package, top view."/>
+      <property name="MPN" value="OPA365AIDBVR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C96626"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5ec4063-e983-5771-bea2-2b771d554d54</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U21">
+      <value>OPA365</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="MPN">OPA365AIDBVR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C96626</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="OPA365AIDBVR" description="Single charge amplifier. TI DBV package, top view."/>
+      <property name="MPN" value="OPA365AIDBVR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C96626"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d94fedfd-0170-5c6c-8970-426bba067ed6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U31">
+      <value>OPA365</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="MPN">OPA365AIDBVR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C96626</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="OPA365AIDBVR" description="Single charge amplifier. TI DBV package, top view."/>
+      <property name="MPN" value="OPA365AIDBVR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C96626"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>803ae754-903f-5135-81e0-36a4e84a9a2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U41">
+      <value>OPA365</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="MPN">OPA365AIDBVR</field>
+        <field name="Assembly">JLCPCB</field>
+        <field name="Source">C96626</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SensorLandings" part="OPA365AIDBVR" description="Single charge amplifier. TI DBV package, top view."/>
+      <property name="MPN" value="OPA365AIDBVR"/>
+      <property name="Assembly" value="JLCPCB"/>
+      <property name="Source" value="C96626"/>
+      <property name="Sheetname" value="Daughterboard"/>
+      <property name="Sheetfile" value="Daughterboard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0b7b02d-a57e-56cd-aa63-91ed70fd35c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Thermistor_NTC">
+      <description>Temperature dependent resistor, negative temperature coefficient</description>
+      <footprints>
+        <fp>R_*</fp>
+        <fp>RV_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TH</field>
+        <field name="Value">Thermistor_NTC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Temperature dependent resistor, negative temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SensorLandings" part="FDS100">
+      <description>Photodiode lead landings. A is anode. K is cathode.</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">FDS100</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Photodiode lead landings. A is anode. K is cathode.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="Case" type="passive"/>
+        <pin num="3" name="K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SensorLandings" part="OPA365AIDBVR">
+      <description>Single charge amplifier. TI DBV package, top view.</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA365AIDBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single charge amplifier. TI DBV package, top view.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="output"/>
+        <pin num="2" name="V-" type="power_in"/>
+        <pin num="3" name="IN+" type="input"/>
+        <pin num="4" name="IN-" type="input"/>
+        <pin num="5" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SensorLandings" part="SolderJoint18">
+      <description>Front face solder lands. Even contacts are the adjacent ground returns.</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SolderJoint18</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Front face solder lands. Even contacts are the adjacent ground returns.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT1A" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="OUT2A" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="OUT3A" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+        <pin num="7" name="OUT4A" type="passive"/>
+        <pin num="8" name="GND" type="passive"/>
+        <pin num="9" name="AVDD" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="11" name="BIAS" type="passive"/>
+        <pin num="12" name="GND" type="passive"/>
+        <pin num="13" name="VMID" type="passive"/>
+        <pin num="14" name="GND" type="passive"/>
+        <pin num="15" name="TEMP_UP" type="passive"/>
+        <pin num="16" name="GND" type="passive"/>
+        <pin num="17" name="CAL" type="passive"/>
+        <pin num="18" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="SensorLandings">
+      <uri>${KIPRJMOD}/SensorLandings.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/K12" class="Default">
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="D11" pin="3" pinfunction="K_3" pintype="passive"/>
+      <node ref="D21" pin="3" pinfunction="K_3" pintype="passive"/>
+      <node ref="R101" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/K34" class="Default">
+      <node ref="C301" pin="1" pintype="passive"/>
+      <node ref="D31" pin="3" pinfunction="K_3" pintype="passive"/>
+      <node ref="D41" pin="3" pinfunction="K_3" pintype="passive"/>
+      <node ref="R301" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/OUT1A" class="Default">
+      <node ref="J1" pin="1" pinfunction="OUT1A_1" pintype="passive"/>
+      <node ref="R104" pin="2" pintype="passive"/>
+    </net>
+    <net code="4" name="/OUT2A" class="Default">
+      <node ref="J1" pin="3" pinfunction="OUT2A_3" pintype="passive"/>
+      <node ref="R204" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/OUT3A" class="Default">
+      <node ref="J1" pin="5" pinfunction="OUT3A_5" pintype="passive"/>
+      <node ref="R304" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/OUT4A" class="Default">
+      <node ref="J1" pin="7" pinfunction="OUT4A_7" pintype="passive"/>
+      <node ref="R404" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="AVDD" class="Default">
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="C205" pin="1" pintype="passive"/>
+      <node ref="C305" pin="1" pintype="passive"/>
+      <node ref="C405" pin="1" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="AVDD_9" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="V+_5" pintype="power_in"/>
+      <node ref="U21" pin="5" pinfunction="V+_5" pintype="power_in"/>
+      <node ref="U31" pin="5" pinfunction="V+_5" pintype="power_in"/>
+      <node ref="U41" pin="5" pinfunction="V+_5" pintype="power_in"/>
+    </net>
+    <net code="9" name="BIAS" class="Default">
+      <node ref="J1" pin="11" pinfunction="BIAS_11" pintype="passive"/>
+      <node ref="R101" pin="1" pintype="passive"/>
+      <node ref="R301" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="CAL" class="Default">
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="C204" pin="1" pintype="passive"/>
+      <node ref="C304" pin="1" pintype="passive"/>
+      <node ref="C404" pin="1" pintype="passive"/>
+      <node ref="J1" pin="17" pinfunction="CAL_17" pintype="passive"/>
+    </net>
+    <net code="11" name="GND" class="Default">
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="C205" pin="2" pintype="passive"/>
+      <node ref="C301" pin="2" pintype="passive"/>
+      <node ref="C305" pin="2" pintype="passive"/>
+      <node ref="C405" pin="2" pintype="passive"/>
+      <node ref="D11" pin="2" pinfunction="Case_2" pintype="passive"/>
+      <node ref="D21" pin="2" pinfunction="Case_2" pintype="passive"/>
+      <node ref="D31" pin="2" pinfunction="Case_2" pintype="passive"/>
+      <node ref="D41" pin="2" pinfunction="Case_2" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="J1" pin="12" pinfunction="GND_12" pintype="passive"/>
+      <node ref="J1" pin="14" pinfunction="GND_14" pintype="passive"/>
+      <node ref="J1" pin="16" pinfunction="GND_16" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="J1" pin="8" pinfunction="GND_8" pintype="passive"/>
+      <node ref="TH1" pin="2" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="V-_2" pintype="power_in"/>
+      <node ref="U21" pin="2" pinfunction="V-_2" pintype="power_in"/>
+      <node ref="U31" pin="2" pinfunction="V-_2" pintype="power_in"/>
+      <node ref="U41" pin="2" pinfunction="V-_2" pintype="power_in"/>
+    </net>
+    <net code="12" name="Net-(D11-A)" class="Default">
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="D11" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R103" pin="1" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="IN-_4" pintype="input"/>
+    </net>
+    <net code="13" name="Net-(D21-A)" class="Default">
+      <node ref="C203" pin="1" pintype="passive"/>
+      <node ref="C204" pin="2" pintype="passive"/>
+      <node ref="D21" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R203" pin="1" pintype="passive"/>
+      <node ref="U21" pin="4" pinfunction="IN-_4" pintype="input"/>
+    </net>
+    <net code="14" name="Net-(D31-A)" class="Default">
+      <node ref="C303" pin="1" pintype="passive"/>
+      <node ref="C304" pin="2" pintype="passive"/>
+      <node ref="D31" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R303" pin="1" pintype="passive"/>
+      <node ref="U31" pin="4" pinfunction="IN-_4" pintype="input"/>
+    </net>
+    <net code="15" name="Net-(D41-A)" class="Default">
+      <node ref="C403" pin="1" pintype="passive"/>
+      <node ref="C404" pin="2" pintype="passive"/>
+      <node ref="D41" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R403" pin="1" pintype="passive"/>
+      <node ref="U41" pin="4" pinfunction="IN-_4" pintype="input"/>
+    </net>
+    <net code="16" name="Net-(U11-OUT)" class="Default">
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="R103" pin="2" pintype="passive"/>
+      <node ref="R104" pin="1" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="OUT_1" pintype="output"/>
+    </net>
+    <net code="17" name="Net-(U21-OUT)" class="Default">
+      <node ref="C203" pin="2" pintype="passive"/>
+      <node ref="R203" pin="2" pintype="passive"/>
+      <node ref="R204" pin="1" pintype="passive"/>
+      <node ref="U21" pin="1" pinfunction="OUT_1" pintype="output"/>
+    </net>
+    <net code="18" name="Net-(U31-OUT)" class="Default">
+      <node ref="C303" pin="2" pintype="passive"/>
+      <node ref="R303" pin="2" pintype="passive"/>
+      <node ref="R304" pin="1" pintype="passive"/>
+      <node ref="U31" pin="1" pinfunction="OUT_1" pintype="output"/>
+    </net>
+    <net code="19" name="Net-(U41-OUT)" class="Default">
+      <node ref="C403" pin="2" pintype="passive"/>
+      <node ref="R403" pin="2" pintype="passive"/>
+      <node ref="R404" pin="1" pintype="passive"/>
+      <node ref="U41" pin="1" pinfunction="OUT_1" pintype="output"/>
+    </net>
+    <net code="20" name="TEMP_UP" class="Default">
+      <node ref="J1" pin="15" pinfunction="TEMP_UP_15" pintype="passive"/>
+      <node ref="TH1" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="VMID" class="Default">
+      <node ref="J1" pin="13" pinfunction="VMID_13" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="IN+_3" pintype="input"/>
+      <node ref="U21" pin="3" pinfunction="IN+_3" pintype="input"/>
+      <node ref="U31" pin="3" pinfunction="IN+_3" pintype="input"/>
+      <node ref="U41" pin="3" pinfunction="IN+_3" pintype="input"/>
+    </net>
+  </nets>
+</export>

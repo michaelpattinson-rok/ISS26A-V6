@@ -1,0 +1,3 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli', 'sch', 'erc', '--exit-code-violations', '--format', 'json', '-o', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212017-review-b70ae9/Daughterboard/erc.json', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212017-review-b70ae9/checkpoint/Daughterboard/Daughterboard.kicad_sch']
+Found 0 violations
+Saved ERC Report to /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212017-review-b70ae9/Daughterboard/erc.json

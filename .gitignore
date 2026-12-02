@@ -1,5 +1,7 @@
 # Local tools, editor state and recovery copies
 /.tools/
+/.[Aa][Gg][Ee][Nn][Tt]/[Ss][Kk][Ii][Ll][Ll][Ss]/
+/.[Aa][Gg][Ee][Nn][Tt][Ss]/[Ss][Kk][Ii][Ll][Ll][Ss]/
 .DS_Store
 ._*
 __pycache__/
@@ -10,6 +12,7 @@ __pycache__/
 *.blend1
 .work/
 /Firmware/MicroLab/Provider Example/identity.h
+/Tools/freerouting/freerouting-2.6.0.jar
 /Verification/Archive/Electrical development.tar.gz
 /Mechanical/Fusion recovery/
 

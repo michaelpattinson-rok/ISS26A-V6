@@ -1,0 +1,24 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261130-212017-review-b70ae9/checkpoint/Tools/check_cam.py', '--factory-archives', '--stress']
+Motherboard: all 13 packaged fabrication files match the native plots in the CPL datum.
+Motherboard: both packaged legends clear all mask openings at 80 px/mm.
+Motherboard: 40 px/mm, 680 terminals, 164 nets, 445 drills. All terminal groups match.
+Motherboard: 60 px/mm, 680 terminals, 164 nets, 445 drills. All terminal groups match.
+U40 vector geometry: 12 thermal drills, 4 centers and 10 drill disks overlap the package paste apertures.
+U43 vector geometry: 4 thermal drills, 4 centers and 4 drill disks overlap the package paste apertures.
+U44 vector geometry: 4 thermal drills, 4 centers and 4 drill disks overlap the package paste apertures.
+U40 at 40 px/mm: 12 thermal drills, 4 centers and 10 drill disks overlap top paste.
+U43 at 40 px/mm: 4 thermal drills, 4 centers and 4 drill disks overlap top paste.
+U44 at 40 px/mm: 4 thermal drills, 4 centers and 4 drill disks overlap top paste.
+U40 at 60 px/mm: 12 thermal drills, 4 centers and 10 drill disks overlap top paste.
+U43 at 60 px/mm: 4 thermal drills, 4 centers and 4 drill disks overlap top paste.
+U44 at 60 px/mm: 4 thermal drills, 4 centers and 4 drill disks overlap top paste.
+Motherboard: copper offset -0.05 mm passed at five drill positions.
+Motherboard: copper offset +0.05 mm passed at five drill positions.
+Daughterboard: all 13 packaged fabrication files match the native plots in the CPL datum.
+Daughterboard: both packaged legends clear all mask openings at 80 px/mm.
+Daughterboard: 40 px/mm, 100 terminals, 20 nets, 92 drills. All terminal groups match.
+Daughterboard: 60 px/mm, 100 terminals, 20 nets, 92 drills. All terminal groups match.
+Daughterboard: copper offset -0.05 mm passed at five drill positions.
+Daughterboard: copper offset +0.05 mm passed at five drill positions.
+Detected injected open at upright J1.1.
+Detected injected short at upright J1.1.

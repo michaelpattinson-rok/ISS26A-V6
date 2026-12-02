@@ -1,0 +1,10 @@
+{
+  "AC": "complex differential transimpedance ohms vs Hz. Temperature setpoints in deg C do not model uncharacterized thermal leakage or amplifier drift.",
+  "amplifiers": "linear single pole 50 MHz CSA, 20 MHz shaper",
+  "injection": "detector cathode to anode, upper 24 pF/1 nA; lower sweep in CSV, 0.5 fC",
+  "noise": "Analytical white noise integration through 2.048 MHz; deterministic, no stochastic trials. See noise.log for positive RMS and phase spread.",
+  "rails": "AVDD 3.16 V and BIAS 5 V ideal. Supply rejection, clipping, EMI and radiation unsupported.",
+  "rc_at_1ms_V": 0.632119,
+  "sample": "32 kS/s, sinc3 OSR 128, all 128 arrival phases",
+  "stochastic_seed": null
+}

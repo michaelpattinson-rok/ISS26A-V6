@@ -1,0 +1,193 @@
+{
+  "checked": "2026-12-01",
+  "printer": "Bambu Lab H2D",
+  "plates": [
+    {
+      "project": "V6 PCB's.3mf",
+      "plate": 1,
+      "name": "V6 Motherboard | 0.2 mm nozzles",
+      "instances": 1,
+      "nozzle_mm": 0.2,
+      "layer_mm": 0.08,
+      "seconds": 46197,
+      "grams": 63.0,
+      "gcode_sha256": "9f2230f46ef5afa2854dec62bb88578badde61dcbea377a7ecca4da9b17613a9"
+    },
+    {
+      "project": "V6 PCB's.3mf",
+      "plate": 2,
+      "name": "V6 Daughterboard | 0.2 mm nozzles",
+      "instances": 1,
+      "nozzle_mm": 0.2,
+      "layer_mm": 0.08,
+      "seconds": 14148,
+      "grams": 19.36,
+      "gcode_sha256": "27a981344ea1910e4f0697acc0a44cb42b9a29e0a7db21e443e527e270fb68de"
+    },
+    {
+      "project": "V6 PCB's.3mf",
+      "plate": 3,
+      "name": "J4 MicroSD insert | 0.2 mm nozzles",
+      "instances": 1,
+      "nozzle_mm": 0.2,
+      "layer_mm": 0.08,
+      "seconds": 12879,
+      "grams": 18.02,
+      "gcode_sha256": "24f7c343a9ea0a2d84949ef0669eff93a7e277c3806ff5395bc700833171717c"
+    },
+    {
+      "project": "V6 Mech.3mf",
+      "plate": 1,
+      "name": "Twin towers | 0.4 mm nozzles",
+      "instances": 2,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.16,
+      "seconds": 3325,
+      "grams": 12.39,
+      "gcode_sha256": "688d0b9b6af8ed7f269a434d697cab7ebbd449a9695a7da21b268e10426819ff",
+      "material": "PLA",
+      "color": "#000000"
+    },
+    {
+      "project": "V6 Mech.3mf",
+      "plate": 2,
+      "name": "Station frames | 0.4 mm nozzles",
+      "instances": 4,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.16,
+      "seconds": 3180,
+      "grams": 6.79,
+      "gcode_sha256": "9da36bfa0520b9d46dfa351c2a14985942e39116660ae8816a3ad0fd9a762bbd",
+      "material": "PLA",
+      "color": "#000000"
+    },
+    {
+      "project": "V6 Mech.3mf",
+      "plate": 3,
+      "name": "Retainers and guides | 0.4 mm nozzles",
+      "instances": 20,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.16,
+      "seconds": 989,
+      "grams": 1.16,
+      "gcode_sha256": "5f96ed73c0462efd76270a0aad0aafbf7695806cc3eca73252345613c878369f",
+      "material": "PLA",
+      "color": "#000000"
+    },
+    {
+      "project": "V6 Mech.3mf",
+      "plate": 4,
+      "name": "PCB holder and closures | 0.4 mm nozzles",
+      "instances": 3,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.16,
+      "seconds": 1915,
+      "grams": 3.54,
+      "gcode_sha256": "e6b68118c1c995ab1a4acd068536b39f7e9ccc2ddf070cbd31c5aa40c0d01d6a",
+      "material": "PLA",
+      "color": "#000000"
+    }
+  ],
+  "verified_archives_sha256": {
+    "V6 Rev 3 Mechanical.f3d": "8ba684edad675efd432f979f991df19f2e8ddee086b9a204ac37537e1b0ddcaf",
+    "V6 Mech.3mf": "864a05a2a3ce79592362fa04b14a8e604aaae291aa107e11d6f965e65962cccc",
+    "Verification/Results/Electrical evidence.zip": "4154154b39bd2863d00f1c26e4b0ac4f4420f8dcd2c5a8ce12266fc5689ebea5",
+    "V6 PCB's.3mf": "591598e04178520af7cbc9964527470db0b536924212c16821a93fae24efde59"
+  },
+  "firmware_replay_sha256": "bc5dcf59fe4fc440d18609801fe4b53fab5789017208b8b117601a257a6c266c",
+  "build_split_check_sha256": "709868d8b8d91e58682ed09e8b1ce3e311e9cf7dc7bba2450cf8b517a3d9264b",
+  "electrical_sources": "Electrical evidence.zip: check/sources.json and simulate/sources.json",
+  "full_run_directories": {
+    "check": ".tools/electrical/runs/20261201-112842-check-b70296",
+    "simulate": ".tools/electrical/runs/20261201-113027-simulate-84c08a"
+  },
+  "H2D_print_checks": {
+    "studio_version": "2.9.2.62",
+    "independent_reslice_plates": 7,
+    "manifold_objects": {
+      "V6 PCB's.3mf": 3,
+      "V6 Mech.3mf": 29
+    },
+    "cassette_geometry": {
+      "identical_triangle_indices": 29,
+      "max_vertex_delta_mm": 0,
+      "max_bed_pose_difference_mm": 0.0,
+      "window_roofs": {
+        "2": {
+          "cad_solid": 50,
+          "bead_hit": 50,
+          "missing": 0,
+          "cavity_filled": 0
+        },
+        "4": {
+          "cad_solid": 50,
+          "bead_hit": 50,
+          "missing": 0,
+          "cavity_filled": 0
+        },
+        "1": {
+          "cad_solid": 50,
+          "bead_hit": 50,
+          "missing": 0,
+          "cavity_filled": 0
+        },
+        "3": {
+          "cad_solid": 50,
+          "bead_hit": 50,
+          "missing": 0,
+          "cavity_filled": 0
+        }
+      },
+      "frame_bridge_necks": {
+        "4": {
+          "cad_solid": 24,
+          "bead_hit": 24,
+          "missing": 0,
+          "cavity_filled": 0
+        },
+        "1": {
+          "cad_solid": 24,
+          "bead_hit": 24,
+          "missing": 0,
+          "cavity_filled": 0
+        },
+        "2": {
+          "cad_solid": 24,
+          "bead_hit": 24,
+          "missing": 0,
+          "cavity_filled": 0
+        },
+        "3": {
+          "cad_solid": 24,
+          "bead_hit": 24,
+          "missing": 0,
+          "cavity_filled": 0
+        }
+      }
+    },
+    "pcb_evidence_in_archive": "Auxiliaries/Others/Print checks.json",
+    "physical_print_completed": false
+  },
+  "current_workspace_check": {
+    "date": "2026-12-01",
+    "raw_reports": {
+      "check": ".tools/electrical/runs/20261201-154911-check-7a8737",
+      "simulate": ".tools/electrical/runs/20261201-155125-simulate-81cde8"
+    },
+    "current_board_sources": ".tools/electrical/runs/20261201-154911-check-7a8737/sources.json",
+    "native_net_groups": 184,
+    "native_terminals": 780,
+    "fabrication_files": 26,
+    "factory_placements": 238,
+    "hand_parts": 24,
+    "assembly_register_sha256": "103ffde3899b62c7007cb574ebe0c442d5bd766327c91d4d6d851b39aa115238",
+    "firmware_replay_matches_saved_text": true,
+    "torn_row_successor_loss": {
+      "cuts": 63,
+      "lost": 48
+    },
+    "rejected_batch_retained_partial_event": true,
+    "saved_toolpaths_verified": 7,
+    "rev3_artifact_hashes_verified": 42
+  }
+}

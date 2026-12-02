@@ -1,0 +1,16 @@
+{
+  "Motherboard": {
+    "component_records": 230,
+    "component_fields_identical": true,
+    "nets": 164,
+    "named_pin_membership_identical": true,
+    "terminals": 680
+  },
+  "Daughterboard": {
+    "component_records": 34,
+    "component_fields_identical": true,
+    "nets": 20,
+    "named_pin_membership_identical": true,
+    "terminals": 100
+  }
+}

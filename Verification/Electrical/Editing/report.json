@@ -1,0 +1,179 @@
+{
+  "command": {
+    "after": "None",
+    "before": "None",
+    "board": null,
+    "command": "demo",
+    "editor": "kicad",
+    "region": null
+  },
+  "dependencies": {
+    "Tools/Electrical/README.md": "8b41caeef86a98cb7ed8453c309bd4732333b6bbbd18872912f4152bef0ef83d",
+    "Tools/Electrical/assembly.py": "4cacd0d2b7ab879e07cdfb7b9c83422e9eae9ecfda22452ed964464f0bf48da5",
+    "Tools/Electrical/bootstrap": "fb193ebb619c68f14d789881e95c97b89459889ddad4e551b4d82cbbdffeafca",
+    "Tools/Electrical/build-spice": "2823cb75db240da0c97b321626787d4483566b6c32950a6eec06b5aec3b0ce86",
+    "Tools/Electrical/common.py": "5afd3e17152f6677b7b70066a4f10836e1e3241f3f3a3d9eea40259788545771",
+    "Tools/Electrical/contact.py": "facb65668c72a6e908b98488f5d6346dc0fc06aca53418dfc277bc693cc0e50c",
+    "Tools/Electrical/demo.py": "d65c303504c3e61f87aca6df73e0916639cdafb0370b88cf094a1046cd563fb9",
+    "Tools/Electrical/ee": "91a2aab955b89488586e80c6f2c3d40d83a12a567673171b175ce11e885bda1a",
+    "Tools/Electrical/fonts.conf": "6386b6c642ca5b39b2714a9bf1f6c57e9fc7c43c345cf9af9062ab354a69a602",
+    "Tools/Electrical/gallery.py": "fd5c72d63bb94e59b6d98b1cbb4101851f7ca8523abd0ad4b4db2675f1cb28cb",
+    "Tools/Electrical/native.py": "32b34f3148e77662f603202012db39581807271cc133ded31ba864799f98c711",
+    "Tools/Electrical/parts.html": "b6e2be55ee72005dc17dd7fae75b8d0c343bc3b04d1f6123393822a71b98a650",
+    "Tools/Electrical/pixels.py": "346b8368f88e95a5091fdd5db85ce30ac6505cb8ba9d25b1de62ebd75accdf4b",
+    "Tools/Electrical/pyproject.toml": "ccaf1933a779e5ccfe1fb11dd2e1dea9f2a9a9156fde9403ed761e24de889496",
+    "Tools/Electrical/sweep.py": "c6ca544d706f0fa25d98b886d3681208ce2388cd8de07a20c4965bf53422425b",
+    "Tools/Electrical/uv.lock": "111bf0571528a2dcb0b1ebcf27a4ec172154c09e8b84f6ad3ba8b7011a7945e8",
+    "Tools/Electrical/views.py": "e43d7b567c928ac60c5dd80e34fcaab556ebd046e49dd8895a9a5d1df5f2a746",
+    "Tools/Electrical/workspace.py": "eb7144f15ba78f191c0ec1e4b6c2326badf70e549de41fa49c722725dbcaa183",
+    "Tools/check_analog.py": "4ad386a49f52add5bd145ff2698b4e069a75452d96a8e532866c9fa88224ece7",
+    "Tools/check_cam.py": "7a31b368512e59d3defa1748992a622c8eae21d4f67a3e6bb4a5e2eb844edff5",
+    "Tools/check_detector_marks.py": "ebb4f06602bb4f96faf03946eea2f61b0571f9ba5566c59930ea637b11a0850d",
+    "Tools/check_electrical.py": "01badb9b4278e71769e31fa41e9e56738d3595bf0536ef252112b13f9e852f4d",
+    "Tools/check_hand_outlines.py": "b55a4ef24f109142cfb0339d0e80ea6dcd11715257c27060e3e2e6441cdb8db1",
+    "Tools/check_joint.py": "688993b0f9cea91c02eff881ee7473d617a0114d1d7eec5dd3a3ff6d34aebd42",
+    "Tools/check_lower_fit.py": "ec75171ad3c9f7e96ff1dbfec91a269c899aeb8858a2108c338bfd9ab0ea9d32",
+    "Tools/check_receiver_spice.py": "3e0bd08fa55a8ce049e5cbde199e922c71cf955316f2e3829f0ff5a9cadb2be4",
+    "Tools/check_upright.py": "4cabd36cdc5cb74c3f694a173f01dac302aecc5f06d69d7549ad1f5caa0a816f",
+    "Tools/check_upright_fit.py": "16ff03f03bad224b29549009eb1b3f99d4ead0eff88388808d0511a7f3489dfd",
+    "Tools/receiver_noise.py": "92060c67e39baea65898c46acfc0d5a178a25982bf14430d71f8f6d32d9d8607"
+  },
+  "exit_status": 0,
+  "git": {
+    "dirty": null,
+    "reason": "fatal: not a git repository (or any of the parent directories): .git",
+    "revision": null
+  },
+  "outputs": {
+    "Daughterboard/DRC.log": "6eff1361a2cd45dd2331e5d4bc3b9e2d0460774db3fa80292e4eb7dcbd0661ec",
+    "Daughterboard/ERC.log": "c6cf8e9defefb3bc7a4a004fdc27071f56afbc6bb39a0d716f380e3c5d658801",
+    "Daughterboard/after-drc.json": "008021ae372e1b3fe50e3360a1d25a14f4f8f5fd6a688585f50d2070e86282de",
+    "Daughterboard/after-erc.json": "a6377f7694ab1a627e479f4dfd4eb4a73adcb028538af2233e8eb78c6db7e0c2",
+    "Daughterboard/after/Daughterboard.svg": "119809259ddbc9cec97fc866b5831a298242574c8d1ecc2babf011280df4fe86",
+    "Daughterboard/after/board.png": "c4226c8c5ee559c8693df8f8c39f4aba06f8bc488eb2e5868566569a2d0fbe35",
+    "Daughterboard/after/board.svg": "a626f9bafbcfe6bf32ce695af233cabcdc8c8573e004375873608705b6aa7907",
+    "Daughterboard/after/commands.log": "62fd7cfe127ce4c5e6207de182c33c73de7184e3044dda66002ad06dd4ebb661",
+    "Daughterboard/after/geometry.json": "797e4b3151fe071ea8bc8555a4deaaa013d041ba7a5354766c0da3c238a72022",
+    "Daughterboard/after/nets.xml": "3709f4744ef318b70493a4135c506ba6117393196c25d318c7b2930faf7619c8",
+    "Daughterboard/after/schematic.pdf": "d1f5dcaf0e86908e10fa2da87c3f152d44b232b0ef99dda2b28503dfc0df9302",
+    "Daughterboard/after/sheet-1.png": "8f8b8ea1d6c543545ca98b1fd031ba6116a16d65eaa51caf23b7cedaef264e50",
+    "Daughterboard/before/Daughterboard.svg": "6d1d488cd8b3309b472ca5350b32b63c58195ace47022aef432ef06057d1dbc5",
+    "Daughterboard/before/board.png": "b04bc5da64826338c0c777a4606122bc04bfecaf40b986f1407609681e678ea3",
+    "Daughterboard/before/board.svg": "4e0b928b948d2cccd2cdd1244aa1d888609ff6d6ecad76090cb0499bc19dd14d",
+    "Daughterboard/before/commands.log": "23559c54993e47f2d0b969c1cd7d86c79f3909e00247414e5fc0b9f3257a1387",
+    "Daughterboard/before/geometry.json": "797e4b3151fe071ea8bc8555a4deaaa013d041ba7a5354766c0da3c238a72022",
+    "Daughterboard/before/nets.xml": "e0808f9c304350490c1c7ff2ccf11696e902681dac53d053145e31a9d5b67d34",
+    "Daughterboard/before/schematic.pdf": "94cab3083252ac092b184a685a8afc23adb3e39b994efcb24b9e31d1a0e8e0d6",
+    "Daughterboard/before/sheet-1.png": "78fbc1e7bf5f3cd2c622a3ce0b76160e5291771929cef28fc9183ba289c62479",
+    "Daughterboard/connectivity.json": "22082bc709b89e20227d94cc64835d17a7d18aa761d1ba8cf8406183b6a969bd",
+    "Daughterboard/demo.log": "ff24682d531db634e56cea8a4b7c9a9f11458a6f7f0d45aa2632c06df5fac88a",
+    "Daughterboard/difference-board.png": "f98cba35190af455da7d059f7dfb29465e6cc29d5e608838eb38d5f72a3125c1",
+    "Daughterboard/difference-sheet-1.png": "737df8f11bd523e7c414c720c06348d58eff9450e946dba53a76da8ed82118d0",
+    "Daughterboard/drc.json": "feaf437dd555639f829a24fe7fe9e1f19514603ed20997fa9f53ed88d7f6cb08",
+    "Daughterboard/edit-proof.json": "92b8427d7fa8d6df403236d383b8e4b34e8e00f4dec9b9d21ca1dcced275e74d",
+    "Daughterboard/erc.json": "3729e6f3cd3b35c5b3ccb7e9383593fc04345bfb420f2abe6ed8dccd232605c9",
+    "Daughterboard/fault.json": "be7e82311b6db39194604f26fa2b10fa5e0284e7c70b75d615584806017b988d",
+    "Daughterboard/fault.log": "301e10e69b4e08de9657764469a3a9ac027947ea1279f0cb740b54ceedade97f",
+    "Daughterboard/geometry.json": "797e4b3151fe071ea8bc8555a4deaaa013d041ba7a5354766c0da3c238a72022",
+    "Daughterboard/geometry.log": "3fab566bcdc98c60b597afc9a8ed55058a166dcf6a6fe5fff20b1d45ebfce425",
+    "Daughterboard/netlist.log": "2c7ca439ecc4ee703f9b5d9c7c601e5833478dc6b5bf6d479b52c169f75c284d",
+    "Daughterboard/nets.xml": "9dafffdd26dcce8d32c4fbaccc505bcffa39135a95d1f51ea879921e0d62ebf2",
+    "Daughterboard/visual-differences.json": "3534f103c97663875fad76f3e915407b1f0375c06ed9c134eaefbd1b1478f6a7",
+    "Motherboard/DRC.log": "8a9afa13849a04b482c6891136a0b4edd9353b071318cd79f6a3e112742bf0ea",
+    "Motherboard/ERC.log": "882c9ab31466ee5e38d6a439f312567d2c18c339f4d51acb37f01fd342c103a8",
+    "Motherboard/after-drc.json": "e394b0f68a96ffb310db0f288141116a5152717f66e791a2338ed01e718869ae",
+    "Motherboard/after-erc.json": "ab82828ed0ebd99fde6e05da37632b390894113b25df38c1246512ea50317365",
+    "Motherboard/after/Motherboard.svg": "1b569f4cffc10f51f6502d94a14bc429f2df77d37dbf9fe444968292ca7cd753",
+    "Motherboard/after/board.png": "e38d9bcbbf655b811ed6750555182fc970fea233544d68f35691b7836f251b01",
+    "Motherboard/after/board.svg": "297ad751b126b952f2aa9a850f7af72e8114aca603a61134d8134f9821f97550",
+    "Motherboard/after/commands.log": "85958fcec71c8d51eecb53ef2abbe93606972fb717417ccb0f73a79c0aa4713a",
+    "Motherboard/after/geometry.json": "77f2d8b233bba7485301a1d3087936da5cf6327612cb8e91d5c6167f25f19c18",
+    "Motherboard/after/nets.xml": "79e9c50923db8704a915c9176a88f041a8b002919116432139c1c514a7276cca",
+    "Motherboard/after/schematic.pdf": "b57a19aba268c2f03c2d94c34c2145fe99265456f4345ecf7f2675f30812d8d3",
+    "Motherboard/after/sheet-1.png": "f6e25ff7523a3554f4942ee430f60c906aeaccf91be07882f802a2434973df86",
+    "Motherboard/before/Motherboard.svg": "15072aa4dd0936d9637e7aee802ed417ad6c50f63a3d062ff347d93eff080b4e",
+    "Motherboard/before/board.png": "f71e19ad2394a9f76271b80cd492d406c0e82d53eb9334e468a84f54ea10ff58",
+    "Motherboard/before/board.svg": "4f762170e4fef00763435134dd8cf552d4cdb9f1e8734d9381089136a8ee1f94",
+    "Motherboard/before/commands.log": "ad380acb37a1ba063a16c51cff13250ef53f1d17363a28889cb45b6bf3bfbeb9",
+    "Motherboard/before/geometry.json": "77f2d8b233bba7485301a1d3087936da5cf6327612cb8e91d5c6167f25f19c18",
+    "Motherboard/before/nets.xml": "cbd294cb90ea068a9649f49c8bc6f98cfedb16cff5eb1286fd73f8368fd26031",
+    "Motherboard/before/schematic.pdf": "4aeda968f49831cfddaec705916d99b2e60e92eafc7d7330a0732d6f2aff5ab9",
+    "Motherboard/before/sheet-1.png": "99ecfc3e26d7db9e4afcf9b0b7526b216802ba39d52a32f42968dc06f94290c5",
+    "Motherboard/connectivity.json": "42318a7a9251033c3cc979ae4d97b50c95357f17e622ecb93adf7bddd0a6e6a1",
+    "Motherboard/demo.log": "1886fd485133de4fb90a2fd541db419bf7faeaf9aa762b2fbddc8926a2413461",
+    "Motherboard/difference-board.png": "937171343f3c8ef0200db633f684f69c564a47089576289a907eece0bdcfcac7",
+    "Motherboard/difference-sheet-1.png": "a7b334b3b607a5ff83216d126ccf6ad2b8776b65bf0a4f887f22c0f22d87fde1",
+    "Motherboard/drc.json": "a0df2daa4a8931eae810da39a171b6c34741950f7bf6208653bbf79f4c00aaec",
+    "Motherboard/edit-proof.json": "5b088df4b87425616b2e06846f739982e5f4fb141486527647ae654c37823945",
+    "Motherboard/erc.json": "30f205d8c8bb8d3a15e7bca0908ec0a7341992670220eda444a663542bc9faa4",
+    "Motherboard/fault.json": "4eaa47aa1bf9303f4ba877d7e41620d0c89aa9f366dd4092095e29b51af484a0",
+    "Motherboard/fault.log": "918858cc09484991ff6499e9a1f4ed3818fa5b90cd327cb5dd3376ef8860e099",
+    "Motherboard/geometry.json": "77f2d8b233bba7485301a1d3087936da5cf6327612cb8e91d5c6167f25f19c18",
+    "Motherboard/geometry.log": "3621e3593496da9e14088fa8e7bc09765418b08b7934132a7541816ed8227f92",
+    "Motherboard/netlist.log": "c9ca8e6e8cc7a4cc1660620f08ac2e28f35a13563eae60fcfad6c3fd8aa9f230",
+    "Motherboard/nets.xml": "010d92dcf528ed55d47052d24014acb4c0ea1284d96182c21e7bdd569d65802e",
+    "Motherboard/visual-differences.json": "ddfcdc4e1a943699693ba8c136382465d4a41395e4a25e6b3ba8cbe534234ec4",
+    "demo.log": "36e5e7992951963597ecef03b71f60e04877803f9fcc40c1862118b3403f7bfd",
+    "sources.json": "848e31994f78e837a0a5bf44df7ffa4b12502eb1d117a3785cead8adcd17e3fc"
+  },
+  "results": {
+    "Daughterboard DRC": {
+      "status": "passed"
+    },
+    "Daughterboard ERC": {
+      "status": "passed"
+    },
+    "Daughterboard geometry": {
+      "status": "passed"
+    },
+    "Daughterboard netlist": {
+      "status": "passed"
+    },
+    "Motherboard DRC": {
+      "status": "passed"
+    },
+    "Motherboard ERC": {
+      "status": "passed"
+    },
+    "Motherboard geometry": {
+      "status": "passed"
+    },
+    "Motherboard netlist": {
+      "status": "passed"
+    },
+    "bounded edits and fault": {
+      "status": "passed"
+    },
+    "checkpoint": {
+      "status": "passed"
+    },
+    "configuration": {
+      "status": "passed"
+    },
+    "production hash guard": {
+      "status": "passed"
+    }
+  },
+  "scope": {
+    "full_detector_and_cassette_3d": "unsupported",
+    "measured_hardware": "not run",
+    "vendor_amplifier_thermal_and_overload_model": "unsupported"
+  },
+  "source_manifest": "sources.json",
+  "support_inputs": {
+    "Mechanical/Fit/.work/mesh.json": "24d741f40bdca18996442fb3bf1681a2eb40ac3f821df91406bce627bfae4d55",
+    "Mechanical/Fit/Source/dimensions.py": "e959d8e3d9b67a570dc5038159e2dc05606e926f60cf3df7af9246e95ea42da0"
+  },
+  "toolchain": {
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/bin/uv": "7dad6047467a9d6b081c033cb3efed9ba39a4799c698d09e6cd598f3a6a32338",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3": "6617e445c2156798c252e52a4ce965c0d7a2dfdce7106116bb4eddd2d63d9446",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/MacOS/kicad-cli": "91c839356ea59f531a61bcfeb21cec23afa3361cb6471ed42cebb2d85aa24c4d",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/spice/bin/ngspice": "8075069e12d4ada24564670c2f0ed3652c65a127262ef5b3100b93089bd9c18a",
+    "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python": "8255b46f6de3ed938594a87dd24c77b548888fcfb4c94b63a28990dbc5c40db6"
+  },
+  "versions": {
+    "KiCad": "10.0.8",
+    "macOS": "27.2.1",
+    "uv": "uv 0.13.5 (46776a95d 2026-10-21 aarch64-apple-darwin)"
+  }
+}

@@ -1,0 +1,8 @@
+(footprint "UprightM1.4Slot" (version 20260206) (generator pcbnew) (layer "F.Cu")
+(property "Reference" "REF**" (at 0 -3) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "UprightM1.4Slot" (at 0 -3) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+(attr board_only exclude_from_pos_files exclude_from_bom)
+(pad "" np_thru_hole oval (at 0 0) (size 2.2 1.6) (drill oval 2.2 1.6) (layers "*.Cu" "*.Mask"))
+(fp_rect (start -2.65 -2.35) (end 2.65 2.35) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+(fp_rect (start -2.65 -2.35) (end 2.65 2.35) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd"))
+)
