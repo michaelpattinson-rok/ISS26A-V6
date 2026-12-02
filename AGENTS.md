@@ -22,6 +22,6 @@ Design around the black PETG cassette, the keyed host plug and the single sided 
 
 Main covers architecture and integration. Electrical covers the boards, acquisition, tools and circuit evidence. Mechanical covers the cassette and fit. The owner directs other sessions. Use the shared inbox for changes to outlines, mounting holes, keepouts, component heights, connector or detector position, and solder access that affect another assignment. Record other material blockers or decisions there as needed. Otherwise leave it empty.
 
-Keep Codex skills local under `.agents/skills/` and leave them out of Git. The [electrical tools guide](Tools/Electrical/README.md) documents the checks available from a checkout.
+Keep Codex skills, tool output and recovery copies out of Git. Configure `.git/info/exclude` in each checkout before staging local files. The [electrical tools guide](Tools/Electrical/README.md) documents the checks available from a checkout.
 
 Record finished work or a meaningful review under its local date and subject in the changelog. Work from the latest file on disk so other sessions’ entries survive. Classify what was checked as a file inspection, simulation, on target test or physical measurement. Use the [electrical workspace](Tools/Electrical/README.md) for private checks and the registered [Rev 3 fit record](Mechanical/Rev%203/Fit%20record.md) for dimensional changes.

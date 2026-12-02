@@ -4,7 +4,7 @@ Dates use local project time. Counts in earlier entries describe the board or ca
 
 ## December 1, 2026
 
-**Local Codex skills.** Git ignores the local skills folders. The electrical tools guide documents the checks available from a checkout.
+**Local Git exclusions.** The checkout keeps its ignore rules, including the local skills folders, in `.git/info/exclude`.
 
 **Assembly and purchasing.** The factory assembly list now includes the motherboard’s Molex 0472192001 MicroSD socket and Bourns inductor. The socket has eight recessed contacts and four shell tabs. All twelve paste openings and the top placement match its footprint.
 
