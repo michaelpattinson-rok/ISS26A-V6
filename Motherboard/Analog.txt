@@ -32,9 +32,15 @@ injection. Common CAL alone cannot establish channel identity.
 SMALL PULSE SENSITIVITY  /  MODEL
 Lower FDS1010, 375 pF, 25 °C, 0.5 fC, 3 MΩ fitted return
 Peak across sample phases                   1.82 to 2.02 mV
-RMS at 0 / 10 / 600 nA leakage              2.02 / 2.40 / 10.32 mV
-Known arrival matched filter SNR at 10 nA   0.95 to 1.03
+Standalone model RMS at 0 / 10 / 600 nA              2.02 / 2.40 / 10.32 mV
+Standalone known time SNR at 10 nA   0.95 to 1.03
 Upper FDS100, illustrative 24 pF and 1 nA   2.06 to 2.41 mV; 0.86 mV RMS
+
+The joined model at 10 nA gives 2.55 mV RMS and 0.54 to 0.58 fC known
+time charge uncertainty at 32 kS/s. Nearly doubling shaper gain changes
+modeled first clipping from 230 to 118 fC with essentially the same SNR.
+Use individual detector landing injections. Common CAL bypasses the lower
+input coupling capacitor. Record zero and signed pulses during card writes.
 
 The model includes detector shot noise, resistor and first-stage noise,
 shaping and ADC decimation. Detector capacitance varies with reverse bias.

@@ -9,7 +9,7 @@
 		)
 	)
 	(paper "A1")
-	(title_block (title "ISS26A | Daughterboard") (rev "V6") (company "ISS26A") (comment 1 "Upper detector charge amplifiers"))
+	(title_block (title "ISS26A | Daughterboard") (rev "V6") (company "ISS26A") (comment 1 "Upper detector charge amplifiers") (comment 2 "20 Mohm / 2.2 pF feedback. Check dark headroom at the amplified output."))
 	(lib_symbols
 		(symbol "Device:Thermistor_NTC"
 			(pin_numbers

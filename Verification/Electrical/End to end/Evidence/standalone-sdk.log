@@ -1,0 +1,84 @@
+Using PICO_SDK_PATH from environment ('/Users/xploregamerz/.pico-sdk/sdk/2.3.1')
+PICO_SDK_PATH is /Users/xploregamerz/.pico-sdk/sdk/2.3.1
+Target board (PICO_BOARD) is 'pico2'.
+Using board configuration from /Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/boards/include/boards/pico2.h
+Auto-converting non-specific PICO_PLATFORM='rp2350' to 'rp2350-arm-s'
+Defaulting platform (PICO_PLATFORM) to 'rp2350-arm-s' based on PICO_BOARD setting.
+-- Defaulting build type to 'Release' since not specified.
+Detected GCC so defaulting PICO_COMPILER to `pico_arm_cortex_m33_gcc`
+Configuring toolchain based on PICO_COMPILER 'pico_arm_cortex_m33_gcc'
+Defaulting PICO_GCC_TRIPLE to 'arm-none-eabi'
+-- The C compiler identification is GNU 15.2.1
+-- The CXX compiler identification is GNU 15.2.1
+-- The ASM compiler identification is GNU
+-- Found assembler: /Users/xploregamerz/.pico-sdk/toolchain/15_2_Rel1/bin/arm-none-eabi-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /Users/xploregamerz/.pico-sdk/toolchain/15_2_Rel1/bin/arm-none-eabi-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /Users/xploregamerz/.pico-sdk/toolchain/15_2_Rel1/bin/arm-none-eabi-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+Build type is Release
+-- Found Python3: /Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14 (found version "3.14.10") found components: Interpreter
+-- Detected native TLS (__aeabi_read_tp)
+TinyUSB available at /Users/xploregamerz/.pico-sdk/sdk/2.3.1/lib/tinyusb/hw/bsp/rp2040; enabling build support for USB.
+BTstack available at /Users/xploregamerz/.pico-sdk/sdk/2.3.1/lib/btstack
+cyw43-driver available at /Users/xploregamerz/.pico-sdk/sdk/2.3.1/lib/cyw43-driver
+mbedtls available at /Users/xploregamerz/.pico-sdk/sdk/2.3.1/lib/mbedtls
+lwIP available at /Users/xploregamerz/.pico-sdk/sdk/2.3.1/lib/lwip
+C library type is newlib
+-- Configuring done (1.1s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    FETCHCONTENT_FULLY_DISCONNECTED
+
+
+-- Build files have been written to: /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/tmp/v6-sdk-3dpha6tt
+[1/42] Building ASM object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_panic/custom_panic_function.S.o
+[2/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_common/common.c.o
+[3/42] Building C object CMakeFiles/v6_capture.dir/frame.c.o
+[4/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2350/pico_platform/platform.c.o
+[5/42] Building C object CMakeFiles/v6_capture.dir/window_queue.c.o
+[6/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_sync/sync.c.o
+[7/42] Building ASM object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_irq/irq_handler_chain.S.o
+[8/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/hardware_claim/claim.c.o
+[9/42] Building C object CMakeFiles/v6_capture.dir/adc_setup.c.o
+[10/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+[11/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_dma/dma.c.o
+[12/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_sync/lock_core.c.o
+[13/42] Building CXX object CMakeFiles/v6_capture.dir/context.cpp.o
+[14/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_panic/panic.c.o
+[15/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_time/timeout_helper.c.o
+[16/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_sync/critical_section.c.o
+[17/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_sync/sem.c.o
+[18/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_util/fixed_bitset.c.o
+[19/42] Building CXX object CMakeFiles/v6_capture.dir/storage.cpp.o
+[20/42] Building C object CMakeFiles/v6_capture.dir/records.c.o
+[21/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_util/datetime.c.o
+[22/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_sync/mutex.c.o
+[23/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_vreg/vreg.c.o
+[24/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_pll/pll.c.o
+[25/42] Building C object CMakeFiles/v6_capture.dir/capture.c.o
+[26/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_ticks/ticks.c.o
+[27/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_irq/irq.c.o
+[28/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+[29/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_gpio/gpio.c.o
+[30/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_util/queue.c.o
+[31/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_timer/timer.c.o
+[32/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+[33/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_flash/flash.c.o
+[34/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_spi/spi.c.o
+[35/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_xosc/xosc.c.o
+[36/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_watchdog/watchdog.c.o
+[37/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_util/pheap.c.o
+[38/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_bootrom/bootrom.c.o
+[39/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_clocks/clocks.c.o
+[40/42] Building CXX object CMakeFiles/v6_capture.dir/acquisition.cpp.o
+[41/42] Building C object CMakeFiles/v6_capture.dir/Users/xploregamerz/.pico-sdk/sdk/2.3.1/src/common/pico_time/time.c.o
+[42/42] Linking CXX static library libv6_capture.a

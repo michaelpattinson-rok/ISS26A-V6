@@ -1,0 +1,1900 @@
+{
+  "inputs_sha256": {
+    "Motherboard/Analog.kicad_sym": "7e9455c81a0b12fd8749296c951fb95c8e9b013ee2cc9be2752d2427dbc23ee6",
+    "Motherboard/LowerSensors.kicad_sym": "e7f7c126ffc9268494f86e4826de1570f399bab248ed126594c13e254d871fd7",
+    "Motherboard/Motherboard.kicad_pro": "d4039afe1dc918cfbf60b7a67c769670588b0a80e35da99b6c0bd576db6bdf86",
+    "Motherboard/Motherboard.kicad_sch": "a32bf2eaaa7da2f234f84f4169ef39cb988a5adc201efad3a108f143c197a575",
+    "Motherboard/PowerParts.kicad_sym": "345af649b001aa142e5b9872d238142c7a5d35ae153201394b1a66a87a271865",
+    "Motherboard/sym-lib-table": "7608a1088ac0c53a83ad5565ff9a73e8d5f81e4cf8b2a6d9cd289b1bcebfb13e",
+    "Daughterboard/Daughterboard.kicad_pro": "eaaf4e30c19a20d4200841d83e4d7386dc9a89f36bef66d12a0d3d7a6b9d8adb",
+    "Daughterboard/Daughterboard.kicad_sch": "2edfab19a69a38b76df6bcd4fc63bb5df7cbb217121590481a862e90f0d8b974",
+    "Daughterboard/SensorLandings.kicad_sym": "37bb67315635b3305fa0a393580146e7097fa78ed292fada6d71052fe2cbffac",
+    "Daughterboard/sym-lib-table": "50f4dc2960fa50d6ede4afda145cb1a33b9950ac413315115cbff51b37839f78",
+    "midpoint_noise/25C-ch1.cir": "b6b78f77a1b316a87af307cef422eb2ca9fcc3eb0a272bea335b6f67d0d92604",
+    "midpoint_noise/55C-ch1.cir": "b622b56e2885871fb91b9c8b3bbb812021ae70a335dc9ec274f8136c9036e6dc",
+    "Verification/Electrical/Rear sensitivity/compare.py": "ab388b0b7751b2169b02e2a23efc5cb1883018ae6a82e946cd17132dc962eb99",
+    "Verification/Electrical/Rear sensitivity/loop_gain.py": "5476c54c2794ad1c1af0ad7e79a9821e0c6597a26b6ad1faa7b82818e7eb0250",
+    "Tools/check_receiver_spice.py": "77f4997490a0a8eaecae2a05473afbd22da6f31e0d5c4482a63706e0b8ccc289",
+    "Tools/Electrical/regression/models.json": "411db3695e153780079ac5df14ce5e8bfddcee0eb6c3cb49d887e5213fac97cf"
+  },
+  "model_sha256": {
+    "OPA365": "cc95b072dc92d3730f2d8c292a6657273d5007ceaaa62f7f504d2256ac722fc8",
+    "OPAx320": "a3ecb23eb81d73b9d03cc4d44ef0e06ffdaadc995301bad1cb4882ba8a0f3b8c",
+    "analog.cm": "c56a544ca77e070dc54029d3b11bf6783ba9fab23e104a97053c47a83b371832",
+    "xtradev.cm": "22d2b2f6acc5a298e4abe07bac6d96469840bab38026ee46c954e535b0ce5766"
+  },
+  "solver_sha256": "250054ecb62f93c869e976d428f84acc34dd4daabfe42b875c702f3077ef6be3",
+  "kicad_cli_sha256": "91c839356ea59f531a61bcfeb21cec23afa3361cb6471ed42cebb2d85aa24c4d",
+  "kicad_version": "10.0.8",
+  "numpy_version": "2.4.2",
+  "samples_per_second": 32000,
+  "OSR": 128,
+  "injected_fC": 0.5,
+  "known_time_window": "32 pre + 32 post, one free DC offset, signed template at each of 128 phases",
+  "output_noise": "joined analog .noise 1 Hz to 20 MHz through sinc3, plus flat PSD for typical shorted ADC RMS",
+  "method_check_max_relative_error": 1.9044364750552948e-13,
+  "resistor_noise_control": {
+    "divider_full_V_per_sqrtHz": 1.5715731409730824e-07,
+    "one_muted_V_per_sqrtHz": 1.1112700251127085e-07,
+    "analytic_full_V_per_sqrtHz": 1.571573414161744e-07
+  },
+  "quiet_return_bound": [
+    {
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "R602_noise_mV_RMS": 1.706551141989029,
+      "R602_fraction_output_variance": 0.4493384944135843
+    },
+    {
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "R602_noise_mV_RMS": 1.732520852613295,
+      "R602_fraction_output_variance": 0.028864411027979934
+    },
+    {
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 0,
+      "R602_noise_mV_RMS": 1.7065523962670701,
+      "R602_fraction_output_variance": 0.6089760397370881
+    },
+    {
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 100,
+      "R602_noise_mV_RMS": 1.706550109233661,
+      "R602_fraction_output_variance": 0.13376111985580308
+    },
+    {
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 600,
+      "R602_noise_mV_RMS": 1.7065499975702623,
+      "R602_fraction_output_variance": 0.027288441285684188
+    }
+  ],
+  "cases": [
+    {
+      "candidate": "fitted",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.346645124932,
+          3772.4975398082047
+        ],
+        "shaper": [
+          230.09142010366787,
+          230.08196910500274
+        ],
+        "ADC_input": [
+          263.4387397496537,
+          263.4385532544669
+        ]
+      },
+      "peak_phase_mV": [
+        1.814571437985079,
+        2.0162256220704866
+      ],
+      "total_rms_mV": 2.5458481427485027,
+      "known_time_SNR": [
+        0.8612082081802972,
+        0.932340307109714
+      ],
+      "sigma_charge_fC": [
+        0.5362848695773077,
+        0.580579696350645
+      ],
+      "peak_codes": [
+        12684.773734377615,
+        14094.438652587885
+      ],
+      "VMID_100uA_2us_equivalent_fC": [
+        -44.099439813505604,
+        -31.072324953207172
+      ],
+      "ideal_isolation_RC_settle_1pct_us": 151.970616137607,
+      "doubled_baseband_grid_max_SNR_fraction_delta": 2.2114582942656114e-08
+    },
+    {
+      "candidate": "fitted",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.5714230572034,
+          4017.7321267847337
+        ],
+        "shaper": [
+          237.1348739761359,
+          237.12513366779933
+        ],
+        "ADC_input": [
+          271.5055472463547,
+          271.50535504046354
+        ]
+      },
+      "peak_phase_mV": [
+        1.755593695996655,
+        1.9542086496677336
+      ],
+      "total_rms_mV": 10.1975799840171,
+      "known_time_SNR": [
+        0.23455428410442333,
+        0.2665333368071795
+      ],
+      "sigma_charge_fC": [
+        1.8759379445345679,
+        2.131702696921965
+      ],
+      "peak_codes": [
+        12272.48943582259,
+        13660.908593559956
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 0,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 5.0,
+      "status": "simulated",
+      "reverse_bias_V": 5.0,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.5393588646607,
+          3772.6902612565245
+        ],
+        "shaper": [
+          230.094784023366,
+          230.08533288652797
+        ],
+        "ADC_input": [
+          263.44286416965485,
+          263.44267767154827
+        ]
+      },
+      "peak_phase_mV": [
+        1.8145511234973861,
+        2.0162025066623257
+      ],
+      "total_rms_mV": 2.186852664512964,
+      "known_time_SNR": [
+        0.9748250976815336,
+        1.0436999781089253
+      ],
+      "sigma_charge_fC": [
+        0.47906487543091403,
+        0.5129125226557774
+      ],
+      "peak_codes": [
+        12684.631725815969,
+        14094.277064173033
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 100,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.699,
+      "status": "simulated",
+      "reverse_bias_V": 4.699000000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.2648515845763,
+          3772.4157429960896
+        ],
+        "shaper": [
+          230.09310948374136,
+          230.083658415685
+        ],
+        "ADC_input": [
+          263.4405921801629,
+          263.4404056836647
+        ]
+      },
+      "peak_phase_mV": [
+        1.8145613844870696,
+        2.0162140458114663
+      ],
+      "total_rms_mV": 4.666100590047206,
+      "known_time_SNR": [
+        0.5210421136912681,
+        0.5876554930799361
+      ],
+      "sigma_charge_fC": [
+        0.8508386391140008,
+        0.9596153302423149
+      ],
+      "peak_codes": [
+        12684.703455332758,
+        14094.357728672028
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.9107040666468,
+          3773.0616213123994
+        ],
+        "shaper": [
+          230.08736969332952,
+          230.07791886103487
+        ],
+        "ADC_input": [
+          263.43425869707744,
+          263.4340722050629
+        ]
+      },
+      "peak_phase_mV": [
+        1.8146022779484492,
+        2.016260927568016
+      ],
+      "total_rms_mV": 10.330697664293014,
+      "known_time_SNR": [
+        0.2508043606566787,
+        0.29193741689508784
+      ],
+      "sigma_charge_fC": [
+        1.7126958418614857,
+        1.9935857522207934
+      ],
+      "peak_codes": [
+        12684.989321347155,
+        14094.685455903735
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "temperature_C": 25,
+      "detector_pF": 750,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.663892808349,
+          4017.824600234689
+        ],
+        "shaper": [
+          237.13413590011712,
+          237.124395622097
+        ],
+        "ADC_input": [
+          271.5048226204415,
+          271.5046304150633
+        ]
+      },
+      "peak_phase_mV": [
+        1.7555941972218818,
+        1.9542088204234087
+      ],
+      "total_rms_mV": 3.1407346505525755,
+      "known_time_SNR": [
+        0.638298647987842,
+        0.6691415286908897
+      ],
+      "sigma_charge_fC": [
+        0.7472260778346866,
+        0.783332381442744
+      ],
+      "peak_codes": [
+        12272.49293964088,
+        13660.909787228642
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.648966166226,
+          4017.8096729954973
+        ],
+        "shaper": [
+          237.13421497956676,
+          237.12447469829849
+        ],
+        "ADC_input": [
+          271.5049023624415,
+          271.5047101570068
+        ]
+      },
+      "peak_phase_mV": [
+        1.7555941583127315,
+        1.9542086138087935
+      ],
+      "total_rms_mV": 3.192132543115322,
+      "known_time_SNR": [
+        0.6279240243523966,
+        0.6590828705604559
+      ],
+      "sigma_charge_fC": [
+        0.7586299422025964,
+        0.7962746775227627
+      ],
+      "peak_codes": [
+        12272.492667646206,
+        13660.908342887797
+      ]
+    },
+    {
+      "candidate": "return_1M",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9899,
+      "status": "simulated",
+      "reverse_bias_V": 4.989900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3775.948675423737,
+          3776.099714189002
+        ],
+        "shaper": [
+          230.55242276781277,
+          230.54295283347605
+        ],
+        "ADC_input": [
+          263.967919780099,
+          263.9677329102918
+        ]
+      },
+      "peak_phase_mV": [
+        1.8075840424288272,
+        2.010953904649797
+      ],
+      "total_rms_mV": 3.504585011681458,
+      "known_time_SNR": [
+        0.6628981467347709,
+        0.7342476507326543
+      ],
+      "sigma_charge_fC": [
+        0.6809691518945754,
+        0.754263686605316
+      ],
+      "peak_codes": [
+        12635.928299159,
+        14057.586676813771
+      ]
+    },
+    {
+      "candidate": "return_1M",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.394,
+      "status": "simulated",
+      "reverse_bias_V": 4.394,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4021.6719441265795,
+          4021.8328118758413
+        ],
+        "shaper": [
+          237.59338843020225,
+          237.58362928839728
+        ],
+        "ADC_input": [
+          272.03218404980527,
+          272.0319914710941
+        ]
+      },
+      "peak_phase_mV": [
+        1.7517661343171669,
+        1.9492621555040497
+      ],
+      "total_rms_mV": 10.46565554099784,
+      "known_time_SNR": [
+        0.22872366523874743,
+        0.26028628312107016
+      ],
+      "sigma_charge_fC": [
+        1.920961773338739,
+        2.186044017255878
+      ],
+      "peak_codes": [
+        12245.732840385052,
+        13626.330093132097
+      ]
+    },
+    {
+      "candidate": "return_4M7",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9529,
+      "status": "simulated",
+      "reverse_bias_V": 4.952900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3771.604827788551,
+          3771.75569279897
+        ],
+        "shaper": [
+          230.00416953937903,
+          229.9947221245284
+        ],
+        "ADC_input": [
+          263.3385853796097,
+          263.3383989553248
+        ]
+      },
+      "peak_phase_mV": [
+        1.8158710079579583,
+        2.017216311085579
+      ],
+      "total_rms_mV": 2.3299124677867304,
+      "known_time_SNR": [
+        0.9256432216645369,
+        0.9956258510672985
+      ],
+      "sigma_charge_fC": [
+        0.502196683085324,
+        0.5401649234797782
+      ],
+      "peak_codes": [
+        12693.858386936827,
+        14101.36407075248
+      ]
+    },
+    {
+      "candidate": "return_4M7",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 2.174,
+      "status": "simulated",
+      "reverse_bias_V": 2.1739999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4016.9260239858713,
+          4017.0867018972986
+        ],
+        "shaper": [
+          237.05158417357217,
+          237.04184728636193
+        ],
+        "ADC_input": [
+          271.4103688250305,
+          271.4101766865186
+        ]
+      },
+      "peak_phase_mV": [
+        1.7567791026927397,
+        1.9551035427536108
+      ],
+      "total_rms_mV": 10.14730166997407,
+      "known_time_SNR": [
+        0.23565734898395696,
+        0.2677130234186945
+      ],
+      "sigma_charge_fC": [
+        1.8676715596985214,
+        2.121724623296339
+      ],
+      "peak_codes": [
+        12280.776029234283,
+        13667.164349642735
+      ]
+    },
+    {
+      "candidate": "return_10M",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.8999,
+      "status": "simulated",
+      "reverse_bias_V": 4.8999000000000015,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3771.458056141953,
+          3771.608915281474
+        ],
+        "shaper": [
+          229.93195816883951,
+          229.9225137200689
+        ],
+        "ADC_input": [
+          263.2559220006135,
+          263.2557356348482
+        ]
+      },
+      "peak_phase_mV": [
+        1.8170117975269895,
+        2.0180602462499504
+      ],
+      "total_rms_mV": 2.1080556231071386,
+      "known_time_SNR": [
+        1.0055571345968677,
+        1.0736687875581428
+      ],
+      "sigma_charge_fC": [
+        0.4656929639699741,
+        0.4972367882412293
+      ],
+      "peak_codes": [
+        12701.833084024403,
+        14107.263605145254
+      ]
+    },
+    {
+      "candidate": "return_10M",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": -1.0060000000000002,
+      "status": "outside reverse-bias model"
+    },
+    {
+      "candidate": "ideal_quiet_return",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.346645124932,
+          3772.4975398082047
+        ],
+        "shaper": [
+          230.09142010366787,
+          230.08196910500274
+        ],
+        "ADC_input": [
+          263.4387397496537,
+          263.4385532544669
+        ]
+      },
+      "peak_phase_mV": [
+        1.814571437985079,
+        2.0162256220704866
+      ],
+      "total_rms_mV": 1.8891865883792267,
+      "known_time_SNR": [
+        1.1042572613156574,
+        1.1696211643765504
+      ],
+      "sigma_charge_fC": [
+        0.4274888444469263,
+        0.45279303792331826
+      ],
+      "peak_codes": [
+        12684.773734377615,
+        14094.438652587885
+      ]
+    },
+    {
+      "candidate": "ideal_quiet_return",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.5714230572034,
+          4017.7321267847337
+        ],
+        "shaper": [
+          237.1348739761359,
+          237.12513366779933
+        ],
+        "ADC_input": [
+          271.5055472463547,
+          271.50535504046354
+        ]
+      },
+      "peak_phase_mV": [
+        1.755593695996655,
+        1.9542086496677336
+      ],
+      "total_rms_mV": 10.049328784833657,
+      "known_time_SNR": [
+        0.2376232355423715,
+        0.26981385142967435
+      ],
+      "sigma_charge_fC": [
+        1.8531294718585734,
+        2.1041713318091873
+      ],
+      "peak_codes": [
+        12272.48943582259,
+        13660.908593559956
+      ]
+    },
+    {
+      "candidate": "ideal_quiet_return",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 0,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 5.0,
+      "status": "simulated",
+      "reverse_bias_V": 5.0,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.5393588646607,
+          3772.6902612565245
+        ],
+        "shaper": [
+          230.094784023366,
+          230.08533288652797
+        ],
+        "ADC_input": [
+          263.44286416965485,
+          263.44267767154827
+        ]
+      },
+      "peak_phase_mV": [
+        1.8145511234973861,
+        2.0162025066623257
+      ],
+      "total_rms_mV": 1.367480711045889,
+      "known_time_SNR": [
+        1.5859727082613941,
+        1.6370464240714089
+      ],
+      "sigma_charge_fC": [
+        0.3054281128793387,
+        0.3152639370119551
+      ],
+      "peak_codes": [
+        12684.631725815969,
+        14094.277064173033
+      ]
+    },
+    {
+      "candidate": "ideal_quiet_return",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 100,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.699,
+      "status": "simulated",
+      "reverse_bias_V": 4.699000000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.2648515845763,
+          3772.4157429960896
+        ],
+        "shaper": [
+          230.09310948374136,
+          230.083658415685
+        ],
+        "ADC_input": [
+          263.4405921801629,
+          263.4404056836647
+        ]
+      },
+      "peak_phase_mV": [
+        1.8145613844870696,
+        2.0162140458114663
+      ],
+      "total_rms_mV": 4.342831039899372,
+      "known_time_SNR": [
+        0.5543391698260571,
+        0.6225262739787255
+      ],
+      "sigma_charge_fC": [
+        0.8031789514752067,
+        0.9019748688458946
+      ],
+      "peak_codes": [
+        12684.703455332758,
+        14094.357728672028
+      ]
+    },
+    {
+      "candidate": "ideal_quiet_return",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.9107040666468,
+          3773.0616213123994
+        ],
+        "shaper": [
+          230.08736969332952,
+          230.07791886103487
+        ],
+        "ADC_input": [
+          263.43425869707744,
+          263.4340722050629
+        ]
+      },
+      "peak_phase_mV": [
+        1.8146022779484492,
+        2.016260927568016
+      ],
+      "total_rms_mV": 10.188768391558524,
+      "known_time_SNR": [
+        0.25415625539571385,
+        0.29574688429810186
+      ],
+      "sigma_charge_fC": [
+        1.6906348859317772,
+        1.9672936997813202
+      ],
+      "peak_codes": [
+        12684.989321347155,
+        14094.685455903735
+      ]
+    },
+    {
+      "candidate": "mid_R100",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.288697326456,
+          3772.439589691804
+        ],
+        "shaper": [
+          230.0920976268462,
+          230.08264660035184
+        ],
+        "ADC_input": [
+          263.43947968098786,
+          263.4392931852773
+        ]
+      },
+      "peak_phase_mV": [
+        1.8145671307293159,
+        2.016220776330423
+      ],
+      "total_rms_mV": 2.4404256582281545,
+      "known_time_SNR": [
+        0.9213650520204419,
+        0.9981231108348747
+      ],
+      "sigma_charge_fC": [
+        0.500940209251119,
+        0.542673068512378
+      ],
+      "peak_codes": [
+        12684.743624477487,
+        14094.404778409666
+      ],
+      "VMID_100uA_2us_equivalent_fC": [
+        -63.40607567591285,
+        -52.993283246202665
+      ],
+      "ideal_isolation_RC_settle_1pct_us": 460.5170185988091
+    },
+    {
+      "candidate": "mid_R100",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.5713908142106,
+          4017.7320945404513
+        ],
+        "shaper": [
+          237.1348245864679,
+          237.12508428016
+        ],
+        "ADC_input": [
+          271.5054967230955,
+          271.5053045172401
+        ]
+      },
+      "peak_phase_mV": [
+        1.7555935091592174,
+        1.954208565369815
+      ],
+      "total_rms_mV": 10.102789215869572,
+      "known_time_SNR": [
+        0.24022949269879207,
+        0.27357150266250096
+      ],
+      "sigma_charge_fC": [
+        1.82767574522131,
+        2.0813431123001913
+      ],
+      "peak_codes": [
+        12272.488129734236,
+        13660.908004274796
+      ]
+    },
+    {
+      "candidate": "mid_C4u7",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.309056968359,
+          3772.4599501480975
+        ],
+        "shaper": [
+          230.09177369556343,
+          230.0823226823745
+        ],
+        "ADC_input": [
+          263.43912406836535,
+          263.43893757290647
+        ]
+      },
+      "peak_phase_mV": [
+        1.8145690148701614,
+        2.0162230274363204
+      ],
+      "total_rms_mV": 2.418930867721982,
+      "known_time_SNR": [
+        0.931328539547337,
+        1.0082955893395709
+      ],
+      "sigma_charge_fC": [
+        0.49588633064188825,
+        0.5368674734729165
+      ],
+      "peak_codes": [
+        12684.75679557663,
+        14094.420514780448
+      ],
+      "VMID_100uA_2us_equivalent_fC": [
+        -14.467722555076087,
+        -12.860787297797305
+      ],
+      "ideal_isolation_RC_settle_1pct_us": 714.261895846753
+    },
+    {
+      "candidate": "mid_C4u7",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.583942469205,
+          4017.744646697515
+        ],
+        "shaper": [
+          237.1350708769706,
+          237.12533056054633
+        ],
+        "ADC_input": [
+          271.5059124845162,
+          271.5057202783665
+        ]
+      },
+      "peak_phase_mV": [
+        1.7555935986521543,
+        1.9542087558313057
+      ],
+      "total_rms_mV": 10.083816948721337,
+      "known_time_SNR": [
+        0.24094224467155625,
+        0.2743785854763203
+      ],
+      "sigma_charge_fC": [
+        1.822299648975891,
+        2.0751861122634674
+      ],
+      "peak_codes": [
+        12272.48875533521,
+        13660.909335697115
+      ]
+    },
+    {
+      "candidate": "mute_U5A_voltage",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.346645124932,
+          3772.4975398082047
+        ],
+        "shaper": [
+          230.09142010366787,
+          230.08196910500274
+        ],
+        "ADC_input": [
+          263.4387397496537,
+          263.4385532544669
+        ]
+      },
+      "peak_phase_mV": [
+        1.814571437985079,
+        2.0162256220704866
+      ],
+      "total_rms_mV": 2.3987523971677907,
+      "known_time_SNR": [
+        0.9390906846919406,
+        1.0160054262309448
+      ],
+      "sigma_charge_fC": [
+        0.49212335593013523,
+        0.5324299432956467
+      ],
+      "peak_codes": [
+        12684.773734377615,
+        14094.438652587885
+      ]
+    },
+    {
+      "candidate": "mute_U5A_voltage",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.5714230572034,
+          4017.7321267847337
+        ],
+        "shaper": [
+          237.1348739761359,
+          237.12513366779933
+        ],
+        "ADC_input": [
+          271.5055472463547,
+          271.50535504046354
+        ]
+      },
+      "peak_phase_mV": [
+        1.755593695996655,
+        1.9542086496677336
+      ],
+      "total_rms_mV": 10.066477215698054,
+      "known_time_SNR": [
+        0.24141787408421025,
+        0.2748922942246282
+      ],
+      "sigma_charge_fC": [
+        1.8188942014919671,
+        2.0710976844473095
+      ],
+      "peak_codes": [
+        12272.48943582259,
+        13660.908593559956
+      ]
+    },
+    {
+      "candidate": "shaper_R1k60",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004658594,
+      "shaper_DC_V": 1.5799667630925365,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.4052502294735,
+          3772.556147232808
+        ],
+        "shaper": [
+          118.18695999072678,
+          118.18198772943397
+        ],
+        "ADC_input": [
+          135.3144430626169,
+          135.31422941935304
+        ]
+      },
+      "peak_phase_mV": [
+        3.535475518870522,
+        3.929845575484985
+      ],
+      "total_rms_mV": 4.967642659604439,
+      "known_time_SNR": [
+        0.8613240820305799,
+        0.9325185214145656
+      ],
+      "sigma_charge_fC": [
+        0.5361823797789398,
+        0.58050159101699
+      ],
+      "peak_codes": [
+        24714.76518450118,
+        27471.61169439829
+      ]
+    },
+    {
+      "candidate": "shaper_R1k60",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004658594,
+      "shaper_DC_V": 1.5799667630925365,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4018.1591507702756,
+          4018.3198779813133
+        ],
+        "shaper": [
+          121.80532697020931,
+          121.80020248005744
+        ],
+        "ADC_input": [
+          139.45869513624325,
+          139.45847494976402
+        ]
+      },
+      "peak_phase_mV": [
+        3.4287415482425296,
+        3.8089495468506542
+      ],
+      "total_rms_mV": 19.90561304072171,
+      "known_time_SNR": [
+        0.23456981876560556,
+        0.2665338198424354
+      ],
+      "sigma_charge_fC": [
+        1.8759345448002842,
+        2.131561522412336
+      ],
+      "peak_codes": [
+        23968.640651266393,
+        26626.48720025648
+      ]
+    },
+    {
+      "candidate": "feedback_C1p5",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          2657.9039260923937,
+          2658.0102428254054
+        ],
+        "shaper": [
+          182.96042181908174,
+          182.952906724857
+        ],
+        "ADC_input": [
+          209.57904698885923,
+          209.57889862236024
+        ]
+      },
+      "peak_phase_mV": [
+        2.092967105917025,
+        2.4036278162211056
+      ],
+      "total_rms_mV": 2.878517855753872,
+      "known_time_SNR": [
+        0.8608441085278096,
+        0.9334038959927657
+      ],
+      "sigma_charge_fC": [
+        0.5356737872496251,
+        0.5808252563348378
+      ],
+      "peak_codes": [
+        14630.900507027003,
+        16802.57627347908
+      ]
+    },
+    {
+      "candidate": "feedback_C1p5",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 1,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          2876.2731165070213,
+          2876.3881680549703
+        ],
+        "shaper": [
+          187.45104047562094,
+          187.4433409293601
+        ],
+        "ADC_input": [
+          214.73086823657573,
+          214.7307162229675
+        ]
+      },
+      "peak_phase_mV": [
+        2.0332136047719245,
+        2.338413754919944
+      ],
+      "total_rms_mV": 11.330735769929762,
+      "known_time_SNR": [
+        0.23434047496399302,
+        0.2667841477547328
+      ],
+      "sigma_charge_fC": [
+        1.8741743248540894,
+        2.133647634181958
+      ],
+      "peak_codes": [
+        14213.193258915506,
+        16346.696943192901
+      ]
+    },
+    {
+      "candidate": "PGA2",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leak_nA": 10,
+      "PGA": 2,
+      "constant_current_reverse_bias_V": 4.9699,
+      "status": "simulated",
+      "reverse_bias_V": 4.969900000000001,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          3772.346645124932,
+          3772.4975398082047
+        ],
+        "shaper": [
+          230.09142010366787,
+          230.08196910500274
+        ],
+        "ADC_input": [
+          131.71941649862356,
+          131.71923000343676
+        ]
+      },
+      "peak_phase_mV": [
+        1.814571437985079,
+        2.0162256220704866
+      ],
+      "total_rms_mV": 2.545804689569881,
+      "known_time_SNR": [
+        0.8612575232018761,
+        0.9324646030330616
+      ],
+      "sigma_charge_fC": [
+        0.5362133837291322,
+        0.580546452751045
+      ],
+      "peak_codes": [
+        25369.54746875523,
+        28188.87730517577
+      ]
+    },
+    {
+      "candidate": "PGA2",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leak_nA": 600,
+      "PGA": 2,
+      "constant_current_reverse_bias_V": 3.194,
+      "status": "simulated",
+      "reverse_bias_V": 3.1939999999999995,
+      "first_stage_DC_V": 1.5799684004608012,
+      "shaper_DC_V": 1.5799675501055883,
+      "limit_positive_negative_fC": {
+        "CSA": [
+          4017.5714230572034,
+          4017.7321267847337
+        ],
+        "shaper": [
+          237.1348739761359,
+          237.12513366779933
+        ],
+        "ADC_input": [
+          135.75282167465016,
+          135.75262946875895
+        ]
+      },
+      "peak_phase_mV": [
+        1.755593695996655,
+        1.9542086496677336
+      ],
+      "total_rms_mV": 10.197569135922846,
+      "known_time_SNR": [
+        0.23455657964252377,
+        0.2665403313246627
+      ],
+      "sigma_charge_fC": [
+        1.8758887164095586,
+        2.1316818345578947
+      ],
+      "peak_codes": [
+        24544.97887164518,
+        27321.817187119912
+      ]
+    }
+  ],
+  "loaded_loop_checks": [
+    {
+      "candidate": "fitted",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712512,
+        "amplifier_output": 1.5799490312274216,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 304584.08677210304,
+          "phase_margin_deg": 89.25899293147188,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U1B shaper",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.579984200151029,
+        "amplifier_output": 1.581295300254686,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 18902349.51904768,
+          "phase_margin_deg": 77.17473428857114,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U5A midpoint",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800252792355856,
+        "amplifier_output": 1.5800252792355856,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 5523183.4619945185,
+          "phase_margin_deg": 84.69278930999181,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U11 CSA",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712285,
+        "amplifier_output": 1.5799490455373013,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 146233.08929616574,
+          "phase_margin_deg": 88.58959530076648,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U1B shaper",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001510291,
+        "amplifier_output": 1.5827496211182568,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 18902347.74291466,
+          "phase_margin_deg": 77.17471807579832,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U5A midpoint",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800702792281434,
+        "amplifier_output": 1.5800702792281434,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 5523183.461995476,
+          "phase_margin_deg": 84.69278930998453,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "feedback_C1p5",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712512,
+        "amplifier_output": 1.5799490312274216,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 208116.94620847935,
+          "phase_margin_deg": 88.53436557812931,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "feedback_C1p5",
+      "loop": "U11 CSA",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712285,
+        "amplifier_output": 1.5799490455373013,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 99911.4983992301,
+          "phase_margin_deg": 87.0116953060108,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "shaper_R1k60",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712512,
+        "amplifier_output": 1.5799490314802116,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 299773.8400621406,
+          "phase_margin_deg": 89.25695322177442,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "shaper_R1k60",
+      "loop": "U1B shaper",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.579984200151029,
+        "amplifier_output": 1.5825237126295864,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 18439424.48606985,
+          "phase_margin_deg": 77.98033873480877,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "shaper_R1k60",
+      "loop": "U11 CSA",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712285,
+        "amplifier_output": 1.5799490455176044,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 143798.3469367173,
+          "phase_margin_deg": 88.58154208148655,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "shaper_R1k60",
+      "loop": "U1B shaper",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001510291,
+        "amplifier_output": 1.5853243295074153,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 18439417.88524163,
+          "phase_margin_deg": 77.980276902873,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "mid_R100",
+      "loop": "U5A midpoint",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800252792355856,
+        "amplifier_output": 1.5800252792355856,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 10932793.428961305,
+          "phase_margin_deg": 80.57513247052111,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "mid_R100",
+      "loop": "U5A midpoint",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800702792281434,
+        "amplifier_output": 1.5800702792281434,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 10932793.42896108,
+          "phase_margin_deg": 80.57513247051813,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "mid_C4u7",
+      "loop": "U5A midpoint",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800252792355856,
+        "amplifier_output": 1.5800252792355856,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 5523156.308948193,
+          "phase_margin_deg": 84.72198556737226,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "mid_C4u7",
+      "loop": "U5A midpoint",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800702792281434,
+        "amplifier_output": 1.5800702792281434,
+        "anode": 1.8000000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 5523156.308948803,
+          "phase_margin_deg": 84.72198556738162,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "return_1M",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712512,
+        "amplifier_output": 1.5799490312274216,
+        "anode": 0.01,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 304583.8188993531,
+          "phase_margin_deg": 89.30883053862514,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "return_1M",
+      "loop": "U11 CSA",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712285,
+        "amplifier_output": 1.5799490455373013,
+        "anode": 0.6000000000000001,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 146232.95215949355,
+          "phase_margin_deg": 88.63936529254494,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "return_4M7",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712512,
+        "amplifier_output": 1.5799490312274216,
+        "anode": 0.047,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 304584.10871405416,
+          "phase_margin_deg": 89.2499797022003,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "return_4M7",
+      "loop": "U11 CSA",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712285,
+        "amplifier_output": 1.5799490455373013,
+        "anode": 2.8200000000000003,
+        "cathode": 4.994
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 146233.10049255347,
+          "phase_margin_deg": 88.58059422396741,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "return_10M",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "target amplifier",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5799842001712512,
+        "amplifier_output": 1.5799490312274216,
+        "anode": 0.1,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 304584.1218890987,
+          "phase_margin_deg": 89.24154966892863,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U11 CSA",
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "extra_landing_pF": 0,
+      "leak_nA": 10,
+      "macro_scope": "four amplifiers",
+      "operating_point_V": {
+        "supply": 3.16,
+        "midpoint": 1.5800252792335907,
+        "amplifier_output": 1.5799901137703491,
+        "anode": 0.030000000000000002,
+        "cathode": 4.999900000000001
+      },
+      "status": "simulated",
+      "crossings": [
+        {
+          "frequency_Hz": 304580.9028314918,
+          "phase_margin_deg": 89.2594632753534,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "candidate": "fitted",
+      "loop": "U11 CSA",
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "extra_landing_pF": 15,
+      "leak_nA": 600,
+      "macro_scope": "four amplifiers",
+      "operating_point_V": {
+        "supply": 3.15999999999684,
+        "midpoint": 0.0026536856566836287,
+        "amplifier_output": 0.006930990748771209,
+        "anode": 0.012762439513247232,
+        "cathode": 0.005385078344898331
+      },
+      "status": "rejected operating point"
+    }
+  ],
+  "signals_sha256": "94ce1f2d025e676d6a60c87a398049ae995d5c3108c97602bf8dbfc81bfa3e6f"
+}

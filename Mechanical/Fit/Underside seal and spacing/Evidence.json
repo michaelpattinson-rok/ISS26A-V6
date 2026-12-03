@@ -1,0 +1,5996 @@
+{
+  "comparison_archive": "Rev 3/V6 Rev 3 Mechanical.f3d",
+  "comparison_archive_sha256": "7592cdb5627a33a07989098c272df846828b41451c015693dfeaa148503761f7",
+  "trial_artifact_sha256": {
+    "Print/1 Flange fork 17.30.3mf": "3b04b74fd59958b26dda53b7c8c809ea41aa3f4b053b05062e8d12394c9d138f",
+    "Print/1 Overlap cap.3mf": "c6b36f795c8d82ef99f18719b9ccc708b6a8fbc2214b7a68cb10a8972b16df49",
+    "Print/1 Overlap frame 17.30.3mf": "a65f34c96ec600d4ea69ace68c2f9549d41f6e8d31be8915483efe6b33627bc8",
+    "Print/1 Overlap frame 18.30.3mf": "0b9519bd4ad0ad58ca619bc58477976c935f2f9c21f12e038c354726a577df77",
+    "Print/2 Overlap cap.3mf": "2b37724fb4dba1b2f39e852d7c38e4dec511872272940d0dea724ff0436caab7",
+    "Print/2 Overlap frame 18.30.3mf": "5fad03763d0af6e098e43cefdf14f7e52dfe82ba296860cc58db9514ed04f98d",
+    "Print/3 Overlap cap.3mf": "f17218baffaf752d9fb0269e40c6fc4a9e97687c375be61db98ec46fad194b80",
+    "Print/3 Overlap frame 18.30.3mf": "604708435bf11de25553a8719a08a1e098b06e6ee51955d9b32715d92088f5ae",
+    "Print/4 Overlap cap.3mf": "79f1cfe4ff7787f4ebe51e4c2a3f3f6283f2adcc86b5b19090455fd5a210004c",
+    "Print/4 Overlap frame 18.30.3mf": "21d10ca541d7546296e1b24363ff9ca15dcc074d51228d6893d1111464643ee5",
+    "Print/Four station seals H2D PETG.3mf": "53ad788b3844361f1dbafced3c66d073b2bbf5fe06b064b23be7981cc940a148",
+    "Print/Station 1 spacing H2D PETG.3mf": "e719eb5924511da0271225f2daabffe350e1f355d6b2fb5c876f34e51e071356",
+    "Rev 3 underside seal and station 1 spacing trial.f3d": "a3e1e33300f0a7bbb290e0e14dae2973802161dcd2471dc04759e3b578959af1",
+    "Station 1 fit views.svg": "203569069f3ed9b38d71fec3440cf0f6f85f96d6627972186caabd90cd8aac53",
+    "H2D slice sections.svg": "2b2cc8f452e271ef5ad8c7a1401024cb70b0acfa19f380a27436892afa710b1c"
+  },
+  "fusion": {
+    "print_bounds_mm": {
+      "1 Sensor frame": [
+        [
+          51.45,
+          -19.175,
+          2.45
+        ],
+        [
+          74.86,
+          -1.82,
+          34.03
+        ]
+      ],
+      "1 Flange fork": [
+        [
+          55.35,
+          -15.4,
+          25.3
+        ],
+        [
+          65.75,
+          -5.7,
+          27.73
+        ]
+      ],
+      "1 Lower wire cap": [
+        [
+          72.61,
+          -14.37,
+          2.45
+        ],
+        [
+          74.61,
+          -6.73,
+          8.02
+        ]
+      ],
+      "2 Sensor frame": [
+        [
+          51.45,
+          1.82,
+          2.45
+        ],
+        [
+          74.86,
+          19.175,
+          34.03
+        ]
+      ],
+      "2 Lower wire cap": [
+        [
+          72.61,
+          6.73,
+          2.45
+        ],
+        [
+          74.61,
+          14.37,
+          8.02
+        ]
+      ],
+      "3 Sensor frame": [
+        [
+          75.14,
+          -19.175,
+          2.45
+        ],
+        [
+          98.55,
+          -1.82,
+          34.03
+        ]
+      ],
+      "3 Lower wire cap": [
+        [
+          75.39,
+          -14.37,
+          2.45
+        ],
+        [
+          77.39,
+          -6.73,
+          8.02
+        ]
+      ],
+      "4 Sensor frame": [
+        [
+          75.14,
+          1.82,
+          2.45
+        ],
+        [
+          98.55,
+          19.175,
+          34.03
+        ]
+      ],
+      "4 Lower wire cap": [
+        [
+          75.39,
+          6.73,
+          2.45
+        ],
+        [
+          77.39,
+          14.37,
+          8.02
+        ]
+      ]
+    },
+    "interference_limit_mm3": 0.0005,
+    "reopened_printed_components": 29,
+    "retained_instrument_bodies_compared": 168,
+    "max_retained_bounds_delta_mm": 0.0,
+    "max_retained_volume_delta_mm3": 4.999999873689376e-06,
+    "registered_host_solids": 98,
+    "board_solids_screened": 1152,
+    "bores_verified": [
+      [
+        "Daughterboard",
+        "D11.1",
+        [
+          58.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D11.2",
+        [
+          60.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D11.3",
+        [
+          62.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D11.1",
+        [
+          73.2,
+          -11.82
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D11.2",
+        [
+          73.2,
+          -9.28
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D21.1",
+        [
+          67.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D21.2",
+        [
+          69.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D21.3",
+        [
+          71.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D12.1",
+        [
+          73.2,
+          9.28
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D12.2",
+        [
+          73.2,
+          11.82
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D31.1",
+        [
+          78.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D31.2",
+        [
+          80.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D31.3",
+        [
+          82.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D13.1",
+        [
+          76.8,
+          -9.28
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D13.2",
+        [
+          76.8,
+          -11.82
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D41.1",
+        [
+          87.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D41.2",
+        [
+          89.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Daughterboard",
+        "D41.3",
+        [
+          91.5,
+          32.1
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D14.1",
+        [
+          76.8,
+          11.82
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "D14.2",
+        [
+          76.8,
+          9.28
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      [
+        "Motherboard",
+        "H1",
+        [
+          55.0,
+          -4.1
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H3",
+        [
+          95.0,
+          -4.1
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H8",
+        [
+          96.0,
+          10.5
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H5",
+        [
+          54.0,
+          -10.5
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H4",
+        [
+          95.0,
+          4.1
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H6",
+        [
+          54.0,
+          10.5
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H7",
+        [
+          96.0,
+          -10.5
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Motherboard",
+        "H2",
+        [
+          55.0,
+          4.1
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Daughterboard",
+        "M2",
+        [
+          90.0,
+          4.55
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Daughterboard",
+        "M1",
+        [
+          60.0,
+          4.55
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      [
+        "Daughterboard",
+        "M4",
+        [
+          101.0,
+          27.0
+        ],
+        [
+          2.2,
+          1.6
+        ]
+      ],
+      [
+        "Daughterboard",
+        "M3",
+        [
+          50.0,
+          27.0
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ]
+    ],
+    "optical": {
+      "S1_jacket_to_fixed_and_sliding_guides_mm": {
+        "red anode jacket": [
+          0.048,
+          0.085
+        ],
+        "black cathode jacket": [
+          0.048,
+          0.085
+        ]
+      },
+      "specimen_to_upper_leg_min_mm": {
+        "1 Detector packages and conductors / FDS100 A formed leg": 0.5675,
+        "1 Detector packages and conductors / FDS100 G formed leg": 0.4175,
+        "1 Detector packages and conductors / FDS100 K formed leg": 0.5675
+      },
+      "upper_leg_surface_gaps_mm": {
+        "A/G": 0.29896,
+        "A/K": 2.24898,
+        "G/K": 0.80727
+      },
+      "upper_leg_to_frame_mm": {
+        "A": 0.12,
+        "G": 0.12,
+        "K": 0.12
+      },
+      "upper_leg_to_upper_cap_mm": {
+        "A": 0.12,
+        "G": 0.12,
+        "K": 0.12
+      },
+      "coupon_to_upper_package_mm": 2.5915,
+      "coupon_thickness_mm": 8.3785,
+      "upper_lead_active_prism_overlap_mm3": [
+        0,
+        0,
+        0
+      ],
+      "S1_glass_to_lower_face_mm": 17.3,
+      "S2_jacket_to_fixed_and_sliding_guides_mm": {
+        "red anode jacket": [
+          0.048,
+          0.085
+        ],
+        "black cathode jacket": [
+          0.048,
+          0.085
+        ]
+      },
+      "S2_glass_to_lower_face_mm": 18.3,
+      "S3_jacket_to_fixed_and_sliding_guides_mm": {
+        "red anode jacket": [
+          0.048,
+          0.085
+        ],
+        "black cathode jacket": [
+          0.048,
+          0.085
+        ]
+      },
+      "S3_glass_to_lower_face_mm": 18.3,
+      "S4_jacket_to_fixed_and_sliding_guides_mm": {
+        "red anode jacket": [
+          0.048,
+          0.085
+        ],
+        "black cathode jacket": [
+          0.048,
+          0.085
+        ]
+      },
+      "S4_glass_to_lower_face_mm": 18.3
+    },
+    "upper_routes": [
+      {
+        "pin": "1",
+        "path": [
+          [
+            62.45,
+            -10.55,
+            24.0
+          ],
+          [
+            62.45,
+            -10.55,
+            22.75
+          ],
+          [
+            62.41000000000002,
+            -10.518979591836738,
+            22.654723032069974
+          ],
+          [
+            62.30632653061225,
+            -10.431632653061225,
+            22.566967930029154
+          ],
+          [
+            62.1634693877551,
+            -10.296530612244897,
+            22.488134110787165
+          ],
+          [
+            62.00591836734694,
+            -10.122244897959185,
+            22.419620991253645
+          ],
+          [
+            61.858163265306125,
+            -9.917346938775509,
+            22.36282798833819
+          ],
+          [
+            61.74469387755103,
+            -9.690408163265305,
+            22.319154518950434
+          ],
+          [
+            61.690000000000005,
+            -9.45,
+            22.29
+          ],
+          [
+            61.674768518518526,
+            -9.048379629629629,
+            22.26449074074074
+          ],
+          [
+            61.71814814814815,
+            -8.597037037037039,
+            22.23925925925926
+          ],
+          [
+            61.81875,
+            -8.13125,
+            22.21625
+          ],
+          [
+            61.97518518518518,
+            -7.686296296296296,
+            22.197407407407404
+          ],
+          [
+            62.18606481481482,
+            -7.297453703703704,
+            22.184675925925927
+          ],
+          [
+            62.45,
+            -7.0,
+            22.18
+          ],
+          [
+            62.36066406250001,
+            -6.71767578125,
+            22.2224609375
+          ],
+          [
+            61.9509375,
+            -6.33890625,
+            22.356562500000003
+          ],
+          [
+            61.3232421875,
+            -5.9022460937500005,
+            22.5923828125
+          ],
+          [
+            60.58,
+            -5.446250000000001,
+            22.94
+          ],
+          [
+            59.8236328125,
+            -5.00947265625,
+            23.4094921875
+          ],
+          [
+            59.1565625,
+            -4.63046875,
+            24.0109375
+          ],
+          [
+            58.6812109375,
+            -4.34779296875,
+            24.754414062499997
+          ],
+          [
+            58.5,
+            -4.2,
+            25.65
+          ],
+          [
+            58.500000000000014,
+            -4.062640000000002,
+            26.980480000000004
+          ],
+          [
+            58.49999999999999,
+            -3.8763199999999998,
+            28.277839999999998
+          ],
+          [
+            58.5,
+            -3.6736800000000005,
+            29.46096
+          ],
+          [
+            58.5,
+            -3.48736,
+            30.44872
+          ],
+          [
+            58.5,
+            -3.35,
+            31.16
+          ],
+          [
+            58.500000000000014,
+            -3.245040000000001,
+            31.515040000000006
+          ],
+          [
+            58.49999999999999,
+            -3.0815199999999994,
+            31.780319999999996
+          ],
+          [
+            58.5,
+            -2.87048,
+            31.96208
+          ],
+          [
+            58.5,
+            -2.62296,
+            32.06656
+          ],
+          [
+            58.5,
+            -2.35,
+            32.1
+          ],
+          [
+            58.5,
+            1.16,
+            32.1
+          ]
+        ],
+        "length_mm": 22.409599901786727
+      },
+      {
+        "pin": "2",
+        "path": [
+          [
+            65,
+            -13.100000000000001,
+            24.0
+          ],
+          [
+            65.0,
+            -13.100000000000001,
+            22.75
+          ],
+          [
+            64.90375,
+            -13.099023437500001,
+            22.6099609375
+          ],
+          [
+            64.65,
+            -13.092187500000001,
+            22.4771875
+          ],
+          [
+            64.29124999999999,
+            -13.073632812500001,
+            22.355195312499998
+          ],
+          [
+            63.879999999999995,
+            -13.0375,
+            22.2475
+          ],
+          [
+            63.46875,
+            -12.977929687500001,
+            22.1576171875
+          ],
+          [
+            63.11,
+            -12.8890625,
+            22.089062500000004
+          ],
+          [
+            62.85625,
+            -12.765039062500001,
+            22.045351562500002
+          ],
+          [
+            62.76,
+            -12.6,
+            22.03
+          ],
+          [
+            62.76,
+            -8.65,
+            22.03
+          ],
+          [
+            62.8275390625,
+            -8.404785156250002,
+            22.03193359375
+          ],
+          [
+            63.0115625,
+            -8.16015625,
+            22.03796875
+          ],
+          [
+            63.2841796875,
+            -7.92138671875,
+            22.048457031250003
+          ],
+          [
+            63.61749999999999,
+            -7.69375,
+            22.063750000000002
+          ],
+          [
+            63.983632812500005,
+            -7.48251953125,
+            22.08419921875
+          ],
+          [
+            64.3546875,
+            -7.29296875,
+            22.110156250000003
+          ],
+          [
+            64.7027734375,
+            -7.13037109375,
+            22.141972656249997
+          ],
+          [
+            65.0,
+            -7.0,
+            22.18
+          ],
+          [
+            64.8640625,
+            -6.67173828125,
+            22.232707181798
+          ],
+          [
+            64.38125,
+            -6.27140625,
+            22.27368304375287
+          ],
+          [
+            63.6640625,
+            -5.8319335937500005,
+            22.370108043947212
+          ],
+          [
+            62.825,
+            -5.38625,
+            22.67522467000503
+          ],
+          [
+            61.9765625,
+            -4.96728515625,
+            23.23182162923478
+          ],
+          [
+            61.23125,
+            -4.6079687499999995,
+            23.944765790484357
+          ],
+          [
+            60.7015625,
+            -4.34123046875,
+            24.74308604010486
+          ],
+          [
+            60.5,
+            -4.2,
+            25.64898575366129
+          ],
+          [
+            60.500000000000014,
+            -4.062640000000002,
+            26.980480000000004
+          ],
+          [
+            60.49999999999999,
+            -3.8763199999999998,
+            28.277839999999998
+          ],
+          [
+            60.5,
+            -3.6736800000000005,
+            29.46096
+          ],
+          [
+            60.5,
+            -3.48736,
+            30.44872
+          ],
+          [
+            60.5,
+            -3.35,
+            31.16
+          ],
+          [
+            60.500000000000014,
+            -3.245040000000001,
+            31.515040000000006
+          ],
+          [
+            60.49999999999999,
+            -3.0815199999999994,
+            31.780319999999996
+          ],
+          [
+            60.5,
+            -2.87048,
+            31.96208
+          ],
+          [
+            60.5,
+            -2.62296,
+            32.06656
+          ],
+          [
+            60.5,
+            -2.35,
+            32.1
+          ],
+          [
+            60.5,
+            1.16,
+            32.1
+          ]
+        ],
+        "length_mm": 28.169595254938738
+      },
+      {
+        "pin": "3",
+        "path": [
+          [
+            67.55,
+            -10.55,
+            24.0
+          ],
+          [
+            67.55,
+            -10.55,
+            22.75
+          ],
+          [
+            67.55000000000003,
+            -10.310304000000002,
+            22.56400000000001
+          ],
+          [
+            67.54999999999998,
+            -9.688912,
+            22.406799999999997
+          ],
+          [
+            67.55,
+            -8.832368000000002,
+            22.285600000000002
+          ],
+          [
+            67.55,
+            -7.8872160000000004,
+            22.2076
+          ],
+          [
+            67.55,
+            -7.0,
+            22.18
+          ],
+          [
+            67.27026239067057,
+            -6.570962099125365,
+            22.21337645642508
+          ],
+          [
+            66.54883381924198,
+            -6.0827988338192425,
+            22.23886661904673
+          ],
+          [
+            65.56239067055392,
+            -5.57679300291545,
+            22.429660103183643
+          ],
+          [
+            64.48760932944606,
+            -5.094227405247813,
+            22.959232000558124
+          ],
+          [
+            63.50116618075802,
+            -4.6763848396501455,
+            23.73614754178314
+          ],
+          [
+            62.779737609329445,
+            -4.364548104956269,
+            24.627421485986478
+          ],
+          [
+            62.5,
+            -4.2,
+            25.65
+          ],
+          [
+            62.500000000000014,
+            -4.062640000000002,
+            26.980480000000004
+          ],
+          [
+            62.49999999999999,
+            -3.8763199999999998,
+            28.277839999999998
+          ],
+          [
+            62.50000000000001,
+            -3.6736800000000005,
+            29.46096
+          ],
+          [
+            62.5,
+            -3.48736,
+            30.44872
+          ],
+          [
+            62.5,
+            -3.35,
+            31.16
+          ],
+          [
+            62.500000000000014,
+            -3.245040000000001,
+            31.515040000000006
+          ],
+          [
+            62.49999999999999,
+            -3.0815199999999994,
+            31.780319999999996
+          ],
+          [
+            62.50000000000001,
+            -2.87048,
+            31.96208
+          ],
+          [
+            62.5,
+            -2.62296,
+            32.06656
+          ],
+          [
+            62.5,
+            -2.35,
+            32.1
+          ],
+          [
+            62.5,
+            1.16,
+            32.1
+          ]
+        ],
+        "length_mm": 22.873526039642886
+      }
+    ],
+    "checks": [
+      {
+        "check": "installed 1 Sensor frame",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Flange fork",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Lower wire cap",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Detector packages and conductors / Lower wire exit tape",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Detector packages and conductors / FDS100 keyed metal package",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Detector packages and conductors / FDS100 glass window",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Detector packages and conductors / FDS100 A formed leg",
+        "poses": 1,
+        "targets": 1434,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Detector packages and conductors / FDS100 G formed leg",
+        "poses": 1,
+        "targets": 1434,
+        "overlaps": []
+      },
+      {
+        "check": "installed 1 Detector packages and conductors / FDS100 K formed leg",
+        "poses": 1,
+        "targets": 1434,
+        "overlaps": []
+      },
+      {
+        "check": "installed 2 Sensor frame",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 2 Lower wire cap",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 2 Detector packages and conductors / Lower wire exit tape",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 3 Sensor frame",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 3 Lower wire cap",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 3 Detector packages and conductors / Lower wire exit tape",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 4 Sensor frame",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 4 Lower wire cap",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "installed 4 Detector packages and conductors / Lower wire exit tape",
+        "poses": 1,
+        "targets": 1435,
+        "overlaps": []
+      },
+      {
+        "check": "1 lower cap slides on off board",
+        "poses": 61,
+        "targets": 30,
+        "overlaps": []
+      },
+      {
+        "check": "1 upper cap closes after solder inspection",
+        "poses": 33,
+        "targets": 1181,
+        "overlaps": []
+      },
+      {
+        "check": "1 ceramic enters before forming",
+        "poses": 31,
+        "targets": 1,
+        "overlaps": []
+      },
+      {
+        "check": "1 tallest specimen on ledges",
+        "poses": 65,
+        "targets": 26,
+        "overlaps": []
+      },
+      {
+        "check": "1 fork vertical entry",
+        "poses": 49,
+        "targets": 3,
+        "overlaps": []
+      },
+      {
+        "check": "1 load upper detector",
+        "poses": 49,
+        "targets": 1,
+        "overlaps": []
+      },
+      {
+        "check": "1 Fork driver",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "1 Frame driver",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "1 Rail driver",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "1 Keeper driver",
+        "poses": 1,
+        "targets": 12,
+        "overlaps": []
+      },
+      {
+        "check": "2 lower cap slides on off board",
+        "poses": 61,
+        "targets": 30,
+        "overlaps": []
+      },
+      {
+        "check": "2 upper cap closes after solder inspection",
+        "poses": 33,
+        "targets": 1181,
+        "overlaps": []
+      },
+      {
+        "check": "2 ceramic enters before forming",
+        "poses": 31,
+        "targets": 1,
+        "overlaps": []
+      },
+      {
+        "check": "3 lower cap slides on off board",
+        "poses": 61,
+        "targets": 30,
+        "overlaps": []
+      },
+      {
+        "check": "3 upper cap closes after solder inspection",
+        "poses": 33,
+        "targets": 1181,
+        "overlaps": []
+      },
+      {
+        "check": "3 ceramic enters before forming",
+        "poses": 31,
+        "targets": 1,
+        "overlaps": []
+      },
+      {
+        "check": "4 lower cap slides on off board",
+        "poses": 61,
+        "targets": 29,
+        "overlaps": []
+      },
+      {
+        "check": "4 upper cap closes after solder inspection",
+        "poses": 33,
+        "targets": 1180,
+        "overlaps": []
+      },
+      {
+        "check": "4 ceramic enters before forming",
+        "poses": 31,
+        "targets": 1,
+        "overlaps": []
+      },
+      {
+        "check": "Tower 1 and 3 vertical stroke against trial parts",
+        "poses": 65,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "Tower 2 and 4 vertical stroke against trial parts",
+        "poses": 65,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "shutter side stroke against trial parts",
+        "poses": 37,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "1 FDS100 A iron vs trial parts",
+        "poses": 1,
+        "targets": 17,
+        "overlaps": []
+      },
+      {
+        "check": "1 FDS100 G iron vs trial parts",
+        "poses": 1,
+        "targets": 17,
+        "overlaps": []
+      },
+      {
+        "check": "1 FDS100 K iron vs trial parts",
+        "poses": 1,
+        "targets": 17,
+        "overlaps": []
+      },
+      {
+        "check": "1 FDS1010 1 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "1 FDS1010 2 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "2 FDS100 A iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "2 FDS100 G iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "2 FDS100 K iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "2 FDS1010 1 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "2 FDS1010 2 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "3 FDS100 A iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "3 FDS100 G iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "3 FDS100 K iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "3 FDS1010 1 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "3 FDS1010 2 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "4 FDS100 A iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "4 FDS100 G iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "4 FDS100 K iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "4 FDS1010 1 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "4 FDS1010 2 iron vs trial parts",
+        "poses": 1,
+        "targets": 18,
+        "overlaps": []
+      },
+      {
+        "check": "J2 1 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 2 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 3 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 4 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 5 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 6 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 7 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 8 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 9 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 10 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 11 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 12 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 13 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 14 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 15 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 16 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 17 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      },
+      {
+        "check": "J2 18 open seam and adjacent fillets",
+        "poses": 1,
+        "targets": 1198,
+        "overlaps": []
+      }
+    ],
+    "failures": []
+  },
+  "guide_travel": {
+    "registered_tube": "Assembly 1 - EnclosureMetalPrinted.stl",
+    "pose": 1,
+    "sections_x_mm": [
+      20,
+      50,
+      85,
+      102
+    ],
+    "guide_heights_mm": [
+      1.90568,
+      1.90582,
+      1.90568,
+      1.90582,
+      1.90568,
+      1.90582,
+      1.90568,
+      1.90582
+    ],
+    "end_plane_x_mm": 129,
+    "parts": {
+      "1 Sensor frame": {
+        "surface_points": 16036,
+        "hits": 0
+      },
+      "1 Flange fork": {
+        "surface_points": 822,
+        "hits": 0
+      },
+      "1 Lower wire cap": {
+        "surface_points": 2546,
+        "hits": 0
+      },
+      "1 Detector packages and conductors / Lower wire exit tape": {
+        "surface_points": 322,
+        "hits": 0
+      },
+      "1 Detector packages and conductors / FDS100 keyed metal package": {
+        "surface_points": 884,
+        "hits": 0
+      },
+      "1 Detector packages and conductors / FDS100 glass window": {
+        "surface_points": 230,
+        "hits": 0
+      },
+      "1 Detector packages and conductors / FDS100 A formed leg": {
+        "surface_points": 2726,
+        "hits": 0
+      },
+      "1 Detector packages and conductors / FDS100 G formed leg": {
+        "surface_points": 3230,
+        "hits": 0
+      },
+      "1 Detector packages and conductors / FDS100 K formed leg": {
+        "surface_points": 2048,
+        "hits": 0
+      },
+      "2 Sensor frame": {
+        "surface_points": 16096,
+        "hits": 0
+      },
+      "2 Lower wire cap": {
+        "surface_points": 2546,
+        "hits": 0
+      },
+      "2 Detector packages and conductors / Lower wire exit tape": {
+        "surface_points": 322,
+        "hits": 0
+      },
+      "3 Sensor frame": {
+        "surface_points": 16000,
+        "hits": 0
+      },
+      "3 Lower wire cap": {
+        "surface_points": 2546,
+        "hits": 0
+      },
+      "3 Detector packages and conductors / Lower wire exit tape": {
+        "surface_points": 322,
+        "hits": 0
+      },
+      "4 Sensor frame": {
+        "surface_points": 16138,
+        "hits": 0
+      },
+      "4 Lower wire cap": {
+        "surface_points": 2546,
+        "hits": 0
+      },
+      "4 Detector packages and conductors / Lower wire exit tape": {
+        "surface_points": 322,
+        "hits": 0
+      }
+    }
+  },
+  "underside_rays": [
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 106,
+      "first_clear": [
+        [
+          71.4,
+          -12.350000000000001,
+          1.0
+        ],
+        [
+          74.08,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1524,
+      "first_clear": [
+        [
+          73.42,
+          -15.55,
+          1.0
+        ],
+        [
+          74.18,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 840,
+      "first_clear": [
+        [
+          71.4,
+          -12.75,
+          1.0
+        ],
+        [
+          74.18,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 2069,
+      "first_clear": [
+        [
+          73.42,
+          -15.55,
+          1.0
+        ],
+        [
+          74.18,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1050,
+      "first_clear": [
+        [
+          71.4,
+          -12.75,
+          1.0
+        ],
+        [
+          74.18,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 2466,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          74.08,
+          -12.75,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3243,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1572,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4756,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          72.45,
+          -13.41,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 6,
+      "first_clear": [
+        [
+          73.05,
+          -11.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.0,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 6,
+      "first_clear": [
+        [
+          73.05,
+          -11.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.0,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1856,
+      "first_clear": [
+        [
+          73.42,
+          -13.75,
+          1.0
+        ],
+        [
+          74.18,
+          -10.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 910,
+      "first_clear": [
+        [
+          73.05,
+          -11.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.0,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 50,
+      "first_clear": [
+        [
+          72.65,
+          -11.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3243,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1572,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          74.08,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 1,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4756,
+      "first_clear": [
+        [
+          70.5,
+          -15.55,
+          1.0
+        ],
+        [
+          72.45,
+          -13.41,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 106,
+      "first_clear": [
+        [
+          71.4,
+          8.75,
+          1.0
+        ],
+        [
+          74.08,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1524,
+      "first_clear": [
+        [
+          73.42,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.18,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 840,
+      "first_clear": [
+        [
+          71.4,
+          8.350000000000001,
+          1.0
+        ],
+        [
+          74.18,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 2069,
+      "first_clear": [
+        [
+          73.42,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.18,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1050,
+      "first_clear": [
+        [
+          71.4,
+          8.350000000000001,
+          1.0
+        ],
+        [
+          74.18,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 2466,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.08,
+          8.350000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3243,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.08,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1572,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.08,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4756,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          72.45,
+          7.690000000000001,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 6,
+      "first_clear": [
+        [
+          73.05,
+          9.55,
+          1.0
+        ],
+        [
+          74.08,
+          8.100000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 6,
+      "first_clear": [
+        [
+          73.05,
+          9.55,
+          1.0
+        ],
+        [
+          74.08,
+          8.100000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1856,
+      "first_clear": [
+        [
+          73.42,
+          7.3500000000000005,
+          1.0
+        ],
+        [
+          74.18,
+          10.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 910,
+      "first_clear": [
+        [
+          73.05,
+          9.55,
+          1.0
+        ],
+        [
+          74.08,
+          8.100000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 50,
+      "first_clear": [
+        [
+          72.65,
+          9.55,
+          1.0
+        ],
+        [
+          74.08,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3243,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.08,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1572,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          74.08,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 2,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4756,
+      "first_clear": [
+        [
+          70.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          72.45,
+          7.690000000000001,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 106,
+      "first_clear": [
+        [
+          78.6,
+          -12.350000000000001,
+          1.0
+        ],
+        [
+          75.92,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1524,
+      "first_clear": [
+        [
+          76.58,
+          -15.55,
+          1.0
+        ],
+        [
+          75.82,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 842,
+      "first_clear": [
+        [
+          79.5,
+          -14.55,
+          1.0
+        ],
+        [
+          75.82,
+          -12.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 2069,
+      "first_clear": [
+        [
+          76.58,
+          -15.55,
+          1.0
+        ],
+        [
+          75.82,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1052,
+      "first_clear": [
+        [
+          79.5,
+          -14.55,
+          1.0
+        ],
+        [
+          75.82,
+          -12.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 2466,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          75.92,
+          -12.75,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3265,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1586,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4597,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          77.55,
+          -13.41,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 12,
+      "first_clear": [
+        [
+          76.95,
+          -11.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.200000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 12,
+      "first_clear": [
+        [
+          76.95,
+          -11.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.200000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1862,
+      "first_clear": [
+        [
+          76.58,
+          -13.75,
+          1.0
+        ],
+        [
+          75.82,
+          -10.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 922,
+      "first_clear": [
+        [
+          76.95,
+          -11.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.200000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 50,
+      "first_clear": [
+        [
+          77.35,
+          -11.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3265,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.91,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1586,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          75.92,
+          -13.450000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 3,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4597,
+      "first_clear": [
+        [
+          79.5,
+          -15.55,
+          1.0
+        ],
+        [
+          77.55,
+          -13.41,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 106,
+      "first_clear": [
+        [
+          78.6,
+          8.75,
+          1.0
+        ],
+        [
+          75.92,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1524,
+      "first_clear": [
+        [
+          76.58,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.82,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 842,
+      "first_clear": [
+        [
+          79.5,
+          6.550000000000001,
+          1.0
+        ],
+        [
+          75.82,
+          8.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 2069,
+      "first_clear": [
+        [
+          76.58,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.82,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1052,
+      "first_clear": [
+        [
+          79.5,
+          6.550000000000001,
+          1.0
+        ],
+        [
+          75.82,
+          8.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 2466,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.92,
+          8.350000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3265,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.92,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1586,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.92,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "release",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4597,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          77.55,
+          7.690000000000001,
+          8.95
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 12,
+      "first_clear": [
+        [
+          76.95,
+          9.55,
+          1.0
+        ],
+        [
+          75.92,
+          7.9,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "seated",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 12,
+      "first_clear": [
+        [
+          76.95,
+          9.55,
+          1.0
+        ],
+        [
+          75.92,
+          7.9,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "offset 0.20",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 1862,
+      "first_clear": [
+        [
+          76.58,
+          7.3500000000000005,
+          1.0
+        ],
+        [
+          75.82,
+          10.55,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 922,
+      "first_clear": [
+        [
+          76.95,
+          9.55,
+          1.0
+        ],
+        [
+          75.92,
+          7.9,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "no cap",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 50,
+      "first_clear": [
+        [
+          77.35,
+          9.55,
+          1.0
+        ],
+        [
+          75.92,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "open bores",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 0,
+      "first_clear": null
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split lands",
+      "tested": 4641,
+      "clear": 3265,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.92,
+          7.190000000000001,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "split at wire mouths",
+      "tested": 6630,
+      "clear": 1586,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          75.92,
+          7.65,
+          8.04
+        ]
+      ]
+    },
+    {
+      "station": 4,
+      "version": "trial",
+      "cap": "frame and cap removed",
+      "witness": "ceramic lead pocket",
+      "tested": 11934,
+      "clear": 4597,
+      "first_clear": [
+        [
+          79.5,
+          5.550000000000001,
+          1.0
+        ],
+        [
+          77.55,
+          7.690000000000001,
+          8.95
+        ]
+      ]
+    }
+  ],
+  "bambu_projects": {
+    "Four station seals H2D PETG.3mf": {
+      "plates": 1,
+      "support_moves": 50499,
+      "extrusions": {
+        "2 Overlap frame 18.30": 17501,
+        "2 Overlap cap": 1247,
+        "3 Overlap cap": 1248,
+        "3 Overlap frame 18.30": 17609,
+        "1 Overlap frame 18.30": 17450,
+        "4 Overlap frame 18.30": 17517,
+        "1 Overlap cap": 1243,
+        "4 Overlap cap": 1252
+      },
+      "seconds": 5921,
+      "grams": 9.94,
+      "layer_height_mm": 0.16,
+      "first_layer_mm": 0.16,
+      "nozzle_mm": 0.4,
+      "filament": "black PETG",
+      "reopened_single_manifold_objects": 8
+    },
+    "Station 1 spacing H2D PETG.3mf": {
+      "plates": 1,
+      "support_moves": 13832,
+      "extrusions": {
+        "1 Overlap frame 17.30": 17582,
+        "1 Flange fork 17.30": 1262
+      },
+      "seconds": 2392,
+      "grams": 2.67,
+      "layer_height_mm": 0.16,
+      "first_layer_mm": 0.16,
+      "nozzle_mm": 0.4,
+      "filament": "black PETG",
+      "reopened_single_manifold_objects": 2
+    }
+  },
+  "sliced_sections": {
+    "Four station seals H2D PETG.3mf": {
+      "1 Overlap frame 18.30": {
+        "vertices": 2653,
+        "triangles": 5410,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 9.762939470192578e-07,
+        "sections": {
+          "lower shelf": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.029488076293931215,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.419996,
+            "limiting_segment": [
+              [
+                221.293,
+                199.03
+              ],
+              [
+                221.293,
+                200.33
+              ]
+            ]
+          },
+          "middle shelf": {
+            "printed_solid": true,
+            "layer_mm": 2.72,
+            "nearest_bead_edge_mm": -0.1954880762939417,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                221.672,
+                199.1
+              ],
+              [
+                221.672,
+                200.26
+              ]
+            ]
+          },
+          "upper shelf": {
+            "printed_solid": true,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": -0.10548807629393828,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                221.632,
+                198.136
+              ],
+              [
+                221.632,
+                201.224
+              ]
+            ]
+          },
+          "end wall A": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.2800277711181704,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                222.912,
+                195.59
+              ],
+              [
+                220.735,
+                195.59
+              ]
+            ]
+          },
+          "end wall B": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.27998822888184777,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                220.735,
+                203.77
+              ],
+              [
+                222.912,
+                203.77
+              ]
+            ]
+          },
+          "lower sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": 1.0304820762939269,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                220.452,
+                195.863
+              ],
+              [
+                220.452,
+                203.497
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": 1.0304820762939269,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                220.452,
+                195.863
+              ],
+              [
+                220.452,
+                203.497
+              ]
+            ]
+          },
+          "insert pilot center": {
+            "printed_solid": false,
+            "layer_mm": 4.32,
+            "nearest_bead_edge_mm": 1.788399795401638,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.553286,
+            "limiting_segment": [
+              [
+                206.978,
+                191.939
+              ],
+              [
+                206.645,
+                191.861
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4365726977696159,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                220.989,
+                197.995
+              ],
+              [
+                220.818,
+                198.41
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.43657269776962665,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                220.989,
+                200.535
+              ],
+              [
+                220.818,
+                200.95
+              ]
+            ]
+          }
+        },
+        "heat_insert_pilot_mesh_diameter_range_mm": [
+          3.664,
+          3.692
+        ],
+        "support_access": {
+          "open_slots": {
+            "lower frame slot": {
+              "support_layers_mm": [
+                0.8,
+                0.96,
+                1.12,
+                1.28,
+                1.44,
+                1.6,
+                1.76,
+                1.92,
+                2.08,
+                2.24
+              ],
+              "support_segments": 197,
+              "furthest_support_from_open_end_mm": 0.466,
+              "clearance_layers_mm": [
+                1.44,
+                1.6,
+                1.76
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.3505
+            },
+            "upper frame slot": {
+              "support_layers_mm": [
+                3.04,
+                3.2,
+                3.36,
+                3.52,
+                3.68
+              ],
+              "support_segments": 57,
+              "furthest_support_from_open_end_mm": 0.164,
+              "clearance_layers_mm": [
+                3.52,
+                3.68
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.3505
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [
+              0.16
+            ],
+            "lower jacket +1": [
+              0.16
+            ],
+            "heat insert pilot": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4328,
+              "0.32": 0.4366,
+              "0.48": 0.4366,
+              "0.64": 0.4329
+            },
+            "lower jacket +1": {
+              "0.16": 0.4328,
+              "0.32": 0.4366,
+              "0.48": 0.4366,
+              "0.64": 0.4291
+            },
+            "heat insert pilot": {
+              "2.4": 1.7937,
+              "2.56": 1.7878,
+              "2.72": 1.7854,
+              "2.88": 1.7929,
+              "3.04": 1.7924,
+              "3.2": 1.792,
+              "3.36": 1.7872,
+              "3.52": 1.788,
+              "3.68": 1.789,
+              "3.84": 1.789,
+              "4.0": 1.7902,
+              "4.16": 1.7913,
+              "4.32": 1.7884,
+              "4.48": 1.7898,
+              "4.64": 1.8019,
+              "4.8": 1.7977,
+              "4.96": 1.7891,
+              "5.12": 1.7904,
+              "5.28": 1.7929,
+              "5.44": 1.7604,
+              "5.6": 1.7642,
+              "5.76": 1.7685,
+              "5.92": 1.7686,
+              "6.08": 1.768,
+              "6.24": 1.7681,
+              "6.4": 1.7697
+            }
+          }
+        }
+      },
+      "4 Overlap frame 18.30": {
+        "vertices": 2675,
+        "triangles": 5454,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 9.762939470192578e-07,
+        "sections": {
+          "lower shelf": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.02950792370605035,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.419996,
+            "limiting_segment": [
+              [
+                201.702,
+                159.255
+              ],
+              [
+                201.702,
+                157.955
+              ]
+            ]
+          },
+          "middle shelf": {
+            "printed_solid": true,
+            "layer_mm": 2.72,
+            "nearest_bead_edge_mm": -0.19550792370606082,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                201.323,
+                159.186
+              ],
+              [
+                201.323,
+                158.025
+              ]
+            ]
+          },
+          "upper shelf": {
+            "printed_solid": true,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": -0.10550792370605741,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                201.363,
+                160.149
+              ],
+              [
+                201.363,
+                157.061
+              ]
+            ]
+          },
+          "end wall A": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.279947771118145,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                202.26,
+                154.515
+              ],
+              [
+                200.082,
+                154.515
+              ]
+            ]
+          },
+          "end wall B": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.28006822888184474,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                200.082,
+                162.695
+              ],
+              [
+                202.26,
+                162.695
+              ]
+            ]
+          },
+          "lower sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": 1.0295019237060696,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                202.542,
+                162.422
+              ],
+              [
+                202.542,
+                154.788
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": 1.0295019237060696,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                202.542,
+                162.422
+              ],
+              [
+                202.542,
+                154.788
+              ]
+            ]
+          },
+          "insert pilot center": {
+            "printed_solid": false,
+            "layer_mm": 4.32,
+            "nearest_bead_edge_mm": 1.7883552366518494,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.553286,
+            "limiting_segment": [
+              [
+                216.017,
+                166.346
+              ],
+              [
+                216.35,
+                166.424
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.42876670186387944,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.469816,
+            "limiting_segment": [
+              [
+                202.175,
+                157.373
+              ],
+              [
+                202.006,
+                156.92
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.42876670186386945,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.469816,
+            "limiting_segment": [
+              [
+                202.175,
+                159.913
+              ],
+              [
+                202.006,
+                159.46
+              ]
+            ]
+          }
+        },
+        "heat_insert_pilot_mesh_diameter_range_mm": [
+          3.664,
+          3.692
+        ],
+        "support_access": {
+          "open_slots": {
+            "lower frame slot": {
+              "support_layers_mm": [
+                0.8,
+                0.96,
+                1.12,
+                1.28,
+                1.44,
+                1.6,
+                1.76,
+                1.92,
+                2.08,
+                2.24
+              ],
+              "support_segments": 160,
+              "furthest_support_from_open_end_mm": 0.325,
+              "clearance_layers_mm": [
+                1.44,
+                1.6,
+                1.76
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.3495
+            },
+            "upper frame slot": {
+              "support_layers_mm": [
+                3.04,
+                3.2,
+                3.36,
+                3.52,
+                3.68,
+                3.84,
+                4.0,
+                4.16
+              ],
+              "support_segments": 94,
+              "furthest_support_from_open_end_mm": 0.244,
+              "clearance_layers_mm": [
+                3.52,
+                3.68
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.3495
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [
+              0.16
+            ],
+            "lower jacket +1": [
+              0.16
+            ],
+            "heat insert pilot": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4328,
+              "0.32": 0.4288,
+              "0.48": 0.4288,
+              "0.64": 0.4293
+            },
+            "lower jacket +1": {
+              "0.16": 0.4328,
+              "0.32": 0.4288,
+              "0.48": 0.4288,
+              "0.64": 0.4271
+            },
+            "heat insert pilot": {
+              "2.4": 1.7938,
+              "2.56": 1.7878,
+              "2.72": 1.7854,
+              "2.88": 1.793,
+              "3.04": 1.7925,
+              "3.2": 1.7922,
+              "3.36": 1.7871,
+              "3.52": 1.788,
+              "3.68": 1.7887,
+              "3.84": 1.7897,
+              "4.0": 1.7909,
+              "4.16": 1.7922,
+              "4.32": 1.7884,
+              "4.48": 1.7897,
+              "4.64": 1.8015,
+              "4.8": 1.7973,
+              "4.96": 1.7891,
+              "5.12": 1.7913,
+              "5.28": 1.7928,
+              "5.44": 1.7643,
+              "5.6": 1.7573,
+              "5.76": 1.7685,
+              "5.92": 1.7686,
+              "6.08": 1.768,
+              "6.24": 1.7681,
+              "6.4": 1.7697
+            }
+          }
+        }
+      },
+      "3 Overlap frame 18.30": {
+        "vertices": 2649,
+        "triangles": 5402,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 9.762939470192578e-07,
+        "sections": {
+          "lower shelf": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.0300179237060417,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.419996,
+            "limiting_segment": [
+              [
+                166.517,
+                186.91
+              ],
+              [
+                167.818,
+                186.91
+              ]
+            ]
+          },
+          "middle shelf": {
+            "printed_solid": true,
+            "layer_mm": 2.72,
+            "nearest_bead_edge_mm": -0.19601792370605217,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                166.587,
+                186.531
+              ],
+              [
+                167.748,
+                186.531
+              ]
+            ]
+          },
+          "upper shelf": {
+            "printed_solid": true,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": -0.10601792370604876,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                165.624,
+                186.571
+              ],
+              [
+                168.711,
+                186.571
+              ]
+            ]
+          },
+          "end wall A": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.2795077711181759,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                171.258,
+                187.467
+              ],
+              [
+                171.258,
+                185.29
+              ]
+            ]
+          },
+          "end wall B": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.2805082288818423,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                163.078,
+                185.29
+              ],
+              [
+                163.078,
+                187.467
+              ]
+            ]
+          },
+          "lower sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": 1.030011923706061,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                163.35,
+                187.75
+              ],
+              [
+                170.985,
+                187.75
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": 1.030011923706061,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                163.35,
+                187.75
+              ],
+              [
+                170.985,
+                187.75
+              ]
+            ]
+          },
+          "insert pilot center": {
+            "printed_solid": false,
+            "layer_mm": 4.32,
+            "nearest_bead_edge_mm": 1.7824940608384903,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.553276,
+            "limiting_segment": [
+              [
+                174.968,
+                201.52
+              ],
+              [
+                174.871,
+                201.149
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.43691015770415714,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                168.023,
+                187.214
+              ],
+              [
+                168.382,
+                187.362
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4368795452881041,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                165.483,
+                187.214
+              ],
+              [
+                165.898,
+                187.385
+              ]
+            ]
+          }
+        },
+        "heat_insert_pilot_mesh_diameter_range_mm": [
+          3.663,
+          3.691
+        ],
+        "support_access": {
+          "open_slots": {
+            "lower frame slot": {
+              "support_layers_mm": [
+                0.8,
+                0.96,
+                1.12,
+                1.28,
+                1.44,
+                1.6,
+                1.76,
+                1.92,
+                2.08,
+                2.24
+              ],
+              "support_segments": 267,
+              "furthest_support_from_open_end_mm": 0.781,
+              "clearance_layers_mm": [
+                1.44,
+                1.6,
+                1.76
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            },
+            "upper frame slot": {
+              "support_layers_mm": [
+                3.04,
+                3.2,
+                3.36,
+                3.52,
+                3.68,
+                3.84,
+                4.0,
+                4.16
+              ],
+              "support_segments": 127,
+              "furthest_support_from_open_end_mm": 0.236,
+              "clearance_layers_mm": [
+                3.52,
+                3.68
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [
+              0.16
+            ],
+            "lower jacket +1": [
+              0.16
+            ],
+            "heat insert pilot": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4334,
+              "0.32": 0.4369,
+              "0.48": 0.4369,
+              "0.64": 0.4287
+            },
+            "lower jacket +1": {
+              "0.16": 0.4334,
+              "0.32": 0.4369,
+              "0.48": 0.4369,
+              "0.64": 0.4327
+            },
+            "heat insert pilot": {
+              "2.4": 1.7885,
+              "2.56": 1.7882,
+              "2.72": 1.7848,
+              "2.88": 1.7924,
+              "3.04": 1.7912,
+              "3.2": 1.7902,
+              "3.36": 1.7938,
+              "3.52": 1.7944,
+              "3.68": 1.7952,
+              "3.84": 1.7962,
+              "4.0": 1.7972,
+              "4.16": 1.7982,
+              "4.32": 1.7825,
+              "4.48": 1.7839,
+              "4.64": 1.7858,
+              "4.8": 1.7874,
+              "4.96": 1.79,
+              "5.12": 1.7925,
+              "5.28": 1.7987,
+              "5.44": 1.7624,
+              "5.6": 1.7645,
+              "5.76": 1.7664,
+              "5.92": 1.7665,
+              "6.08": 1.7666,
+              "6.24": 1.766,
+              "6.4": 1.7669
+            }
+          }
+        }
+      },
+      "2 Overlap frame 18.30": {
+        "vertices": 2667,
+        "triangles": 5438,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 9.762939470192578e-07,
+        "sections": {
+          "lower shelf": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.029998076293950987,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.419996,
+            "limiting_segment": [
+              [
+                166.517,
+                139.5
+              ],
+              [
+                167.818,
+                139.5
+              ]
+            ]
+          },
+          "middle shelf": {
+            "printed_solid": true,
+            "layer_mm": 2.72,
+            "nearest_bead_edge_mm": -0.19599807629396146,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                166.587,
+                139.121
+              ],
+              [
+                167.748,
+                139.121
+              ]
+            ]
+          },
+          "upper shelf": {
+            "printed_solid": true,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": -0.10599807629395805,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                165.624,
+                139.161
+              ],
+              [
+                168.711,
+                139.161
+              ]
+            ]
+          },
+          "end wall A": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.2805077711181522,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                163.078,
+                137.88
+              ],
+              [
+                163.078,
+                140.057
+              ]
+            ]
+          },
+          "end wall B": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.2795082288818375,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                171.258,
+                140.057
+              ],
+              [
+                171.258,
+                137.88
+              ]
+            ]
+          },
+          "lower sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": 1.0299920762939418,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                163.35,
+                140.34
+              ],
+              [
+                170.985,
+                140.34
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": 1.0299920762939418,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                163.35,
+                140.34
+              ],
+              [
+                170.985,
+                140.34
+              ]
+            ]
+          },
+          "insert pilot center": {
+            "printed_solid": false,
+            "layer_mm": 4.32,
+            "nearest_bead_edge_mm": 1.7824999886797224,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.553276,
+            "limiting_segment": [
+              [
+                174.968,
+                154.11
+              ],
+              [
+                174.871,
+                153.739
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.43686136904892287,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                165.483,
+                139.804
+              ],
+              [
+                165.898,
+                139.975
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4368919828854027,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                168.023,
+                139.804
+              ],
+              [
+                168.382,
+                139.952
+              ]
+            ]
+          }
+        },
+        "heat_insert_pilot_mesh_diameter_range_mm": [
+          3.663,
+          3.691
+        ],
+        "support_access": {
+          "open_slots": {
+            "lower frame slot": {
+              "support_layers_mm": [
+                0.8,
+                0.96,
+                1.12,
+                1.28,
+                1.44,
+                1.6,
+                1.76,
+                1.92,
+                2.08,
+                2.24
+              ],
+              "support_segments": 267,
+              "furthest_support_from_open_end_mm": 0.781,
+              "clearance_layers_mm": [
+                1.44,
+                1.6,
+                1.76
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            },
+            "upper frame slot": {
+              "support_layers_mm": [
+                3.04,
+                3.2,
+                3.36,
+                3.52,
+                3.68,
+                3.84,
+                4.0,
+                4.16
+              ],
+              "support_segments": 127,
+              "furthest_support_from_open_end_mm": 0.236,
+              "clearance_layers_mm": [
+                3.52,
+                3.68
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [
+              0.16
+            ],
+            "lower jacket +1": [
+              0.16
+            ],
+            "heat insert pilot": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4334,
+              "0.32": 0.4369,
+              "0.48": 0.4369,
+              "0.64": 0.4326
+            },
+            "lower jacket +1": {
+              "0.16": 0.4334,
+              "0.32": 0.4369,
+              "0.48": 0.4369,
+              "0.64": 0.4287
+            },
+            "heat insert pilot": {
+              "2.4": 1.7885,
+              "2.56": 1.7882,
+              "2.72": 1.7848,
+              "2.88": 1.7924,
+              "3.04": 1.7912,
+              "3.2": 1.7902,
+              "3.36": 1.7938,
+              "3.52": 1.7944,
+              "3.68": 1.7951,
+              "3.84": 1.7962,
+              "4.0": 1.7971,
+              "4.16": 1.7982,
+              "4.32": 1.7825,
+              "4.48": 1.7839,
+              "4.64": 1.7858,
+              "4.8": 1.7875,
+              "4.96": 1.79,
+              "5.12": 1.7925,
+              "5.28": 1.7987,
+              "5.44": 1.7624,
+              "5.6": 1.7645,
+              "5.76": 1.7664,
+              "5.92": 1.7665,
+              "6.08": 1.7666,
+              "6.24": 1.766,
+              "6.4": 1.7669
+            }
+          }
+        }
+      },
+      "1 Overlap cap": {
+        "vertices": 426,
+        "triangles": 848,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 2.3675720317584137e-07,
+        "sections": {
+          "lower jaw": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.24426800000000132,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.578696,
+            "limiting_segment": [
+              [
+                200.051,
+                124.55
+              ],
+              [
+                200.808,
+                124.55
+              ]
+            ]
+          },
+          "lower tongue": {
+            "printed_solid": true,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": -0.07605299999999948,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.519946,
+            "limiting_segment": [
+              [
+                200.586,
+                125.229
+              ],
+              [
+                200.273,
+                125.229
+              ]
+            ]
+          },
+          "upper tongue": {
+            "printed_solid": true,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": -0.028608000000001327,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.397376,
+            "limiting_segment": [
+              [
+                199.914,
+                124.875
+              ],
+              [
+                200.945,
+                124.875
+              ]
+            ]
+          },
+          "cap spine": {
+            "printed_solid": true,
+            "layer_mm": 1.92,
+            "nearest_bead_edge_mm": -0.2400879999999873,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                197.095,
+                124.12
+              ],
+              [
+                203.765,
+                124.12
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": 0.7600719999999924,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                202.231,
+                124.12
+              ],
+              [
+                198.628,
+                124.12
+              ]
+            ]
+          },
+          "middle sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 2.56,
+            "nearest_bead_edge_mm": 0.7200719999999862,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                197.095,
+                124.12
+              ],
+              [
+                203.765,
+                124.12
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.42294883784520065,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479926,
+            "limiting_segment": [
+              [
+                199.121,
+                124.557
+              ],
+              [
+                198.891,
+                124.679
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4229488378451891,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479926,
+            "limiting_segment": [
+              [
+                201.661,
+                124.557
+              ],
+              [
+                201.431,
+                124.679
+              ]
+            ]
+          }
+        },
+        "support_access": {
+          "open_slots": {
+            "lower cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                2.24,
+                2.4,
+                2.56
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.3501
+            },
+            "upper cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                4.16,
+                4.32,
+                4.48
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.3501
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [],
+            "lower jacket +1": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.44,
+              "0.32": 0.4229,
+              "0.48": 0.4229,
+              "0.64": 0.427
+            },
+            "lower jacket +1": {
+              "0.16": 0.4412,
+              "0.32": 0.4229,
+              "0.48": 0.4229,
+              "0.64": 0.4237
+            }
+          }
+        }
+      },
+      "2 Overlap cap": {
+        "vertices": 426,
+        "triangles": 848,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 2.3675720317584137e-07,
+        "sections": {
+          "lower jaw": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.24459506853059204,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.578696,
+            "limiting_segment": [
+              [
+                135.286,
+                173.173
+              ],
+              [
+                134.75,
+                173.709
+              ]
+            ]
+          },
+          "lower tongue": {
+            "printed_solid": true,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": -0.07555013023616694,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.519946,
+            "limiting_segment": [
+              [
+                135.609,
+                173.811
+              ],
+              [
+                135.387,
+                174.032
+              ]
+            ]
+          },
+          "upper tongue": {
+            "printed_solid": true,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": -0.028507081213942104,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.397396,
+            "limiting_segment": [
+              [
+                135.612,
+                173.306
+              ],
+              [
+                134.883,
+                174.035
+              ]
+            ]
+          },
+          "cap spine": {
+            "printed_solid": true,
+            "layer_mm": 1.92,
+            "nearest_bead_edge_mm": -0.24004539822397125,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490036,
+            "limiting_segment": [
+              [
+                137.072,
+                170.779
+              ],
+              [
+                132.355,
+                175.495
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": 0.760009406378714,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490036,
+            "limiting_segment": [
+              [
+                135.987,
+                171.863
+              ],
+              [
+                133.44,
+                174.411
+              ]
+            ]
+          },
+          "middle sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 2.56,
+            "nearest_bead_edge_mm": 0.7200093925174946,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490036,
+            "limiting_segment": [
+              [
+                137.072,
+                170.779
+              ],
+              [
+                132.355,
+                175.495
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4228604433084161,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479946,
+            "limiting_segment": [
+              [
+                134.098,
+                174.371
+              ],
+              [
+                134.021,
+                174.62
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4228897804565299,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479946,
+            "limiting_segment": [
+              [
+                135.894,
+                172.575
+              ],
+              [
+                135.817,
+                172.824
+              ]
+            ]
+          }
+        },
+        "support_access": {
+          "open_slots": {
+            "lower cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                2.24,
+                2.4,
+                2.56
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.3497
+            },
+            "upper cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                4.16,
+                4.32,
+                4.48
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.3497
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [],
+            "lower jacket +1": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4398,
+              "0.32": 0.4229,
+              "0.48": 0.4229,
+              "0.64": 0.4269
+            },
+            "lower jacket +1": {
+              "0.16": 0.4411,
+              "0.32": 0.4229,
+              "0.48": 0.4229,
+              "0.64": 0.4242
+            }
+          }
+        }
+      },
+      "3 Overlap cap": {
+        "vertices": 426,
+        "triangles": 848,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 2.3675720317584137e-07,
+        "sections": {
+          "lower jaw": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.24409799999999,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.578696,
+            "limiting_segment": [
+              [
+                130.239,
+                202.555
+              ],
+              [
+                130.996,
+                202.555
+              ]
+            ]
+          },
+          "lower tongue": {
+            "printed_solid": true,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": -0.07522299999999182,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.519946,
+            "limiting_segment": [
+              [
+                130.461,
+                201.875
+              ],
+              [
+                130.774,
+                201.875
+              ]
+            ]
+          },
+          "upper tongue": {
+            "printed_solid": true,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": -0.02843800000001842,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.397376,
+            "limiting_segment": [
+              [
+                130.102,
+                202.23
+              ],
+              [
+                131.133,
+                202.23
+              ]
+            ]
+          },
+          "cap spine": {
+            "printed_solid": true,
+            "layer_mm": 1.92,
+            "nearest_bead_edge_mm": -0.24025799999999864,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                127.283,
+                202.985
+              ],
+              [
+                133.953,
+                202.985
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": 0.7602520000000179,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.489996,
+            "limiting_segment": [
+              [
+                128.816,
+                202.985
+              ],
+              [
+                132.419,
+                202.985
+              ]
+            ]
+          },
+          "middle sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 2.56,
+            "nearest_bead_edge_mm": 0.7202420000000259,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                127.283,
+                202.985
+              ],
+              [
+                133.953,
+                202.985
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4230799147142017,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479926,
+            "limiting_segment": [
+              [
+                129.386,
+                202.548
+              ],
+              [
+                129.616,
+                202.426
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4230799147142017,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479926,
+            "limiting_segment": [
+              [
+                131.926,
+                202.548
+              ],
+              [
+                132.156,
+                202.426
+              ]
+            ]
+          }
+        },
+        "support_access": {
+          "open_slots": {
+            "lower cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                2.24,
+                2.4,
+                2.56
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.3502
+            },
+            "upper cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                4.16,
+                4.32,
+                4.48
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.3502
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [],
+            "lower jacket +1": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4414,
+              "0.32": 0.4231,
+              "0.48": 0.4231,
+              "0.64": 0.4238
+            },
+            "lower jacket +1": {
+              "0.16": 0.4401,
+              "0.32": 0.4299,
+              "0.48": 0.4231,
+              "0.64": 0.4271
+            }
+          }
+        }
+      },
+      "4 Overlap cap": {
+        "vertices": 426,
+        "triangles": 848,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 2.3675720317584137e-07,
+        "sections": {
+          "lower jaw": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.24435800000000146,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.578696,
+            "limiting_segment": [
+              [
+                168.755,
+                112.915
+              ],
+              [
+                169.512,
+                112.915
+              ]
+            ]
+          },
+          "lower tongue": {
+            "printed_solid": true,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": -0.07596299999999934,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.519946,
+            "limiting_segment": [
+              [
+                168.977,
+                112.236
+              ],
+              [
+                169.29,
+                112.236
+              ]
+            ]
+          },
+          "upper tongue": {
+            "printed_solid": true,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": -0.028698000000001472,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.397376,
+            "limiting_segment": [
+              [
+                168.618,
+                112.59
+              ],
+              [
+                169.649,
+                112.59
+              ]
+            ]
+          },
+          "cap spine": {
+            "printed_solid": true,
+            "layer_mm": 1.92,
+            "nearest_bead_edge_mm": -0.23999799999998717,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                165.799,
+                113.345
+              ],
+              [
+                172.469,
+                113.345
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": 0.7599919999999922,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.489996,
+            "limiting_segment": [
+              [
+                167.332,
+                113.345
+              ],
+              [
+                170.935,
+                113.345
+              ]
+            ]
+          },
+          "middle sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 2.56,
+            "nearest_bead_edge_mm": 0.719981999999986,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.490016,
+            "limiting_segment": [
+              [
+                165.799,
+                113.345
+              ],
+              [
+                172.469,
+                113.345
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4228300414968973,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479926,
+            "limiting_segment": [
+              [
+                167.902,
+                112.908
+              ],
+              [
+                168.132,
+                112.786
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.4228300414968973,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.479926,
+            "limiting_segment": [
+              [
+                170.442,
+                112.908
+              ],
+              [
+                170.672,
+                112.786
+              ]
+            ]
+          }
+        },
+        "support_access": {
+          "open_slots": {
+            "lower cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                2.24,
+                2.4,
+                2.56
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            },
+            "upper cap slot": {
+              "support_layers_mm": [],
+              "support_segments": 0,
+              "furthest_support_from_open_end_mm": 0.0,
+              "clearance_layers_mm": [
+                4.16,
+                4.32,
+                4.48
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                6.9,
+                8.77
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [],
+            "lower jacket +1": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4411,
+              "0.32": 0.4228,
+              "0.48": 0.4228,
+              "0.64": 0.4245
+            },
+            "lower jacket +1": {
+              "0.16": 0.4399,
+              "0.32": 0.4228,
+              "0.48": 0.4228,
+              "0.64": 0.4269
+            }
+          }
+        }
+      }
+    },
+    "Station 1 spacing H2D PETG.3mf": {
+      "1 Overlap frame 17.30": {
+        "vertices": 2655,
+        "triangles": 5414,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 9.762939470192578e-07,
+        "sections": {
+          "lower shelf": {
+            "printed_solid": true,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": -0.029998076293950987,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.419996,
+            "limiting_segment": [
+              [
+                184.795,
+                176.058
+              ],
+              [
+                184.795,
+                177.359
+              ]
+            ]
+          },
+          "middle shelf": {
+            "printed_solid": true,
+            "layer_mm": 2.72,
+            "nearest_bead_edge_mm": -0.19599807629393304,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                185.174,
+                176.128
+              ],
+              [
+                185.174,
+                177.289
+              ]
+            ]
+          },
+          "upper shelf": {
+            "printed_solid": true,
+            "layer_mm": 4.48,
+            "nearest_bead_edge_mm": -0.10599807629395805,
+            "limiting_feature": "Inner wall",
+            "limiting_width_mm": 0.449996,
+            "limiting_segment": [
+              [
+                185.134,
+                175.165
+              ],
+              [
+                185.134,
+                178.252
+              ]
+            ]
+          },
+          "end wall A": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.2796377711181603,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                186.415,
+                172.618
+              ],
+              [
+                184.238,
+                172.618
+              ]
+            ]
+          },
+          "end wall B": {
+            "printed_solid": true,
+            "layer_mm": 1.76,
+            "nearest_bead_edge_mm": -0.28037822888185787,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.580016,
+            "limiting_segment": [
+              [
+                184.238,
+                180.798
+              ],
+              [
+                186.415,
+                180.798
+              ]
+            ]
+          },
+          "lower sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 1.28,
+            "nearest_bead_edge_mm": 1.0299920762939418,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                183.955,
+                172.891
+              ],
+              [
+                183.955,
+                180.526
+              ]
+            ]
+          },
+          "upper sliding slot": {
+            "printed_solid": false,
+            "layer_mm": 3.52,
+            "nearest_bead_edge_mm": 1.0299920762939418,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.600016,
+            "limiting_segment": [
+              [
+                183.955,
+                172.891
+              ],
+              [
+                183.955,
+                180.526
+              ]
+            ]
+          },
+          "insert pilot center": {
+            "printed_solid": false,
+            "layer_mm": 4.32,
+            "nearest_bead_edge_mm": 1.7886180013014004,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.553286,
+            "limiting_segment": [
+              [
+                170.481,
+                168.967
+              ],
+              [
+                170.147,
+                168.889
+              ]
+            ]
+          },
+          "jacket -1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.43684243490037294,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                184.491,
+                175.024
+              ],
+              [
+                184.343,
+                175.383
+              ]
+            ]
+          },
+          "jacket +1 center": {
+            "printed_solid": false,
+            "layer_mm": 0.48,
+            "nearest_bead_edge_mm": 0.43691072126041647,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.466546,
+            "limiting_segment": [
+              [
+                184.32,
+                177.978
+              ],
+              [
+                184.491,
+                178.393
+              ]
+            ]
+          }
+        },
+        "heat_insert_pilot_mesh_diameter_range_mm": [
+          3.664,
+          3.692
+        ],
+        "support_access": {
+          "open_slots": {
+            "lower frame slot": {
+              "support_layers_mm": [
+                0.8,
+                0.96,
+                1.12,
+                1.28,
+                1.44,
+                1.6,
+                1.76,
+                1.92,
+                2.08,
+                2.24
+              ],
+              "support_segments": 190,
+              "furthest_support_from_open_end_mm": 0.435,
+              "clearance_layers_mm": [
+                1.44,
+                1.6,
+                1.76
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            },
+            "upper frame slot": {
+              "support_layers_mm": [
+                3.04,
+                3.2,
+                3.36,
+                3.52,
+                3.68
+              ],
+              "support_segments": 52,
+              "furthest_support_from_open_end_mm": 0.138,
+              "clearance_layers_mm": [
+                3.52,
+                3.68
+              ],
+              "pick_diameter_mm": 0.3,
+              "tested_lanes_v_mm": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "u_travel_mm": [
+                7.76,
+                10.2
+              ],
+              "nearest_part_bead_edge_mm": 0.35
+            }
+          },
+          "support_in_bore_layers_mm": {
+            "lower jacket -1": [
+              0.16
+            ],
+            "lower jacket +1": [
+              0.16
+            ],
+            "heat insert pilot": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "lower jacket -1": {
+              "0.16": 0.4335,
+              "0.32": 0.4368,
+              "0.48": 0.4368,
+              "0.64": 0.4327
+            },
+            "lower jacket +1": {
+              "0.16": 0.4334,
+              "0.32": 0.4369,
+              "0.48": 0.4369,
+              "0.64": 0.4287
+            },
+            "heat insert pilot": {
+              "2.4": 1.794,
+              "2.56": 1.7882,
+              "2.72": 1.7848,
+              "2.88": 1.7934,
+              "3.04": 1.7921,
+              "3.2": 1.7927,
+              "3.36": 1.7867,
+              "3.52": 1.7876,
+              "3.68": 1.7883,
+              "3.84": 1.7894,
+              "4.0": 1.7906,
+              "4.16": 1.7918,
+              "4.32": 1.7886,
+              "4.48": 1.79,
+              "4.64": 1.8013,
+              "4.8": 1.797,
+              "4.96": 1.7887,
+              "5.12": 1.791,
+              "5.28": 1.7934,
+              "5.44": 1.7608,
+              "5.6": 1.7643,
+              "5.76": 1.7685,
+              "5.92": 1.7686,
+              "6.08": 1.7687,
+              "6.24": 1.7681,
+              "6.4": 1.7689
+            }
+          }
+        }
+      },
+      "1 Flange fork 17.30": {
+        "vertices": 137,
+        "triangles": 274,
+        "closed": true,
+        "plate_mesh_max_vertex_delta_mm": 4.5766113210277126e-07,
+        "sections": {
+          "lowered flange finger": {
+            "printed_solid": true,
+            "layer_mm": 0.64,
+            "nearest_bead_edge_mm": -0.23409850589409453,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.593636,
+            "limiting_segment": [
+              [
+                182.793,
+                143.96
+              ],
+              [
+                183.183,
+                143.956
+              ]
+            ]
+          },
+          "fork screw center": {
+            "printed_solid": false,
+            "layer_mm": 1.6,
+            "nearest_bead_edge_mm": 1.3369896213380714,
+            "limiting_feature": "Outer wall",
+            "limiting_width_mm": 0.419996,
+            "limiting_segment": [
+              [
+                177.288,
+                139.376
+              ],
+              [
+                177.176,
+                139.943
+              ]
+            ]
+          }
+        },
+        "fork_shank_mesh_diameter_range_mm": [
+          2.769,
+          2.826
+        ],
+        "support_access": {
+          "open_slots": {},
+          "support_in_bore_layers_mm": {
+            "fork screw": []
+          },
+          "axis_to_part_bead_by_layer_mm": {
+            "fork screw": {
+              "1.28": 1.337,
+              "1.44": 1.337,
+              "1.6": 1.337,
+              "1.76": 1.337,
+              "1.92": 1.3427,
+              "2.08": 1.345,
+              "2.24": 1.3357,
+              "2.4": 1.3319
+            }
+          }
+        }
+      }
+    }
+  }
+}

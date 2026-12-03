@@ -1,0 +1,1902 @@
+[
+  {
+    "accepted_frames": 2000,
+    "bits": 16,
+    "case": "repeated-negative-step",
+    "crossings": [
+      [
+        350,
+        1
+      ],
+      [
+        352,
+        0
+      ],
+      [
+        352,
+        2
+      ],
+      [
+        352,
+        3
+      ],
+      [
+        352,
+        4
+      ],
+      [
+        352,
+        5
+      ],
+      [
+        352,
+        6
+      ],
+      [
+        352,
+        7
+      ],
+      [
+        425,
+        1
+      ],
+      [
+        950,
+        1
+      ],
+      [
+        952,
+        0
+      ],
+      [
+        952,
+        2
+      ],
+      [
+        952,
+        3
+      ],
+      [
+        952,
+        4
+      ],
+      [
+        952,
+        5
+      ],
+      [
+        952,
+        6
+      ],
+      [
+        952,
+        7
+      ],
+      [
+        1025,
+        1
+      ],
+      [
+        1550,
+        1
+      ],
+      [
+        1552,
+        0
+      ],
+      [
+        1552,
+        2
+      ],
+      [
+        1552,
+        3
+      ],
+      [
+        1552,
+        4
+      ],
+      [
+        1552,
+        5
+      ],
+      [
+        1552,
+        6
+      ],
+      [
+        1552,
+        7
+      ],
+      [
+        1625,
+        1
+      ]
+    ],
+    "extra": [],
+    "extra_CH1_step_returns": [
+      350,
+      950,
+      1550
+    ],
+    "longest_asserted_frames": 21,
+    "longest_asserted_ms": 5.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "missed_early_CH1": [
+      352,
+      952,
+      1552
+    ],
+    "rate": 4000,
+    "windows": 28
+  },
+  {
+    "accepted_frames": 1040,
+    "bits": 16,
+    "case": "sustained-positive",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        400,
+        1
+      ],
+      [
+        840,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 33,
+    "longest_asserted_ms": 8.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "negative_only_marker": 680,
+    "pulse_on_elevated_plateau": 400,
+    "rate": 4000,
+    "windows": 5
+  },
+  {
+    "accepted_frames": 12000,
+    "bits": 16,
+    "case": "after-positive-plateau",
+    "crossings": [
+      [
+        200,
+        1
+      ],
+      [
+        2200,
+        1
+      ],
+      [
+        4200,
+        1
+      ],
+      [
+        6200,
+        1
+      ],
+      [
+        8200,
+        1
+      ],
+      [
+        10200,
+        1
+      ],
+      [
+        10856,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 33,
+    "longest_asserted_ms": 8.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 13,
+    "witnesses_after_fall": [
+      {
+        "counted": false,
+        "delay_ms": 0.5,
+        "frame": 602
+      },
+      {
+        "counted": false,
+        "delay_ms": 4,
+        "frame": 2616
+      },
+      {
+        "counted": false,
+        "delay_ms": 8,
+        "frame": 4632
+      },
+      {
+        "counted": false,
+        "delay_ms": 16,
+        "frame": 6664
+      },
+      {
+        "counted": false,
+        "delay_ms": 32,
+        "frame": 8728
+      },
+      {
+        "counted": true,
+        "delay_ms": 64,
+        "frame": 10856
+      }
+    ]
+  },
+  {
+    "accepted_frames": 880,
+    "bits": 16,
+    "case": "long-positive-tail",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        400,
+        1
+      ],
+      [
+        640,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 21,
+    "longest_asserted_ms": 5.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 4
+  },
+  {
+    "accepted_frames": 800,
+    "bits": 16,
+    "case": "noisy-crossing",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        400,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 3,
+    "longest_asserted_ms": 0.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 640,
+    "bits": 16,
+    "case": "minimum-threshold",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        480,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 115,
+    "longest_asserted_ms": 28.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 2
+  },
+  {
+    "accepted_frames": 2000,
+    "bits": 24,
+    "case": "repeated-negative-step",
+    "crossings": [
+      [
+        350,
+        1
+      ],
+      [
+        352,
+        0
+      ],
+      [
+        352,
+        2
+      ],
+      [
+        352,
+        3
+      ],
+      [
+        352,
+        4
+      ],
+      [
+        352,
+        5
+      ],
+      [
+        352,
+        6
+      ],
+      [
+        352,
+        7
+      ],
+      [
+        425,
+        1
+      ],
+      [
+        950,
+        1
+      ],
+      [
+        952,
+        0
+      ],
+      [
+        952,
+        2
+      ],
+      [
+        952,
+        3
+      ],
+      [
+        952,
+        4
+      ],
+      [
+        952,
+        5
+      ],
+      [
+        952,
+        6
+      ],
+      [
+        952,
+        7
+      ],
+      [
+        1025,
+        1
+      ],
+      [
+        1550,
+        1
+      ],
+      [
+        1552,
+        0
+      ],
+      [
+        1552,
+        2
+      ],
+      [
+        1552,
+        3
+      ],
+      [
+        1552,
+        4
+      ],
+      [
+        1552,
+        5
+      ],
+      [
+        1552,
+        6
+      ],
+      [
+        1552,
+        7
+      ],
+      [
+        1625,
+        1
+      ]
+    ],
+    "extra": [],
+    "extra_CH1_step_returns": [
+      350,
+      950,
+      1550
+    ],
+    "longest_asserted_frames": 21,
+    "longest_asserted_ms": 5.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "missed_early_CH1": [
+      352,
+      952,
+      1552
+    ],
+    "rate": 4000,
+    "windows": 28
+  },
+  {
+    "accepted_frames": 1040,
+    "bits": 24,
+    "case": "sustained-positive",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        400,
+        1
+      ],
+      [
+        840,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 33,
+    "longest_asserted_ms": 8.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "negative_only_marker": 680,
+    "pulse_on_elevated_plateau": 400,
+    "rate": 4000,
+    "windows": 5
+  },
+  {
+    "accepted_frames": 12000,
+    "bits": 24,
+    "case": "after-positive-plateau",
+    "crossings": [
+      [
+        200,
+        1
+      ],
+      [
+        2200,
+        1
+      ],
+      [
+        4200,
+        1
+      ],
+      [
+        6200,
+        1
+      ],
+      [
+        8200,
+        1
+      ],
+      [
+        10200,
+        1
+      ],
+      [
+        10856,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 33,
+    "longest_asserted_ms": 8.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 13,
+    "witnesses_after_fall": [
+      {
+        "counted": false,
+        "delay_ms": 0.5,
+        "frame": 602
+      },
+      {
+        "counted": false,
+        "delay_ms": 4,
+        "frame": 2616
+      },
+      {
+        "counted": false,
+        "delay_ms": 8,
+        "frame": 4632
+      },
+      {
+        "counted": false,
+        "delay_ms": 16,
+        "frame": 6664
+      },
+      {
+        "counted": false,
+        "delay_ms": 32,
+        "frame": 8728
+      },
+      {
+        "counted": true,
+        "delay_ms": 64,
+        "frame": 10856
+      }
+    ]
+  },
+  {
+    "accepted_frames": 880,
+    "bits": 24,
+    "case": "long-positive-tail",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        400,
+        1
+      ],
+      [
+        640,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 21,
+    "longest_asserted_ms": 5.25,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 4
+  },
+  {
+    "accepted_frames": 800,
+    "bits": 24,
+    "case": "noisy-crossing",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        400,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 3,
+    "longest_asserted_ms": 0.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 640,
+    "bits": 24,
+    "case": "minimum-threshold",
+    "crossings": [
+      [
+        160,
+        1
+      ],
+      [
+        480,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 115,
+    "longest_asserted_ms": 28.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 4000,
+    "windows": 2
+  },
+  {
+    "accepted_frames": 8000,
+    "bits": 16,
+    "case": "repeated-negative-step",
+    "crossings": [
+      [
+        1400,
+        1
+      ],
+      [
+        1408,
+        0
+      ],
+      [
+        1408,
+        2
+      ],
+      [
+        1408,
+        3
+      ],
+      [
+        1408,
+        4
+      ],
+      [
+        1408,
+        5
+      ],
+      [
+        1408,
+        6
+      ],
+      [
+        1408,
+        7
+      ],
+      [
+        1700,
+        1
+      ],
+      [
+        3800,
+        1
+      ],
+      [
+        3808,
+        0
+      ],
+      [
+        3808,
+        2
+      ],
+      [
+        3808,
+        3
+      ],
+      [
+        3808,
+        4
+      ],
+      [
+        3808,
+        5
+      ],
+      [
+        3808,
+        6
+      ],
+      [
+        3808,
+        7
+      ],
+      [
+        4100,
+        1
+      ],
+      [
+        6200,
+        1
+      ],
+      [
+        6208,
+        0
+      ],
+      [
+        6208,
+        2
+      ],
+      [
+        6208,
+        3
+      ],
+      [
+        6208,
+        4
+      ],
+      [
+        6208,
+        5
+      ],
+      [
+        6208,
+        6
+      ],
+      [
+        6208,
+        7
+      ],
+      [
+        6500,
+        1
+      ]
+    ],
+    "extra": [],
+    "extra_CH1_step_returns": [
+      1400,
+      3800,
+      6200
+    ],
+    "longest_asserted_frames": 128,
+    "longest_asserted_ms": 8.0,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "missed_early_CH1": [
+      1408,
+      3808,
+      6208
+    ],
+    "rate": 16000,
+    "windows": 28
+  },
+  {
+    "accepted_frames": 4160,
+    "bits": 16,
+    "case": "sustained-positive",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1600,
+        1
+      ],
+      [
+        3360,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 134,
+    "longest_asserted_ms": 8.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "negative_only_marker": 2720,
+    "pulse_on_elevated_plateau": 1600,
+    "rate": 16000,
+    "windows": 5
+  },
+  {
+    "accepted_frames": 48000,
+    "bits": 16,
+    "case": "after-positive-plateau",
+    "crossings": [
+      [
+        800,
+        1
+      ],
+      [
+        8800,
+        1
+      ],
+      [
+        16800,
+        1
+      ],
+      [
+        24800,
+        1
+      ],
+      [
+        26656,
+        1
+      ],
+      [
+        32800,
+        1
+      ],
+      [
+        34912,
+        1
+      ],
+      [
+        40800,
+        1
+      ],
+      [
+        43424,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 134,
+    "longest_asserted_ms": 8.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 13,
+    "witnesses_after_fall": [
+      {
+        "counted": false,
+        "delay_ms": 0.5,
+        "frame": 2408
+      },
+      {
+        "counted": false,
+        "delay_ms": 4,
+        "frame": 10464
+      },
+      {
+        "counted": false,
+        "delay_ms": 8,
+        "frame": 18528
+      },
+      {
+        "counted": true,
+        "delay_ms": 16,
+        "frame": 26656
+      },
+      {
+        "counted": true,
+        "delay_ms": 32,
+        "frame": 34912
+      },
+      {
+        "counted": true,
+        "delay_ms": 64,
+        "frame": 43424
+      }
+    ]
+  },
+  {
+    "accepted_frames": 3520,
+    "bits": 16,
+    "case": "long-positive-tail",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1600,
+        1
+      ],
+      [
+        2560,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 86,
+    "longest_asserted_ms": 5.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 4
+  },
+  {
+    "accepted_frames": 3200,
+    "bits": 16,
+    "case": "noisy-crossing",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1600,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 12,
+    "longest_asserted_ms": 0.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 2560,
+    "bits": 16,
+    "case": "minimum-threshold",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1920,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 380,
+    "longest_asserted_ms": 23.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 8000,
+    "bits": 24,
+    "case": "repeated-negative-step",
+    "crossings": [
+      [
+        1400,
+        1
+      ],
+      [
+        1408,
+        0
+      ],
+      [
+        1408,
+        2
+      ],
+      [
+        1408,
+        3
+      ],
+      [
+        1408,
+        4
+      ],
+      [
+        1408,
+        5
+      ],
+      [
+        1408,
+        6
+      ],
+      [
+        1408,
+        7
+      ],
+      [
+        1700,
+        1
+      ],
+      [
+        3800,
+        1
+      ],
+      [
+        3808,
+        0
+      ],
+      [
+        3808,
+        2
+      ],
+      [
+        3808,
+        3
+      ],
+      [
+        3808,
+        4
+      ],
+      [
+        3808,
+        5
+      ],
+      [
+        3808,
+        6
+      ],
+      [
+        3808,
+        7
+      ],
+      [
+        4100,
+        1
+      ],
+      [
+        6200,
+        1
+      ],
+      [
+        6208,
+        0
+      ],
+      [
+        6208,
+        2
+      ],
+      [
+        6208,
+        3
+      ],
+      [
+        6208,
+        4
+      ],
+      [
+        6208,
+        5
+      ],
+      [
+        6208,
+        6
+      ],
+      [
+        6208,
+        7
+      ],
+      [
+        6500,
+        1
+      ]
+    ],
+    "extra": [],
+    "extra_CH1_step_returns": [
+      1400,
+      3800,
+      6200
+    ],
+    "longest_asserted_frames": 128,
+    "longest_asserted_ms": 8.0,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "missed_early_CH1": [
+      1408,
+      3808,
+      6208
+    ],
+    "rate": 16000,
+    "windows": 28
+  },
+  {
+    "accepted_frames": 4160,
+    "bits": 24,
+    "case": "sustained-positive",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1600,
+        1
+      ],
+      [
+        3360,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 134,
+    "longest_asserted_ms": 8.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "negative_only_marker": 2720,
+    "pulse_on_elevated_plateau": 1600,
+    "rate": 16000,
+    "windows": 5
+  },
+  {
+    "accepted_frames": 48000,
+    "bits": 24,
+    "case": "after-positive-plateau",
+    "crossings": [
+      [
+        800,
+        1
+      ],
+      [
+        8800,
+        1
+      ],
+      [
+        16800,
+        1
+      ],
+      [
+        24800,
+        1
+      ],
+      [
+        26656,
+        1
+      ],
+      [
+        32800,
+        1
+      ],
+      [
+        34912,
+        1
+      ],
+      [
+        40800,
+        1
+      ],
+      [
+        43424,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 134,
+    "longest_asserted_ms": 8.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 13,
+    "witnesses_after_fall": [
+      {
+        "counted": false,
+        "delay_ms": 0.5,
+        "frame": 2408
+      },
+      {
+        "counted": false,
+        "delay_ms": 4,
+        "frame": 10464
+      },
+      {
+        "counted": false,
+        "delay_ms": 8,
+        "frame": 18528
+      },
+      {
+        "counted": true,
+        "delay_ms": 16,
+        "frame": 26656
+      },
+      {
+        "counted": true,
+        "delay_ms": 32,
+        "frame": 34912
+      },
+      {
+        "counted": true,
+        "delay_ms": 64,
+        "frame": 43424
+      }
+    ]
+  },
+  {
+    "accepted_frames": 3520,
+    "bits": 24,
+    "case": "long-positive-tail",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1600,
+        1
+      ],
+      [
+        2560,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 86,
+    "longest_asserted_ms": 5.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 4
+  },
+  {
+    "accepted_frames": 3200,
+    "bits": 24,
+    "case": "noisy-crossing",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1600,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 12,
+    "longest_asserted_ms": 0.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 2560,
+    "bits": 24,
+    "case": "minimum-threshold",
+    "crossings": [
+      [
+        640,
+        1
+      ],
+      [
+        1920,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 380,
+    "longest_asserted_ms": 23.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 16000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 16000,
+    "bits": 16,
+    "case": "repeated-negative-step",
+    "crossings": [
+      [
+        2800,
+        1
+      ],
+      [
+        2816,
+        0
+      ],
+      [
+        2816,
+        2
+      ],
+      [
+        2816,
+        3
+      ],
+      [
+        2816,
+        4
+      ],
+      [
+        2816,
+        5
+      ],
+      [
+        2816,
+        6
+      ],
+      [
+        2816,
+        7
+      ],
+      [
+        3400,
+        1
+      ],
+      [
+        7600,
+        1
+      ],
+      [
+        7616,
+        0
+      ],
+      [
+        7616,
+        2
+      ],
+      [
+        7616,
+        3
+      ],
+      [
+        7616,
+        4
+      ],
+      [
+        7616,
+        5
+      ],
+      [
+        7616,
+        6
+      ],
+      [
+        7616,
+        7
+      ],
+      [
+        8200,
+        1
+      ],
+      [
+        12400,
+        1
+      ],
+      [
+        12416,
+        0
+      ],
+      [
+        12416,
+        2
+      ],
+      [
+        12416,
+        3
+      ],
+      [
+        12416,
+        4
+      ],
+      [
+        12416,
+        5
+      ],
+      [
+        12416,
+        6
+      ],
+      [
+        12416,
+        7
+      ],
+      [
+        13000,
+        1
+      ]
+    ],
+    "extra": [],
+    "extra_CH1_step_returns": [
+      2800,
+      7600,
+      12400
+    ],
+    "longest_asserted_frames": 268,
+    "longest_asserted_ms": 8.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "missed_early_CH1": [
+      2816,
+      7616,
+      12416
+    ],
+    "rate": 32000,
+    "windows": 28
+  },
+  {
+    "accepted_frames": 8320,
+    "bits": 16,
+    "case": "sustained-positive",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3200,
+        1
+      ],
+      [
+        6720,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 269,
+    "longest_asserted_ms": 8.40625,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "negative_only_marker": 5440,
+    "pulse_on_elevated_plateau": 3200,
+    "rate": 32000,
+    "windows": 5
+  },
+  {
+    "accepted_frames": 96000,
+    "bits": 16,
+    "case": "after-positive-plateau",
+    "crossings": [
+      [
+        1600,
+        1
+      ],
+      [
+        17600,
+        1
+      ],
+      [
+        33600,
+        1
+      ],
+      [
+        37056,
+        1
+      ],
+      [
+        49600,
+        1
+      ],
+      [
+        53312,
+        1
+      ],
+      [
+        65600,
+        1
+      ],
+      [
+        69824,
+        1
+      ],
+      [
+        81600,
+        1
+      ],
+      [
+        86848,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 269,
+    "longest_asserted_ms": 8.40625,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 13,
+    "witnesses_after_fall": [
+      {
+        "counted": false,
+        "delay_ms": 0.5,
+        "frame": 4816
+      },
+      {
+        "counted": false,
+        "delay_ms": 4,
+        "frame": 20928
+      },
+      {
+        "counted": true,
+        "delay_ms": 8,
+        "frame": 37056
+      },
+      {
+        "counted": true,
+        "delay_ms": 16,
+        "frame": 53312
+      },
+      {
+        "counted": true,
+        "delay_ms": 32,
+        "frame": 69824
+      },
+      {
+        "counted": true,
+        "delay_ms": 64,
+        "frame": 86848
+      }
+    ]
+  },
+  {
+    "accepted_frames": 7040,
+    "bits": 16,
+    "case": "long-positive-tail",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3200,
+        1
+      ],
+      [
+        5120,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 171,
+    "longest_asserted_ms": 5.34375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 4
+  },
+  {
+    "accepted_frames": 6400,
+    "bits": 16,
+    "case": "noisy-crossing",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3200,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 24,
+    "longest_asserted_ms": 0.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 5120,
+    "bits": 16,
+    "case": "minimum-threshold",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3840,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 673,
+    "longest_asserted_ms": 21.03125,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 16000,
+    "bits": 24,
+    "case": "repeated-negative-step",
+    "crossings": [
+      [
+        2800,
+        1
+      ],
+      [
+        2816,
+        0
+      ],
+      [
+        2816,
+        2
+      ],
+      [
+        2816,
+        3
+      ],
+      [
+        2816,
+        4
+      ],
+      [
+        2816,
+        5
+      ],
+      [
+        2816,
+        6
+      ],
+      [
+        2816,
+        7
+      ],
+      [
+        3400,
+        1
+      ],
+      [
+        7600,
+        1
+      ],
+      [
+        7616,
+        0
+      ],
+      [
+        7616,
+        2
+      ],
+      [
+        7616,
+        3
+      ],
+      [
+        7616,
+        4
+      ],
+      [
+        7616,
+        5
+      ],
+      [
+        7616,
+        6
+      ],
+      [
+        7616,
+        7
+      ],
+      [
+        8200,
+        1
+      ],
+      [
+        12400,
+        1
+      ],
+      [
+        12416,
+        0
+      ],
+      [
+        12416,
+        2
+      ],
+      [
+        12416,
+        3
+      ],
+      [
+        12416,
+        4
+      ],
+      [
+        12416,
+        5
+      ],
+      [
+        12416,
+        6
+      ],
+      [
+        12416,
+        7
+      ],
+      [
+        13000,
+        1
+      ]
+    ],
+    "extra": [],
+    "extra_CH1_step_returns": [
+      2800,
+      7600,
+      12400
+    ],
+    "longest_asserted_frames": 268,
+    "longest_asserted_ms": 8.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "missed_early_CH1": [
+      2816,
+      7616,
+      12416
+    ],
+    "rate": 32000,
+    "windows": 28
+  },
+  {
+    "accepted_frames": 8320,
+    "bits": 24,
+    "case": "sustained-positive",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3200,
+        1
+      ],
+      [
+        6720,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 269,
+    "longest_asserted_ms": 8.40625,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "negative_only_marker": 5440,
+    "pulse_on_elevated_plateau": 3200,
+    "rate": 32000,
+    "windows": 5
+  },
+  {
+    "accepted_frames": 96000,
+    "bits": 24,
+    "case": "after-positive-plateau",
+    "crossings": [
+      [
+        1600,
+        1
+      ],
+      [
+        17600,
+        1
+      ],
+      [
+        33600,
+        1
+      ],
+      [
+        37056,
+        1
+      ],
+      [
+        49600,
+        1
+      ],
+      [
+        53312,
+        1
+      ],
+      [
+        65600,
+        1
+      ],
+      [
+        69824,
+        1
+      ],
+      [
+        81600,
+        1
+      ],
+      [
+        86848,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 269,
+    "longest_asserted_ms": 8.40625,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 13,
+    "witnesses_after_fall": [
+      {
+        "counted": false,
+        "delay_ms": 0.5,
+        "frame": 4816
+      },
+      {
+        "counted": false,
+        "delay_ms": 4,
+        "frame": 20928
+      },
+      {
+        "counted": true,
+        "delay_ms": 8,
+        "frame": 37056
+      },
+      {
+        "counted": true,
+        "delay_ms": 16,
+        "frame": 53312
+      },
+      {
+        "counted": true,
+        "delay_ms": 32,
+        "frame": 69824
+      },
+      {
+        "counted": true,
+        "delay_ms": 64,
+        "frame": 86848
+      }
+    ]
+  },
+  {
+    "accepted_frames": 7040,
+    "bits": 24,
+    "case": "long-positive-tail",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3200,
+        1
+      ],
+      [
+        5120,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 172,
+    "longest_asserted_ms": 5.375,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 4
+  },
+  {
+    "accepted_frames": 6400,
+    "bits": 24,
+    "case": "noisy-crossing",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3200,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 24,
+    "longest_asserted_ms": 0.75,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 3
+  },
+  {
+    "accepted_frames": 5120,
+    "bits": 24,
+    "case": "minimum-threshold",
+    "crossings": [
+      [
+        1280,
+        1
+      ],
+      [
+        3840,
+        1
+      ]
+    ],
+    "extra": [],
+    "longest_asserted_frames": 673,
+    "longest_asserted_ms": 21.03125,
+    "lost_conversions": 0,
+    "lost_windows": 0,
+    "missed": [],
+    "rate": 32000,
+    "windows": 3
+  }
+]

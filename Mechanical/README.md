@@ -2,7 +2,13 @@
 
 [Assembly steps](Rev%203/Assembly.txt) · [Illustrated guide](Cassette.pdf) · [Dimensions, fasteners and fit](Rev%203/Fit%20record.md) · [Editable Fusion archive](../V6%20Rev%203%20Mechanical.f3d)
 
-The [cassette fit project](../V6%20Mech.3mf) contains 29 parts on four black PLA plates. Use 0.4 mm nozzles and 0.16 mm layers. The [board print project](../V6%20PCB%27s.3mf) contains the motherboard, upright and glue in MicroSD reader on three plates for 0.2 mm nozzles. The [production plates](Rev%203/Print/) use black PETG. [Plate inventory and fasteners](Fit/Board%20replicas/README.md)
+The [cassette fit project](../V6%20Mech.3mf) contains 29 parts on four black PLA plates. Use 0.4 mm nozzles and 0.16 mm layers. The [board print project](../V6%20PCB%27s.3mf) contains four plates for 0.2 mm nozzles, one each for the motherboard, upright, removable MicroSD reader model and card gauge. The [production plates](Rev%203/Print/) use black PETG. [Plate inventory and fasteners](Fit/Board%20replicas/README.md)
+
+Start with the two root print projects for a presentation or cold assembly rehearsal. Use the black PETG production plates for darkness and jacket retention tests. Record the physical results on the workshop sheet below.
+
+Use the isolated FR4 nose for the unpowered plug trial. The Rev 3 solder access checks give an assembly order for stations 1 and 4 and a service path for seam pins 1, 3 and 16. [Stage 3 measurements and fabrication file](Fit/Stage%203/README.md) · [Workshop sheet](Fit/Stage%203/Workshop%20sheet.md)
+
+The underside seal trial uses four numbered frame and cap pairs. A separate station 1 frame and fork lower the FDS100 by 1.00 mm for comparison with the tallest coupon. Both H2D plates use black PETG at 0.16 mm. Physical fit and darkness are pending. [Fit archive, print plates and bench sequence](Fit/Underside%20seal%20and%20spacing/README.md)
 
 <details>
 <summary>Earlier cassette geometry and fit records</summary>

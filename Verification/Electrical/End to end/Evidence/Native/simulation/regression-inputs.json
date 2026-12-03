@@ -1,0 +1,12 @@
+{
+  "Tools/Electrical/regression/README.md": "a78b5ded1c3305e2beb1de0773a6fdddf1dcd01122afa1c0b7e6aabfb8c1c6e9",
+  "Tools/Electrical/regression/bench.py": "8ec5e6dd45e1d5c88395b5d5740aa822ad2012ba12f788b67930029333e26e8b",
+  "Tools/Electrical/regression/bias_filter.py": "cb84543c0f6e4ea22074741f6553108c7aaae9638f9a3f541ae8994d4fe88d04",
+  "Tools/Electrical/regression/interference.py": "debddc0038b69239ea1329914176b00408c0ba2bb9f4cc8ff28b1c9726d3f411",
+  "Tools/Electrical/regression/midpoint_noise.py": "dd3f7b5b0fc375e91c5b8b9258e10a6033a69fedc6c91b659b43619e6d4218d6",
+  "Tools/Electrical/regression/models.json": "411db3695e153780079ac5df14ce5e8bfddcee0eb6c3cb49d887e5213fac97cf",
+  "Tools/Electrical/regression/power.py": "2e982c838e2248afc10d0b033626b2a7f5334a3be5de3759eee3630cd234dffe",
+  "Tools/Electrical/regression/power_cases.json": "4e4973f279503329e54fefc53997edc7af21b330e2ff9b891117e87f88a63913",
+  "Tools/Electrical/regression/recovery.py": "6a750df4383f1487cf5daedc3b157015d3a4153e443eb4e7b679ea64424b52be",
+  "Tools/Electrical/regression/report.py": "688ee7018a086e3553ed0842009c39ec9c300c8385888d56ce665f8f2047ebee"
+}

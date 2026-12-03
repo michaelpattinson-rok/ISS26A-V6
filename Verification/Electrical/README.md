@@ -1,6 +1,14 @@
-# Electrical acceptance, November 30, 2026
+# Electrical verification
+
+## December 2, 2026
+
+The [December 2 detector to export verification](End%20to%20end/README.md) covers both native boards, the MicroLab builds, power transients and blind charge trials. A negative baseline excursion suppressed later channel crossings while both exports reported continuous capture. The report includes the two retrievable exports and the closed station test for this failure.
+
+## Earlier acceptance records
 
 For the December 1 single face production issue, use the [current factory package](../Factory%20review/README.md), [upright hand sequence](../../Daughterboard/README.txt) and [factory versus fitted views](../../Cool%20Images/Hand%20assembly/Actual%20size.pdf). The acceptance package below records its November source hashes.
+
+The [rear detector sensitivity comparison](Rear%20sensitivity/README.md) quantifies the 0.5 fC response, reverse bias, gain headroom and loaded loop stability. Use the [closed station 1 procedure](Improvement%20review/Station%201%20bench.md) for physical measurements.
 
 [Open the offline review](Baseline/index.html) for both schematics, 54 close-ups covering 27 regions, four copper layers per board, front and underside assembly views, native 3D and searchable component locators. [Daily commands and safe editing](../../Tools/Electrical/README.md) · [Accepted source fingerprints](setup-source-hashes.json) · [Toolchain paths](Doctor/environment.json)
 

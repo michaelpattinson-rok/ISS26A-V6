@@ -1,0 +1,7 @@
+30 days at one event/min: 43200 events and 43200 temperatures verified; 5,622,269 host and 34,764,472 waveform bytes.
+Window bytes on disk: mean 804.73, max 1563, raw fallback 2541/43200.
+10 events/s projection: host 1,389,312,320 bytes; waves 20,858,641,200 estimated, 40,512,960,070 bounded.
+Stalls 0.1 / 1 / 5 s: queue peaks [770, 7615, 32731] bytes; 10 omitted, all identified, global peak 32731.
+Nearly full: 76 missing host events, 96 missing waveforms, both footers recovered.
+Raw queue with 51 slots reached 79713 bytes with zero lost windows.
+Partial provider row, silent row loss, torn waveform, corrupt waveform, gaps, ADC error status, two run epochs, lost final window and unclosed tail all detected.

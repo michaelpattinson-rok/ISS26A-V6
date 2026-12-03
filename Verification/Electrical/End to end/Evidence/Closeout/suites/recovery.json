@@ -1,0 +1,1039 @@
+{
+  "netlist_sha256": {
+    "Motherboard": "56b1b493ad4dd477c1a2c7ef970cdeba22bdafec69bd0a3cd9e8e47661c5f22c",
+    "Daughterboard": "1da4e814c5295e23b0ed1b9056518e93318a50aa909e310c28d406e305d3caf6"
+  },
+  "libngspice_sha256": "250054ecb62f93c869e976d428f84acc34dd4daabfe42b875c702f3077ef6be3",
+  "adc": "signed differential volts; ideal sinc3 OSR 128 at 32 kS/s; no ADC quantization or clipping",
+  "cases": [
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 0,
+      "leak_nA": 1,
+      "overload_fC": 250,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            1.0001187734635482,
+            1.0005453461231442
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020554801624138985,
+            0.0023980200826515135
+          ],
+          "max_prewitness_baseline_shift_V": 0.953389742270211,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9999011624436763,
+            1.0000574057216596
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020520421650424632,
+            0.0023911727259045084
+          ],
+          "max_prewitness_baseline_shift_V": 0.025300944512283305,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999703715543815,
+            1.0000031667427318
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020611818828770033,
+            0.0024006359362137267
+          ],
+          "max_prewitness_baseline_shift_V": 0.018863779331249674,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 1.5599490469907116,
+      "first_stage_extrema_V": [
+        1.4471382389957734,
+        1.5600122347366623
+      ],
+      "shaper_extrema_V": [
+        1.5399781421270677,
+        3.135688083577392
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9977882077036444,
+            0.9990332265668724
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020597458953598613,
+            0.002402564105939502
+          ],
+          "max_prewitness_baseline_shift_V": 0.9567093258151698,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9992551066221086,
+            0.9995237425095447
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002053412689274135,
+            0.002393423383970934
+          ],
+          "max_prewitness_baseline_shift_V": 0.025281720467276877,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.999904425766722,
+            0.9999820442328416
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020619413704113243,
+            0.002402148930164633
+          ],
+          "max_prewitness_baseline_shift_V": 0.018907978794173774,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.99995207508105,
+            0.9999549526920388
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002056761572022143,
+            0.002398351433651129
+          ],
+          "max_prewitness_baseline_shift_V": 1.1843068580418942e-05,
+          "in_comparison_band": true
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            1.000000024228675,
+            1.0000000491645582
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020564574746475064,
+            0.0023980026388441917
+          ],
+          "max_prewitness_baseline_shift_V": 4.054934176426684e-13,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 25000
+    },
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 0,
+      "leak_nA": 1,
+      "overload_fC": -250,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9997087007798466,
+            0.9997732270049365
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020554801624138985,
+            0.0023980200826515135
+          ],
+          "max_prewitness_baseline_shift_V": 0.9558710484555375,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            1.0000520605568064,
+            1.0000796111289183
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020520421650424632,
+            0.0023911727259045084
+          ],
+          "max_prewitness_baseline_shift_V": 0.025339559587562514,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999594785268936,
+            0.9999919667617495
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020611818828770033,
+            0.0024006359362137267
+          ],
+          "max_prewitness_baseline_shift_V": 0.01889205981205463,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 1.5599490469907116,
+      "first_stage_extrema_V": [
+        1.5599487574754638,
+        1.6728357263519094
+      ],
+      "shaper_extrema_V": [
+        0.013711833454696933,
+        1.6166026020591522
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9987237641847627,
+            0.9997791375833902
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020597458953598613,
+            0.002402564105939502
+          ],
+          "max_prewitness_baseline_shift_V": 0.9605833388875047,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9993045776231374,
+            0.9995417856324111
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002053412689274135,
+            0.002393423383970934
+          ],
+          "max_prewitness_baseline_shift_V": 0.02534125757595198,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            1.0008268170531587,
+            1.0008779960577627
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020619413704113243,
+            0.002402148930164633
+          ],
+          "max_prewitness_baseline_shift_V": 0.01895123849235076,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.9999558920861984,
+            0.9999615084349673
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002056761572022143,
+            0.002398351433651129
+          ],
+          "max_prewitness_baseline_shift_V": 1.1860808692953157e-05,
+          "in_comparison_band": true
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            1.0000000020998887,
+            1.000000008947036
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020564574746475064,
+            0.0023980026388441917
+          ],
+          "max_prewitness_baseline_shift_V": 6.469604183268413e-13,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 25000
+    },
+    {
+      "shaper_model": "bounded",
+      "vendor_solver_failure": "ngspice failed: stderr doAnalyses: TRAN:  Timestep too small; time = 4.26143e-05, timestep = 1e-18: trouble with node \"e.xsu10.x_u4.e1#branch\" stderr run simulation(s) aborted",
+      "channel": 0,
+      "leak_nA": 75,
+      "overload_fC": 500,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.6151039776985167,
+            0.8008893791074349
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002054948134558623,
+            0.0023984778749697074
+          ],
+          "max_prewitness_baseline_shift_V": 0.9847596754826266,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9992454831672426,
+            0.9998651293981436
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020523440891784565,
+            0.002391399797005521
+          ],
+          "max_prewitness_baseline_shift_V": 0.04297487155537028,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9998152089356541,
+            0.9998618813334226
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020619588016835767,
+            0.0024009136252656385
+          ],
+          "max_prewitness_baseline_shift_V": 0.03341774207753628,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 0.07995026724070331,
+      "first_stage_extrema_V": [
+        0.0067318043736830525,
+        0.07995314565954734
+      ],
+      "shaper_extrema_V": [
+        1.5132614880277286,
+        3.134689003022254
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.6164171740749556,
+            0.8040358393535646
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002056693616363715,
+            0.002400161449924007
+          ],
+          "max_prewitness_baseline_shift_V": 0.9847954700383077,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9991796695857995,
+            0.999348617568288
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002053272259257911,
+            0.0023929113369622113
+          ],
+          "max_prewitness_baseline_shift_V": 0.042727185305841346,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9997771611053764,
+            0.9998706909338115
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002062609563877739,
+            0.002402578287641162
+          ],
+          "max_prewitness_baseline_shift_V": 0.033395681028484205,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.9999986978014475,
+            1.0000000616487401
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020574357694283013,
+            0.0023984480355670325
+          ],
+          "max_prewitness_baseline_shift_V": 2.0982706585618134e-05,
+          "in_comparison_band": true
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            1.0000001544854014,
+            1.0000009074494427
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002057432093647632,
+            0.0023984603517008783
+          ],
+          "max_prewitness_baseline_shift_V": 3.9485286543070507e-13,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 25000
+    },
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 0,
+      "leak_nA": 75,
+      "overload_fC": -500,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            1.000265546998992,
+            1.0008315497264497
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002054948134558623,
+            0.0023984778749697074
+          ],
+          "max_prewitness_baseline_shift_V": 1.0108139249784232,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            1.0001956583159766,
+            1.0005128306955473
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020523440891784565,
+            0.002391399797005521
+          ],
+          "max_prewitness_baseline_shift_V": 0.03504593098261756,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999608653288307,
+            0.9999964591915809
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020619588016835767,
+            0.0024009136252656385
+          ],
+          "max_prewitness_baseline_shift_V": 0.026424377130751152,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 0.07995026722917634,
+      "first_stage_extrema_V": [
+        0.0799497030337286,
+        0.3055901685705309
+      ],
+      "shaper_extrema_V": [
+        0.013540208882925652,
+        1.6316267278287049
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            1.0026815925513521,
+            1.0052169128919355
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020565188552668008,
+            0.0023999236580930813
+          ],
+          "max_prewitness_baseline_shift_V": 1.0141872903328073,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            1.0008868719911534,
+            1.0009839622192787
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020530857833234925,
+            0.0023922755204566133
+          ],
+          "max_prewitness_baseline_shift_V": 0.0350157496461752,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.999125006420509,
+            0.9992322830466995
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020643351302504086,
+            0.0024042469135761146
+          ],
+          "max_prewitness_baseline_shift_V": 0.026501912424502262,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.999991832680919,
+            0.999997122172785
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0020574357694283013,
+            0.0023984480355670325
+          ],
+          "max_prewitness_baseline_shift_V": 1.6595648728540274e-05,
+          "in_comparison_band": true
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            1.0000001357784996,
+            1.0000008533967495
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.002057432093647632,
+            0.0023984603517008783
+          ],
+          "max_prewitness_baseline_shift_V": 1.1654218237750266e-12,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 25000
+    },
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 1,
+      "leak_nA": 10,
+      "overload_fC": 250,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9996496282393627,
+            0.999715213760062
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018126296886546809,
+            0.002016164583202464
+          ],
+          "max_prewitness_baseline_shift_V": 0.9282247626024638,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9993332632084673,
+            0.9997049478452318
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018023700566770777,
+            0.0020039789237870035
+          ],
+          "max_prewitness_baseline_shift_V": 0.0022137736963966826,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999982248680346,
+            1.0000036198203226
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018143836539750797,
+            0.0020161906009221135
+          ],
+          "max_prewitness_baseline_shift_V": 0.0030798548287782946,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 1.5799490323157903,
+      "first_stage_extrema_V": [
+        1.4751584612221567,
+        1.5801646009945418
+      ],
+      "shaper_extrema_V": [
+        1.5752417621570167,
+        3.135614717611445
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.999824361251293,
+            1.0013424694624111
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018140625764077733,
+            0.00201774082027739
+          ],
+          "max_prewitness_baseline_shift_V": 0.9302099642350988,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9988752295179033,
+            0.9988904141106881
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001803986117147693,
+            0.0020061609341426347
+          ],
+          "max_prewitness_baseline_shift_V": 0.0021994996870542682,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9994750529227955,
+            0.9994959415073507
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018172354391540787,
+            0.002019517566959915
+          ],
+          "max_prewitness_baseline_shift_V": 0.0030814509582464404,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.9999769989331154,
+            0.9999937604059546
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018134087537703867,
+            0.0020162113590584518
+          ],
+          "max_prewitness_baseline_shift_V": 0.0014469421952344136,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            0.9999893479376392,
+            0.9999982413481757
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018133722869572125,
+            0.0020161691644861868
+          ],
+          "max_prewitness_baseline_shift_V": 1.8920004250388305e-05,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 160000
+    },
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 1,
+      "leak_nA": 10,
+      "overload_fC": -250,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9999471238383821,
+            1.000044519362597
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018126296886546809,
+            0.002016164583202464
+          ],
+          "max_prewitness_baseline_shift_V": 0.9308756652163704,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9995177914310671,
+            0.9996885669497337
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018023700566770777,
+            0.0020039789237870035
+          ],
+          "max_prewitness_baseline_shift_V": 0.0022162266448142553,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999886017097348,
+            0.9999996530310653
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018143836539750797,
+            0.0020161906009221135
+          ],
+          "max_prewitness_baseline_shift_V": 0.0030798071003885984,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 1.5799490323157903,
+      "first_stage_extrema_V": [
+        1.5798611901385928,
+        1.6847021370013378
+      ],
+      "shaper_extrema_V": [
+        0.013791366517230279,
+        1.5847413494460736
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9979147081562566,
+            0.9982726151598382
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018140625764077733,
+            0.00201774082027739
+          ],
+          "max_prewitness_baseline_shift_V": 0.935080037193807,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9988622573101139,
+            0.9988813898152868
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001803986117147693,
+            0.0020061609341426347
+          ],
+          "max_prewitness_baseline_shift_V": 0.0021974610525238056,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9988446371153474,
+            0.9988545575619661
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018172354391540787,
+            0.002019517566959915
+          ],
+          "max_prewitness_baseline_shift_V": 0.00307858520558269,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.999958975529695,
+            0.9999935823929504
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018134087537703867,
+            0.0020162113590584518
+          ],
+          "max_prewitness_baseline_shift_V": 0.0014469197810083087,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            0.9999857338261063,
+            0.9999981032405327
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018133722869572125,
+            0.0020161691644861868
+          ],
+          "max_prewitness_baseline_shift_V": 1.8919745327679728e-05,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 160000
+    },
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 1,
+      "leak_nA": 600,
+      "overload_fC": 500,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            0.9993435523220404,
+            0.999630635775448
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018126295774330207,
+            0.002016164428411536
+          ],
+          "max_prewitness_baseline_shift_V": 0.9958068547775182,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9989701842320022,
+            0.9991358303554271
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018023698468229068,
+            0.002003978883001372
+          ],
+          "max_prewitness_baseline_shift_V": 0.004429269552282983,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            1.0000004145424044,
+            1.0000013675933561
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001814382747748185,
+            0.002016189744531685
+          ],
+          "max_prewitness_baseline_shift_V": 0.006159697287225352,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 1.5799490323157903,
+      "first_stage_extrema_V": [
+        1.3705376815991375,
+        1.5803496427529047
+      ],
+      "shaper_extrema_V": [
+        1.56944823135046,
+        3.135865935290323
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            1.0002677923821695,
+            1.0013308184164538
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001813539558209489,
+            0.002017099988088392
+          ],
+          "max_prewitness_baseline_shift_V": 0.9967214628818695,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9999833882576395,
+            1.0000305660279039
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018022265326069844,
+            0.0020042300908596333
+          ],
+          "max_prewitness_baseline_shift_V": 0.004393890579646016,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999403401433912,
+            0.9999812306987216
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018150890755782034,
+            0.0020171175523051553
+          ],
+          "max_prewitness_baseline_shift_V": 0.006157842348022621,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.999968391982796,
+            0.9999951883772924
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018134055719807615,
+            0.0020162087008874273
+          ],
+          "max_prewitness_baseline_shift_V": 0.0028938785722907095,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            0.999991845501151,
+            0.9999993555951847
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001813372364340519,
+            0.0020161693390317315
+          ],
+          "max_prewitness_baseline_shift_V": 3.7839929959506986e-05,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 160000
+    },
+    {
+      "shaper_model": "TI",
+      "vendor_solver_failure": null,
+      "channel": 1,
+      "leak_nA": 600,
+      "overload_fC": -500,
+      "late_shaper_model": "bounded",
+      "short_horizon_bounded_crosscheck": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            1.0001848979071286,
+            1.0005156339638526
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018126295774330207,
+            0.002016164428411536
+          ],
+          "max_prewitness_baseline_shift_V": 0.9998455030311251,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9996933832248648,
+            0.9999569146543807
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018023698468229068,
+            0.002003978883001372
+          ],
+          "max_prewitness_baseline_shift_V": 0.004436656504212344,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.9999812599317287,
+            0.999997235659739
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001814382747748185,
+            0.002016189744531685
+          ],
+          "max_prewitness_baseline_shift_V": 0.006167519273766235,
+          "in_comparison_band": false
+        }
+      ],
+      "first_stage_DC_V": 1.5799490323157903,
+      "first_stage_extrema_V": [
+        1.5797427673888107,
+        1.7896420917182236
+      ],
+      "shaper_extrema_V": [
+        0.013538113791055267,
+        1.5884490820725903
+      ],
+      "witness": [
+        {
+          "gap_us": 80,
+          "amplitude_fraction_range": [
+            1.0014583663007115,
+            1.001971915417561
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001813539558209489,
+            0.002017099988088392
+          ],
+          "max_prewitness_baseline_shift_V": 1.0036819283610294,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 420,
+          "amplitude_fraction_range": [
+            0.9999433260817789,
+            0.9999675810258859
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018022265326069844,
+            0.0020042300908596333
+          ],
+          "max_prewitness_baseline_shift_V": 0.004397928313700441,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 1450,
+          "amplitude_fraction_range": [
+            0.999973045283411,
+            0.9999883734046722
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018150890755782034,
+            0.0020171175523051553
+          ],
+          "max_prewitness_baseline_shift_V": 0.00616323147497475,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 25000,
+          "amplitude_fraction_range": [
+            0.999951481040431,
+            0.99999337025533
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.0018134055719807615,
+            0.0020162087008874273
+          ],
+          "max_prewitness_baseline_shift_V": 0.0028975534001608122,
+          "in_comparison_band": false
+        },
+        {
+          "gap_us": 160000,
+          "amplitude_fraction_range": [
+            0.9999843115849828,
+            0.999997444285245
+          ],
+          "nominal_signed_witness_peak_V": [
+            0.001813372364340519,
+            0.0020161693390317315
+          ],
+          "max_prewitness_baseline_shift_V": 3.788800318518516e-05,
+          "in_comparison_band": true
+        }
+      ],
+      "first_tested_gap_staying_in_band_us": 160000
+    }
+  ],
+  "models": {
+    "OPA365": {
+      "library_sha256": "cc95b072dc92d3730f2d8c292a6657273d5007ceaaa62f7f504d2256ac722fc8",
+      "output_min_max_V": [
+        0.004940435381379684,
+        3.148108328406536
+      ]
+    },
+    "OPAx320": {
+      "library_sha256": "a3ecb23eb81d73b9d03cc4d44ef0e06ffdaadc995301bad1cb4882ba8a0f3b8c",
+      "output_min_max_V": [
+        0.013449294991842555,
+        3.142550090438363
+      ]
+    }
+  },
+  "plugins": {
+    "analog.cm": "c56a544ca77e070dc54029d3b11bf6783ba9fab23e104a97053c47a83b371832",
+    "xtradev.cm": "22d2b2f6acc5a298e4abe07bac6d96469840bab38026ee46c954e535b0ce5766"
+  },
+  "comparison": "5% amplitude across 128 phases and 5% of minimum nominal witness peak baseline; characterization only"
+}

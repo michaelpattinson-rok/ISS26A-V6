@@ -1,0 +1,22 @@
+# Rev 3 workshop measurement sheet
+
+Build ______  Date ______  Operator ______  Photos and capture folder ______
+
+Use dummy leads for rehearsals. The four detector pairs equip one instrument. Keep the second budgeted PCB pair available for service checks. [Measured geometry and equipment](README.md) · [Individual fillet and meter record](../../Rev%203/Assembly.txt)
+
+| Trial | Record | Pass condition |
+|---|---|---|
+| **1. Finished nose, unpowered host** | Host/plug IDs ______  FR4 thickness ______  Seating depth ______  Photos ______ | Inspect the female key and all male positions. Complete pin 17 is absent, 18 is present and meters to host ground, 19 through 22 stay reserved. Inspect both solder rows. Seat and withdraw by hand without force or bent pins. Use the short coupon only at an accessible socket. |
+| **2. Complete card and J4** | Rail fit ______  Cap gap ______  Axial play/load path ______  Card latch ______ | Full finished card traverses both guides. The cap closes without shifting the seated plug. Identify what restrains the card. With it withdrawn, unlock J4, remove/refit the actual microSD and relock without touching nearby parts or flexing the PCB. |
+| **3. Bracket and screws** | M4 finished slot width ______  M1.4 screw OD ______  M1.4/M2.5 heads, nuts and drive ______  Insert OD/length ______  M3/M4 offset ______ | Try both slot ends on the bare upright with the actual screw. With M3 located and the M4 screw centered in its restraint, the upright stays flat. Seat M1.4 × 5 through each PCB and M2.5 × 6 at the mechanical joints. Check engagement, tip clearance, driver reach and a sacrificial insert. |
+| **4. Isolated seam coupons** | Tip diameters at 0/4/8/18/26/50 mm ______  Braid width ______  Flux ______  Results 1.80/2.30 ______ | Try each base with its own upright. At 26° and zero yaw reach both lands with tip and wick. Photograph all 18 fillets. Record 18 end to end resistances and all 153 unlike pairs for isolation. Wick/remake pins 1, 9 and 18 and repeat both sets. |
+| **5. Populated seam and service** | 18 photos ______  Nine signals and common ground ______  Rework 1/3/16 ______ | Work in the open holder. Mark every fillet individually. On a dummy populated assembly rehearse tip, braid and withdrawal. The measured 26° service path needs the shutter, restraint, negative Y shell and affected frame out. Pins 1/3 use frame 1, pin 16 uses frame 3. Support and free all five detector tails before lifting a wired frame. |
+| **6. Black PETG at 18.30 mm** | Spool ______  Jacket ODs ______  PP thickness ______  Pilot ______  Coupon play ______ | Clear slot and first layer bore support. Slide the cap bare, then around dummy jackets. Retain the lower ceramic and keyed upper flange before forming leads. Leave the first 1.25 mm straight. Load PP on both ledges. Secure all four corners, invert over a tray and reopen without lead contact or escape. |
+| **7. Wire and close** | S1 G/S4 A photos ______  Later joints ______  Jacket marks before/after ______  Tape ______ | Solder 1 and 4 before 2 and 3. Reach S1 G from positive Y and S4 A from negative Y. Check the actual tip, wick and sightline. Inspect all upper and lower fillets before upper caps. Tape jackets to fixed shoulders. Cycle each shell over two wired frames. Check for root movement, pinches, cap lift and tape imprints. Station 4 keeps both detectors and an empty rail. |
+| **8. Dark measurement** | Temperature/bias ______  Lamp/opaque control ______  Idle/write capture IDs ______  Resolution ______ | Electrical verifies lamp response on all eight channels. With the cassette closed, illuminate one exit at a time. Record covered, lit and covered intervals against an independent opaque cover. Repeat after retaping and during card writes. Apply Main's agreed acceptance limit. |
+
+**Conditional 17.30 mm trial.** Use the matching short frame and fork, fresh dummy legs, the same tallest coupon and lower cap. Record package datum ______, guard to coupon ______, A to G ______ and retention ______. Keep 18.30 mm if fit or optical acceptance is unresolved.
+
+## Electrical bench record
+
+Before ordering, supply actual connector/key, J4 clearance and seam coupon results. After assembly, supply joint photos and readings, detector routes, tape configuration, service notes and dark capture IDs. [Station 1 capture conditions](../../../Verification/Electrical/Improvement%20review/Station%201%20bench.md)

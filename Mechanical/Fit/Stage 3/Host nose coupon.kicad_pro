@@ -1,0 +1,4 @@
+{
+  "meta": {"filename": "Host nose coupon.kicad_pro", "version": 3},
+  "board": {"design_settings": {"rules": {"min_copper_edge_clearance": 0.25}}}
+}

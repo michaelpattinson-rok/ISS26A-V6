@@ -1,0 +1,411 @@
+{
+  "dirty_electrical": [
+    " M \"Firmware/Data replay.md\"",
+    " M Firmware/README.md",
+    " M Firmware/replay.py",
+    " M \"Motherboard/Build budget.txt\"",
+    " M Motherboard/Motherboard.kicad_pcb",
+    " M \"Motherboard/Parts and interfaces.md\"",
+    " M Tools/Electrical/README.md",
+    " M Tools/Electrical/workspace.py",
+    "?? Firmware/Capture/",
+    "?? Firmware/MicroLab/V6Acquisition/",
+    "?? Firmware/Recovery.md",
+    "?? Firmware/bench_capacity.py",
+    "?? Firmware/bench_efficiency.py",
+    "?? Firmware/bench_timing.py",
+    "?? Firmware/recover.py",
+    "?? Firmware/recovery/",
+    "?? Firmware/tagged_charge.py",
+    "?? Tools/Electrical/input_clearance.py",
+    "?? Tools/Electrical/regression/",
+    "?? Tools/Electrical/trace_inventory.py"
+  ],
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "results": {
+    "build-split": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Tools/Electrical/check_build_split.py",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f"
+      ],
+      "log": "build-split.log",
+      "returncode": 0,
+      "seconds": 0.04
+    },
+    "check_charge": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_charge.py"
+      ],
+      "log": "check_charge.log",
+      "returncode": 0,
+      "seconds": 1.11
+    },
+    "check_frames": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_frames.py"
+      ],
+      "log": "check_frames.log",
+      "returncode": 0,
+      "seconds": 0.2
+    },
+    "check_pipeline": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_pipeline.py"
+      ],
+      "log": "check_pipeline.log",
+      "returncode": 0,
+      "seconds": 4.51
+    },
+    "check_recovery": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_recovery.py"
+      ],
+      "log": "check_recovery.log",
+      "returncode": 0,
+      "seconds": 3.0
+    },
+    "check_setup": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_setup.py"
+      ],
+      "log": "check_setup.log",
+      "returncode": 0,
+      "seconds": 0.28
+    },
+    "check_timing": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_timing.py"
+      ],
+      "log": "check_timing.log",
+      "returncode": 0,
+      "seconds": 0.42
+    },
+    "doctor": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Tools/Electrical/ee",
+        "doctor"
+      ],
+      "gates": {
+        "configuration": {
+          "status": "passed"
+        },
+        "doctor": {
+          "status": "passed"
+        },
+        "production hash guard": {
+          "status": "passed"
+        }
+      },
+      "log": "doctor.log",
+      "returncode": 0,
+      "run": ".tools/electrical/runs/20261202-181143-doctor-114de0",
+      "seconds": 3.7,
+      "versions": {
+        "KiCad": "10.0.8",
+        "macOS": "27.2.1",
+        "uv": "uv 0.13.5 (46776a95d 2026-10-21 aarch64-apple-darwin)"
+      }
+    },
+    "extended": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Tools/Electrical/ee",
+        "simulate",
+        "--extended"
+      ],
+      "gates": {
+        "Daughterboard geometry": {
+          "status": "passed"
+        },
+        "Daughterboard netlist": {
+          "status": "passed"
+        },
+        "Motherboard geometry": {
+          "status": "passed"
+        },
+        "Motherboard netlist": {
+          "status": "passed"
+        },
+        "bias_filter": {
+          "status": "passed"
+        },
+        "checkpoint": {
+          "status": "passed"
+        },
+        "configuration": {
+          "status": "passed"
+        },
+        "extended summary": {
+          "status": "passed"
+        },
+        "interference": {
+          "status": "passed"
+        },
+        "midpoint_noise": {
+          "status": "passed"
+        },
+        "noise": {
+          "status": "passed"
+        },
+        "power": {
+          "status": "passed"
+        },
+        "production hash guard": {
+          "status": "passed"
+        },
+        "receiver": {
+          "status": "passed"
+        },
+        "recovery": {
+          "status": "passed"
+        },
+        "sweeps": {
+          "status": "passed"
+        }
+      },
+      "log": "extended.log",
+      "returncode": 0,
+      "run": ".tools/electrical/runs/20261202-181146-simulate-b50931",
+      "seconds": 279.37,
+      "versions": {
+        "KiCad": "10.0.8",
+        "macOS": "27.2.1",
+        "uv": "uv 0.13.5 (46776a95d 2026-10-21 aarch64-apple-darwin)"
+      }
+    },
+    "isolated-loop": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Verification/Electrical/Improvement review/stability.py",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/tmp/v6-closeout/suites/ideal-loop.csv"
+      ],
+      "log": "isolated-loop.log",
+      "returncode": 0,
+      "seconds": 0.08
+    },
+    "iss300-16": {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/build_provider.py",
+        "--bits",
+        "16",
+        "--clean"
+      ],
+      "log": "iss300-16.log",
+      "returncode": 0,
+      "seconds": 14.84
+    },
+    "iss300-24": {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/build_provider.py",
+        "--bits",
+        "24",
+        "--clean"
+      ],
+      "log": "iss300-24.log",
+      "returncode": 0,
+      "seconds": 13.64
+    },
+    "native-evidence": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Verification/Electrical/End to end/preserve.py",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/tmp/v6-closeout/suites",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181146-simulate-b50931"
+      ],
+      "log": "native-evidence.log",
+      "returncode": 0,
+      "seconds": 0.22
+    },
+    "rate-shaping": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Verification/Electrical/Rear sensitivity/shaping.py",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181146-simulate-b50931"
+      ],
+      "log": "rate-shaping.log",
+      "returncode": 0,
+      "seconds": 6.66
+    },
+    "rear-sensitivity": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Verification/Electrical/Rear sensitivity/compare.py"
+      ],
+      "log": "rear-sensitivity.log",
+      "returncode": 0,
+      "seconds": 59.51
+    },
+    "recovery-month": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tests/check_recovery.py",
+        "--month"
+      ],
+      "log": "recovery-month.log",
+      "returncode": 0,
+      "seconds": 11.63
+    },
+    "replay": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/replay.py"
+      ],
+      "log": "replay.log",
+      "returncode": 0,
+      "seconds": 9.98
+    },
+    "review": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Tools/Electrical/ee",
+        "review"
+      ],
+      "gates": {
+        "CAM": {
+          "status": "passed"
+        },
+        "Daughterboard DRC": {
+          "status": "passed"
+        },
+        "Daughterboard ERC": {
+          "status": "passed"
+        },
+        "Daughterboard assembly": {
+          "status": "passed"
+        },
+        "Daughterboard drills": {
+          "status": "passed"
+        },
+        "Daughterboard geometry": {
+          "status": "passed"
+        },
+        "Daughterboard gerbers": {
+          "status": "passed"
+        },
+        "Daughterboard netlist": {
+          "status": "passed"
+        },
+        "Daughterboard render": {
+          "status": "passed"
+        },
+        "Motherboard DRC": {
+          "status": "passed"
+        },
+        "Motherboard ERC": {
+          "status": "passed"
+        },
+        "Motherboard assembly": {
+          "status": "passed"
+        },
+        "Motherboard drills": {
+          "status": "passed"
+        },
+        "Motherboard geometry": {
+          "status": "passed"
+        },
+        "Motherboard gerbers": {
+          "status": "passed"
+        },
+        "Motherboard netlist": {
+          "status": "passed"
+        },
+        "Motherboard render": {
+          "status": "passed"
+        },
+        "capacity": {
+          "status": "passed"
+        },
+        "checkpoint": {
+          "status": "passed"
+        },
+        "configuration": {
+          "status": "passed"
+        },
+        "electrical": {
+          "status": "passed"
+        },
+        "inspection sheets": {
+          "status": "passed"
+        },
+        "joint": {
+          "status": "passed"
+        },
+        "lower fit": {
+          "status": "passed"
+        },
+        "noise": {
+          "status": "passed"
+        },
+        "production hash guard": {
+          "status": "passed"
+        },
+        "receiver": {
+          "status": "passed"
+        },
+        "sweeps": {
+          "status": "passed"
+        },
+        "upright fit": {
+          "status": "passed"
+        }
+      },
+      "log": "review.log",
+      "returncode": 0,
+      "run": ".tools/electrical/runs/20261202-181626-review-255d6f",
+      "seconds": 154.13,
+      "versions": {
+        "KiCad": "10.0.8",
+        "macOS": "27.2.1",
+        "uv": "uv 0.13.5 (46776a95d 2026-10-21 aarch64-apple-darwin)"
+      }
+    },
+    "standalone-sdk": {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Verification/Electrical/End to end/run_checks.py",
+        "--sdk-only",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/tmp/v6-closeout/suites"
+      ],
+      "log": "standalone-sdk.log",
+      "returncode": 0,
+      "seconds": 1.99
+    },
+    "supplementary": {
+      "command": [
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python",
+        "-B",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Verification/Electrical/Improvement review/reproduce.py",
+        "/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/tmp/v6-closeout/suites/supplementary"
+      ],
+      "log": "supplementary.log",
+      "returncode": 0,
+      "seconds": 19.78
+    }
+  },
+  "revision": "c519e9398a7e66a48bf9c9f9b53a041e0e8f3b44",
+  "source_changes_during_run": []
+}

@@ -1,0 +1,219 @@
+{
+  "case": "Synthetic only. The instrument sheet remains blank.",
+  "rejected": [
+    "blank",
+    "bias mismatch",
+    "zero capacitance",
+    "changed diode ID"
+  ],
+  "results": [
+    {
+      "device": "fixture-1",
+      "station": 1,
+      "channel": 1,
+      "model_C": 25,
+      "measurement": {
+        "measured_C": 25.0,
+        "feed_V": 4.99,
+        "diode_V": 4.974950000000001,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 5.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 280.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 5.0,
+      "rms_mV": 2.2607480948026915,
+      "sigma_fC": [
+        0.45361932905822977,
+        0.4965344393764934
+      ]
+    },
+    {
+      "device": "fixture-2",
+      "station": 2,
+      "channel": 3,
+      "model_C": 25,
+      "measurement": {
+        "measured_C": 25.0,
+        "feed_V": 4.99,
+        "diode_V": 4.9599,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 10.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 350.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 10.0,
+      "rms_mV": 2.516638559488216,
+      "sigma_fC": [
+        0.5218407881102597,
+        0.5671083918849725
+      ]
+    },
+    {
+      "device": "fixture-3",
+      "station": 3,
+      "channel": 5,
+      "model_C": 25,
+      "measurement": {
+        "measured_C": 25.0,
+        "feed_V": 4.99,
+        "diode_V": 4.9358200000000005,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 18.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 415.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 18.0,
+      "rms_mV": 2.8440982307541187,
+      "sigma_fC": [
+        0.5989818894611836,
+        0.6492278139419154
+      ]
+    },
+    {
+      "device": "fixture-4",
+      "station": 4,
+      "channel": 7,
+      "model_C": 25,
+      "measurement": {
+        "measured_C": 25.0,
+        "feed_V": 4.99,
+        "diode_V": 4.8997,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 30.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 520.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 30.0,
+      "rms_mV": 3.2938181520455942,
+      "sigma_fC": [
+        0.7119907804158249,
+        0.7681498730828845
+      ]
+    },
+    {
+      "device": "fixture-1",
+      "station": 1,
+      "channel": 1,
+      "model_C": 55,
+      "measurement": {
+        "measured_C": 55.0,
+        "feed_V": 4.99,
+        "diode_V": 4.8395,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 50.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 400.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 50.0,
+      "rms_mV": 3.707494636311989,
+      "sigma_fC": [
+        0.7219703120497131,
+        0.799331121892959
+      ]
+    },
+    {
+      "device": "fixture-2",
+      "station": 2,
+      "channel": 3,
+      "model_C": 55,
+      "measurement": {
+        "measured_C": 55.0,
+        "feed_V": 4.99,
+        "diode_V": 4.6589,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 110.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 470.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 110.0,
+      "rms_mV": 4.916989193644049,
+      "sigma_fC": [
+        0.934594008966948,
+        1.0438543342453954
+      ]
+    },
+    {
+      "device": "fixture-3",
+      "station": 3,
+      "channel": 5,
+      "model_C": 55,
+      "measurement": {
+        "measured_C": 55.0,
+        "feed_V": 4.99,
+        "diode_V": 4.388,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 200.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 535.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 200.0,
+      "rms_mV": 6.274711373921781,
+      "sigma_fC": [
+        1.169127204219753,
+        1.3158263301437403
+      ]
+    },
+    {
+      "device": "fixture-4",
+      "station": 4,
+      "channel": 7,
+      "model_C": 55,
+      "measurement": {
+        "measured_C": 55.0,
+        "feed_V": 4.99,
+        "diode_V": 3.9365,
+        "bias_uncertainty_V": 0.01,
+        "dark_nA": 350.5,
+        "empty_nA": 0.5,
+        "current_uncertainty_nA": 0.1,
+        "cap_pF": 640.0,
+        "cap_uncertainty_pF": 3.0,
+        "lcr_Hz": 100000.0,
+        "lcr_mV": 10.0
+      },
+      "instrument_and_run": "Synthetic paired mapping check",
+      "net_dark_nA": 350.0,
+      "rms_mV": 8.005821570516375,
+      "sigma_fC": [
+        1.483638774116136,
+        1.6772981260865487
+      ]
+    }
+  ]
+}

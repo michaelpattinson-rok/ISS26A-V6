@@ -1,0 +1,103 @@
+{
+  "status": "archived exports and hashes verified; trigger rearm gate failed",
+  "native_suite_commands": 18,
+  "extra_native_library": "passed",
+  "completed_noise_cases": 19,
+  "capture_source_hashes": 29,
+  "initial_sources": 118,
+  "changed_sources_since_snapshot": [],
+  "changed_production_board_or_firmware_sources": [],
+  "archived_native_file_hashes": 34,
+  "archived_exports_reopened": {
+    "record": {
+      "scope": "ee26120200000000000000002c010000.1",
+      "crossings": 1204,
+      "accepted_frames": 670256,
+      "controls": 10,
+      "footer": "closed"
+    },
+    "step-flat": {
+      "scope": "ee26120200000000000000006f020000.1",
+      "crossings": 5,
+      "accepted_frames": 8192,
+      "controls": 1,
+      "footer": "closed",
+      "marked_witnesses": [
+        {
+          "frame": 1000,
+          "rear_crossed": true,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 4000,
+          "rear_crossed": true,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 5000,
+          "rear_crossed": true,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 6000,
+          "rear_crossed": true,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 7000,
+          "rear_crossed": true,
+          "stored_CH1": 314573
+        }
+      ]
+    },
+    "step-excursion": {
+      "scope": "ee26120200000000000000006f020000.1",
+      "crossings": 2,
+      "accepted_frames": 8192,
+      "controls": 5,
+      "footer": "closed",
+      "marked_witnesses": [
+        {
+          "frame": 1000,
+          "rear_crossed": true,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 4000,
+          "rear_crossed": false,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 5000,
+          "rear_crossed": false,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 6000,
+          "rear_crossed": false,
+          "stored_CH1": 314573
+        },
+        {
+          "frame": 7000,
+          "rear_crossed": false,
+          "stored_CH1": 314573
+        }
+      ]
+    }
+  },
+  "independently_compared_signed_values_in_marked_step_windows": 5120,
+  "electrical_files": {
+    "analog.py": "b736b9ea6c973052a9691d1bbf931acd17f90c22be76cf2254dcf9651d847d82",
+    "challenges.py": "9b7c19ca9ecc880d9a3598e462fcc36fb18ed5a84f36e8274383dd0c857571de",
+    "noisy_chain.py": "f7b26331611bd40ec6b7249e936d888a321aae612fd15e59fc73bac6273051de",
+    "preserve.py": "988ed60d3a30ff8e0965a5da7395b4687ad39e7edd8f424c90d445ec197ce91b",
+    "run_checks.py": "2a68cb409cbe51705ece25ef0800422df6b318be5092c70103ea3ab939f7af0f",
+    "capture_fixture.cpp": "af9df781e889c97bdae3397b9c65285b9209e99aaf192f8b59fc2c7c16ab6ef4"
+  },
+  "native_results": {
+    "original_suites_exit_code": 0,
+    "standalone_sdk_exit_code": 0,
+    "blind_suite_exit_code": 1,
+    "failed_gate": "rearm_after_excursion"
+  }
+}

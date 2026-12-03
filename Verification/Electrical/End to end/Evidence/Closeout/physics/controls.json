@@ -1,0 +1,662 @@
+{
+  "reference": {
+    "primaries": 24800,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 334,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 5,
+        "live_deposits": 5,
+        "matched": 3,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 17,
+        "live_deposits": 17,
+        "matched": 0,
+        "unmatched_crossings": 77
+      },
+      {
+        "channel": 2,
+        "deposits": 3,
+        "live_deposits": 3,
+        "matched": 1,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 19,
+        "live_deposits": 19,
+        "matched": 1,
+        "unmatched_crossings": 79
+      },
+      {
+        "channel": 4,
+        "deposits": 2,
+        "live_deposits": 2,
+        "matched": 1,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 26,
+        "live_deposits": 26,
+        "matched": 1,
+        "unmatched_crossings": 83
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 17,
+        "live_deposits": 17,
+        "matched": 0,
+        "unmatched_crossings": 83
+      }
+    ],
+    "threshold_events": 329
+  },
+  "blank": {
+    "primaries": 0,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 328,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 77
+      },
+      {
+        "channel": 2,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 79
+      },
+      {
+        "channel": 4,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 84
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 83
+      }
+    ],
+    "threshold_events": 323
+  },
+  "quiet": {
+    "primaries": 24800,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 15,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 5,
+        "live_deposits": 5,
+        "matched": 3,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 17,
+        "live_deposits": 17,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 2,
+        "deposits": 3,
+        "live_deposits": 3,
+        "matched": 1,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 19,
+        "live_deposits": 19,
+        "matched": 2,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 4,
+        "deposits": 2,
+        "live_deposits": 2,
+        "matched": 1,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 26,
+        "live_deposits": 26,
+        "matched": 3,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 17,
+        "live_deposits": 17,
+        "matched": 0,
+        "unmatched_crossings": 0
+      }
+    ],
+    "threshold_events": 10
+  },
+  "quiet_blank": {
+    "primaries": 0,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 5,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 2,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 4,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      }
+    ],
+    "threshold_events": 0
+  },
+  "warm": {
+    "primaries": 24800,
+    "frames": 3314,
+    "stop_reason": 1,
+    "recovered_windows": 343,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 5,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 17,
+        "live_deposits": 1,
+        "matched": 0,
+        "unmatched_crossings": 106
+      },
+      {
+        "channel": 2,
+        "deposits": 3,
+        "live_deposits": 1,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 19,
+        "live_deposits": 1,
+        "matched": 0,
+        "unmatched_crossings": 99
+      },
+      {
+        "channel": 4,
+        "deposits": 2,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 26,
+        "live_deposits": 2,
+        "matched": 0,
+        "unmatched_crossings": 57
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 17,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 89
+      }
+    ],
+    "threshold_events": 351
+  },
+  "polymer_guide": {
+    "primaries": 24800,
+    "frames": 909,
+    "stop_reason": 1,
+    "recovered_windows": 233,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 7,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 61
+      },
+      {
+        "channel": 1,
+        "deposits": 21,
+        "live_deposits": 1,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 2,
+        "deposits": 3,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 63
+      },
+      {
+        "channel": 3,
+        "deposits": 18,
+        "live_deposits": 1,
+        "matched": 1,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 4,
+        "deposits": 4,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 58
+      },
+      {
+        "channel": 5,
+        "deposits": 24,
+        "live_deposits": 1,
+        "matched": 1,
+        "unmatched_crossings": 1
+      },
+      {
+        "channel": 6,
+        "deposits": 2,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 65
+      },
+      {
+        "channel": 7,
+        "deposits": 18,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      }
+    ],
+    "threshold_events": 250
+  },
+  "electric_only": {
+    "primaries": 0,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 5,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 2,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 4,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      }
+    ],
+    "threshold_events": 0
+  },
+  "magnetic_only": {
+    "primaries": 0,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 5,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 2,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 4,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      }
+    ],
+    "threshold_events": 0
+  },
+  "buck_only": {
+    "primaries": 0,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 5,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 2,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 4,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      }
+    ],
+    "threshold_events": 0
+  },
+  "write_only": {
+    "primaries": 0,
+    "frames": 128000,
+    "stop_reason": 0,
+    "recovered_windows": 324,
+    "clipped": 0,
+    "channels": [
+      {
+        "channel": 0,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 1,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 77
+      },
+      {
+        "channel": 2,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 3,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 79
+      },
+      {
+        "channel": 4,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 5,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 83
+      },
+      {
+        "channel": 6,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 0
+      },
+      {
+        "channel": 7,
+        "deposits": 0,
+        "live_deposits": 0,
+        "matched": 0,
+        "unmatched_crossings": 80
+      }
+    ],
+    "threshold_events": 319
+  }
+}

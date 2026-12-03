@@ -1,0 +1,23 @@
+{
+  "row_bytes": 62,
+  "cut_count": 63,
+  "intact_second_row_lost_at_prefixes": [],
+  "bad_batch": {
+    "rejected_rows": 1,
+    "retained_events": [
+      [
+        1,
+        1
+      ]
+    ],
+    "accepted_packet_numbers": [
+      1
+    ]
+  },
+  "channel_swap": {
+    "crc_or_index_error": 0,
+    "first_bad": null,
+    "bytes_match_swapped": true,
+    "bytes_match_original": false
+  }
+}

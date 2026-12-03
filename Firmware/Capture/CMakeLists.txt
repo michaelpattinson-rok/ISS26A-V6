@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.17)
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+    include($ENV{PICO_SDK_PATH}/external/pico_sdk_import.cmake)
+    project(v6_capture C CXX ASM)
+    pico_sdk_init()
+endif()
+
+add_library(v6_capture STATIC capture.c adc_setup.c frame.c window_queue.c records.c context.cpp acquisition.cpp storage.cpp)
+target_include_directories(v6_capture PUBLIC .)
+target_link_libraries(v6_capture PUBLIC hardware_dma hardware_gpio hardware_spi)
+target_compile_options(v6_capture PRIVATE -Wall -Wextra -Werror)

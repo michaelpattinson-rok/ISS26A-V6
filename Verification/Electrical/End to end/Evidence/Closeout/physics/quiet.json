@@ -1,0 +1,145 @@
+{
+  "transport": {
+    "engine": "geant4",
+    "material_boxes": 1730,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$"
+  },
+  "electrostatic": [
+    {
+      "pitch_mm": 4,
+      "iterations": 87,
+      "field_axis": "Y",
+      "relative_projected_field": [
+        -0.16182604593132657,
+        -0.34170440819093867,
+        -0.47044026937664707,
+        -0.5846291648332939,
+        -0.1782438161754653,
+        -0.30318756822467174,
+        -0.4774445536421982,
+        -0.583584480895452
+      ],
+      "grounded_cells": 1054,
+      "dielectric_cells": 509
+    },
+    {
+      "pitch_mm": 2,
+      "iterations": 134,
+      "field_axis": "Y",
+      "relative_projected_field": [
+        -0.009377752485573067,
+        -0.010760053490578661,
+        -0.05768836543413249,
+        -0.014840735003544504,
+        -0.008338299723675757,
+        -0.010119388989381795,
+        -0.02296089168374234,
+        -0.025464603675828115
+      ],
+      "grounded_cells": 8743,
+      "dielectric_cells": 3781
+    }
+  ],
+  "primaries": 24800,
+  "tracks_and_vias": 3140,
+  "buck_coupling_fF": [
+    0.0005201330671027782,
+    0.000530532294650764,
+    0.00034627840174775637,
+    0.0004020315157378334,
+    0.00022005579646931507,
+    0.0002742499153832257,
+    0.0001562755233160039,
+    0.0002183338477595562
+  ],
+  "adc_clipped_samples": 0,
+  "channels": [
+    {
+      "channel": 0,
+      "deposits": 5,
+      "live_deposits": 5,
+      "matched": 3,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 1,
+      "deposits": 17,
+      "live_deposits": 17,
+      "matched": 0,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 2,
+      "deposits": 3,
+      "live_deposits": 3,
+      "matched": 1,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 3,
+      "deposits": 19,
+      "live_deposits": 19,
+      "matched": 2,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 4,
+      "deposits": 2,
+      "live_deposits": 2,
+      "matched": 1,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 5,
+      "deposits": 26,
+      "live_deposits": 26,
+      "matched": 3,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 6,
+      "deposits": 0,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 7,
+      "deposits": 17,
+      "live_deposits": 17,
+      "matched": 0,
+      "unmatched_crossings": 0
+    }
+  ],
+  "capture": {
+    "CH1_observer": {
+      "asserted_tail_frames": 0,
+      "longest_asserted_frames": 0,
+      "crossings": 0
+    },
+    "stop_reason": 0,
+    "stop": 128000,
+    "events": 15,
+    "windows": 15,
+    "refused": 0,
+    "host_peak": 3,
+    "context_lost": 0
+  },
+  "recovered": {
+    "scope": "ee261202000000000000000021350000.1",
+    "crossings": 10,
+    "accepted_frames": 128000,
+    "final_interval": "closed",
+    "temperatures": [
+      [
+        2500,
+        2525,
+        2475
+      ]
+    ],
+    "gaps": [],
+    "controls": 5,
+    "problems": []
+  },
+  "verified_windows": 15
+}

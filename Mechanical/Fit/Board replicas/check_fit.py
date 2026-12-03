@@ -99,7 +99,7 @@ def art_image(board,face,v,t):
     img.save(WORK/f'{board} {face} artwork.png')
 
 
-def check(path):
+def check(path, *, printed_host_plug=True):
     manifest=json.loads((WORK/'manifest.json').read_text())
     fusion=json.loads(gzip.open(ROOT/'Visual Rendering/Inputs/Rev 3 geometry.json.gz','rb').read())
     holders={};screws={};fillets={}
@@ -195,7 +195,7 @@ def check(path):
         target={(a['footprint'],str(a['pin'])):a['pad_center_mm'] for a in reference['verified_detector_pad_landings'] if a['board']==n}
         for ref,pin,x,y in out['detector_centers_mm']:
             assert np.linalg.norm(np.asarray(target[(ref,pin)])-[x,y])<.003
-        expected=(225,8,8,[112.,43.8]) if n=='Motherboard' else (29,4,12,[57.,36.4])
+        expected=(225 if printed_host_plug else 224,8,8,[112.,43.8]) if n=='Motherboard' else (29,4,12,[57.,36.4])
         assert (out['checked_packages'],len(out['mount_axes_mm']),len(out['detector_centers_mm']),out['outline_mm'])==expected,n
         assert not out['bracket_crossings'],(n,out['bracket_crossings'])
         assert out['mesh_boundary_edges']==out['mesh_nonmanifold_edges']==0,(n,out)

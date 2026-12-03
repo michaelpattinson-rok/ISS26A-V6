@@ -1,0 +1,55 @@
+{
+  "netlist_sha256": {
+    "Motherboard": "56b1b493ad4dd477c1a2c7ef970cdeba22bdafec69bd0a3cd9e8e47661c5f22c",
+    "Daughterboard": "1da4e814c5295e23b0ed1b9056518e93318a50aa909e310c28d406e305d3caf6"
+  },
+  "libngspice_sha256": "250054ecb62f93c869e976d428f84acc34dd4daabfe42b875c702f3077ef6be3",
+  "adc": "signed differential volts; ideal sinc3 OSR 128 at 32 kS/s; no ADC quantization or clipping",
+  "cases": [
+    {
+      "channel": 0,
+      "temperature_C": 25,
+      "detector_pF": 24,
+      "leakage_nA": 1,
+      "joined_mV_RMS": 0.8671749638087838,
+      "U5A_muted_mV_RMS": 0.8624864743952086,
+      "U5A_mV_RMS": 0.09005275865895836,
+      "analytical_mV_RMS": 0.863,
+      "joined_to_analytical_ratio": 1.0048377332662617
+    },
+    {
+      "channel": 1,
+      "temperature_C": 25,
+      "detector_pF": 375,
+      "leakage_nA": 10,
+      "joined_mV_RMS": 2.5463224854872695,
+      "U5A_muted_mV_RMS": 2.3992505049174784,
+      "U5A_mV_RMS": 0.8528512266223757,
+      "analytical_mV_RMS": 2.404,
+      "joined_to_analytical_ratio": 1.0592023650113433
+    },
+    {
+      "channel": 0,
+      "temperature_C": 55,
+      "detector_pF": 48,
+      "leakage_nA": 20,
+      "joined_mV_RMS": 2.1661128711266975,
+      "U5A_muted_mV_RMS": 2.160681355894183,
+      "U5A_mV_RMS": 0.15330051778131942
+    },
+    {
+      "channel": 1,
+      "temperature_C": 55,
+      "detector_pF": 750,
+      "leakage_nA": 600,
+      "joined_mV_RMS": 10.200778459130966,
+      "U5A_muted_mV_RMS": 10.069713257926317,
+      "U5A_mV_RMS": 1.6299558507558676
+    }
+  ],
+  "band_Hz": [
+    1,
+    20000000.0
+  ],
+  "model": "Earlier joined V6 white-noise deck, including U5A and native resistors. Analytical white-noise reference integrates to 2.048 MHz with stiff references."
+}

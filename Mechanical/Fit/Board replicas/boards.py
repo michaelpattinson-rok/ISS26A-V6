@@ -188,7 +188,7 @@ class Board:
         self.record_package('J1',mesh,'MicroLab experiment template, keyed plug in Rev 3')
         self.connector_and_discretes()
 
-    def connector_and_discretes(self):
+    def connector_and_discretes(self, *, for_print=True):
         pos=json.loads((INPUTS/'placements.json').read_text())
         for ref in ('F1','J4','U41','Y1'):
             p=pos[ref]; cx,cy=p['center']
@@ -218,8 +218,12 @@ class Board:
                     mesh.add(item)
                 source='Panasonic AQY410S SOP4 drawing, formed terminals on routed pads'
             elif ref=='Y1':
-                rect(0,0,3.2,2.5,0,.62,None,.12)
+                rect(0,0,3.2,2.5,0 if for_print else .06,.62,None,.12)
                 rect(0,0,3.13,2.43,.62,.80,5,.13)
+                if not for_print:
+                    for pad in p['pads']:
+                        x,y=pad['center']
+                        rect(x-cx,y-cy,.79,.56,0,.07,4,.045)
                 source='3.2 x 2.5 mm oscillator case and lid'
             else:
                 # Coordinates from the closed top view in Molex SD-47219-001.
@@ -258,8 +262,9 @@ class Board:
                     # Join the hidden underside of the free tip to its printed
                     # base. Its exposed profile still follows the spring, and
                     # the first strand in the window now has solid material below.
+                    underside=[(282,.58),(258,.58),(256,1.40)] if for_print else [(282,.98),(268,1.28)]
                     strip=[(150,.65),(169,.74),(218,1.29),(241,1.56),(251,1.59),
-                           (268,1.43),(282,1.12),(282,.58),(258,.58),(256,1.40),(251,1.43),
+                           (268,1.43),(282,1.12),*underside,(251,1.43),
                            (242,1.41),(219,1.14),(170,.59),(150,.50)]
                     # The profile lies in YZ. Extrude across the 0.30 mm
                     # terminal width shown in the front elevation.
@@ -269,9 +274,15 @@ class Board:
                     for a,b,c in side.faces:finger.face(ix[a],ix[b],ix[c],4)
                     mesh.add(finger)
                 for pad in p['pads']:
-                    if pad['name']!='SH':continue
                     x,y=pad['center']
-                    rect(x-cx,y-cy,1.12,1.55,0,.25,4,.12)
+                    if pad['name']=='SH':
+                        rect(x-cx,y-cy,1.12,1.55,0,.25,4,.12)
+                        if not for_print:
+                            wall=math.copysign(6.72,x-cx)
+                            rect(wall,y-cy,.15,1.08,.20,1.69,5,.04)
+                    elif not for_print:
+                        rect(x-cx,y-cy,.36,.94,0,.13,4,.045)
+                        rect(x-cx,y-cy-.30,.30,.20,.11,.62,4,.045)
                 source='Molex SD-47219-001 closed top view, 13.60 x 14.50 x 1.90 mm'
             self.record_package(ref,mesh,source)
             self.approx.append(ref)
@@ -284,9 +295,10 @@ class Board:
             lo,hi=r['bounds']
             if r['side']=='Back':
                 under.add(prism([rounded_rect((lo[0]+hi[0])/2,(lo[1]+hi[1])/2,hi[0]-lo[0]+.36,hi[1]-lo[1]+.36)],lo[2]-.5,-.01))
-        if self.name=='Motherboard':
+        if self.name=='Motherboard' and 'J1' in self.placements:
             under.add(prism([rounded_rect(-2.7,0,5.82,34.20)],-1.5,2.15))
-        self.part('PETG support under '+('MicroLab plug' if self.name=='Motherboard' else 'rear electronics'),None,under,'support_enforcer')
+        if under.faces:
+            self.part('PETG support under '+('MicroLab plug' if self.name=='Motherboard' else 'rear electronics'),None,under,'support_enforcer')
         keep=Mesh()
         for drill in self.drills:
             x,y=drill['xy']; w,h=drill['size']

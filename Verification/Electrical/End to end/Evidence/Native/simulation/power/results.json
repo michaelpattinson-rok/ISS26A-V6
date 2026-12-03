@@ -1,0 +1,1113 @@
+{
+  "netlist_sha256": {
+    "Motherboard": "062abf53353febcb8e8a35a26a24beda6c4714381ddc4064d49aed4013f209c9",
+    "Daughterboard": "44382b40388507608ba582931e3d182a9c2425388258016180ac46b58f199603"
+  },
+  "libngspice_sha256": "250054ecb62f93c869e976d428f84acc34dd4daabfe42b875c702f3077ef6be3",
+  "adc": "signed differential volts; ideal sinc3 OSR 128 at 32 kS/s; no ADC quantization or clipping",
+  "config": {
+    "host_V": 10.8,
+    "host_ohms": [
+      0.15,
+      1.5
+    ],
+    "effective_cap_fraction": [
+      0.45,
+      1.0
+    ],
+    "card_idle_A": 0.012,
+    "card_write_A": 0.25,
+    "overload_A": 0.55,
+    "acquisition_A": 0.08,
+    "efficiency": 0.85,
+    "breaker_equation_offsets_A": [
+      -0.03,
+      0.03
+    ],
+    "timeout_ms": 4.0,
+    "reference": "Verification/Session swarm/04 Power and protection.md",
+    "provenance": "All loads, source impedance and effective C fractions are scenarios. No V6 card or provider current waveform was available."
+  },
+  "nominal_caps_F": {
+    "fused": 1.0000000000000001e-07,
+    "prot": 1.01e-05,
+    "buck": 6.4e-05,
+    "av": 2.559999999999999e-05,
+    "sd": 4.4200000000000004e-05,
+    "bias": 9.999999999999999e-06
+  },
+  "cases": [
+    {
+      "name": "short_write-0",
+      "host_ohm": 0.15,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.1350606264161358,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.0943020081508968,
+          "rail_min_V": {
+            "host": 10.785854698777367,
+            "prot": 10.717419996010474,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.20912852877463842,
+          "rail_min_V": {
+            "host": 10.768630720683806,
+            "prot": 10.616773295333331,
+            "buck": 4.943852159861336,
+            "av": 3.1580012650220604,
+            "sd": 3.322593635778519,
+            "bias": 4.967938491411402
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.1354654766576091,
+          "rail_min_V": {
+            "host": 10.77968017850136,
+            "prot": 4.005056404553162,
+            "buck": 0.3929614062033626,
+            "av": 0.14283877663443728,
+            "sd": 0.005895889533643906,
+            "bias": 0.43859609410150435
+          },
+          "AVDD_settle_2pct_ms": 7.881312537410478,
+          "SD_settle_2pct_ms": 27.810225784964242,
+          "V5_settle_2pct_ms": 5.801214733880899
+        }
+      }
+    },
+    {
+      "name": "overload-0",
+      "host_ohm": 0.15,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.003704396502876,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.1350606264161358,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.0943020081508968,
+          "rail_min_V": {
+            "host": 10.785854698777367,
+            "prot": 10.717419996010474,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.4143204654484896,
+          "rail_min_V": {
+            "host": 10.737851930182728,
+            "prot": 3.685287101483493,
+            "buck": 0.24615494670001556,
+            "av": 1.5326865192453253e-09,
+            "sd": 1.8495694625415345e-07,
+            "bias": 0.24648584476859353
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.13498714604502654,
+          "rail_min_V": {
+            "host": 10.779751928093248,
+            "prot": 3.4439603230191134,
+            "buck": 0.241200065206633,
+            "av": 5.23271705415395e-16,
+            "sd": 3.156839768889913e-10,
+            "bias": 0.24152274970302193
+          },
+          "AVDD_settle_2pct_ms": 7.926693451014266,
+          "SD_settle_2pct_ms": 27.852723228788097,
+          "V5_settle_2pct_ms": 5.8103369598792725
+        }
+      }
+    },
+    {
+      "name": "short_write-1",
+      "host_ohm": 0.15,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.1350606264161358,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.0943020081508968,
+          "rail_min_V": {
+            "host": 10.785854698777367,
+            "prot": 10.717419996010474,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.20912852877463842,
+          "rail_min_V": {
+            "host": 10.768630720683806,
+            "prot": 10.616773295333331,
+            "buck": 4.943852159861336,
+            "av": 3.1580012650220604,
+            "sd": 3.322593635778519,
+            "bias": 4.967938491411402
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.1354654766576091,
+          "rail_min_V": {
+            "host": 10.77968017850136,
+            "prot": 4.005056404553162,
+            "buck": 0.3929614062033626,
+            "av": 0.14283877663443728,
+            "sd": 0.005895889533643906,
+            "bias": 0.43859609410150435
+          },
+          "AVDD_settle_2pct_ms": 7.881312537410478,
+          "SD_settle_2pct_ms": 27.810225784964242,
+          "V5_settle_2pct_ms": 5.801214733880899
+        }
+      }
+    },
+    {
+      "name": "overload-1",
+      "host_ohm": 0.15,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.003650290348972,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.1350606264161358,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.0943020081508968,
+          "rail_min_V": {
+            "host": 10.785854698777367,
+            "prot": 10.717419996010474,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.41515496495524845,
+          "rail_min_V": {
+            "host": 10.737726755256714,
+            "prot": 3.685284739896104,
+            "buck": 0.24615490610854052,
+            "av": 1.5325032977852661e-09,
+            "sd": 1.8488031260650705e-07,
+            "bias": 0.24648580412241894
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.1350401829054056,
+          "rail_min_V": {
+            "host": 10.77974397256419,
+            "prot": 3.443971206476677,
+            "buck": 0.24120004680357263,
+            "av": 5.230578218708988e-16,
+            "sd": 3.155825927997111e-10,
+            "bias": 0.2415227331866161
+          },
+          "AVDD_settle_2pct_ms": 7.9291680372331195,
+          "SD_settle_2pct_ms": 27.84887813914788,
+          "V5_settle_2pct_ms": 5.812769384312549
+        }
+      }
+    },
+    {
+      "name": "short_write-2",
+      "host_ohm": 0.15,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22881680283804365,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13667801199586585,
+          "rail_min_V": {
+            "host": 10.779498298200622,
+            "prot": 10.68027851992868,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.18620807670001144,
+          "rail_min_V": {
+            "host": 10.772068788495,
+            "prot": 10.636865473573366,
+            "buck": 4.954871386110624,
+            "av": 3.158001265022076,
+            "sd": 3.322715651956687,
+            "bias": 4.976207257838658
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.24098198455845377,
+          "rail_min_V": {
+            "host": 10.763852702316234,
+            "prot": 4.1769153247230735,
+            "buck": 1.339680593865026,
+            "av": 1.0888750873728588,
+            "sd": 0.20472091032299572,
+            "bias": 1.6619567747311286
+          },
+          "AVDD_settle_2pct_ms": 7.2371199440367935,
+          "SD_settle_2pct_ms": 27.15401135495074,
+          "V5_settle_2pct_ms": 5.358166540374368
+        }
+      }
+    },
+    {
+      "name": "overload-2",
+      "host_ohm": 0.15,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.016812569509531,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22881680283804365,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13667801199586585,
+          "rail_min_V": {
+            "host": 10.779498298200622,
+            "prot": 10.68027851992868,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.35816609264215926,
+          "rail_min_V": {
+            "host": 10.746275086103678,
+            "prot": 3.913325262101742,
+            "buck": 0.25867329240794473,
+            "av": 0.00866930840149525,
+            "sd": 0.009838222852572152,
+            "bias": 0.26219175451353244
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.2284232287089401,
+          "rail_min_V": {
+            "host": 10.76573651569366,
+            "prot": 3.79015872025,
+            "buck": 0.25083932852854135,
+            "av": 0.0008388189879257019,
+            "sd": 0.0005588627907736224,
+            "bias": 0.25143319912042605
+          },
+          "AVDD_settle_2pct_ms": 7.9404288104756855,
+          "SD_settle_2pct_ms": 27.86259391237081,
+          "V5_settle_2pct_ms": 5.824394412993983
+        }
+      }
+    },
+    {
+      "name": "short_write-3",
+      "host_ohm": 0.15,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22881680283804365,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13667801199586585,
+          "rail_min_V": {
+            "host": 10.779498298200622,
+            "prot": 10.68027851992868,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.18620807670001144,
+          "rail_min_V": {
+            "host": 10.772068788495,
+            "prot": 10.636865473573366,
+            "buck": 4.954871386110624,
+            "av": 3.158001265022076,
+            "sd": 3.322715651956687,
+            "bias": 4.976207257838658
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.24098198455845377,
+          "rail_min_V": {
+            "host": 10.763852702316234,
+            "prot": 4.1769153247230735,
+            "buck": 1.339680593865026,
+            "av": 1.0888750873728588,
+            "sd": 0.20472091032299572,
+            "bias": 1.6619567747311286
+          },
+          "AVDD_settle_2pct_ms": 7.2371199440367935,
+          "SD_settle_2pct_ms": 27.15401135495074,
+          "V5_settle_2pct_ms": 5.358166540374368
+        }
+      }
+    },
+    {
+      "name": "overload-3",
+      "host_ohm": 0.15,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.021981305730005,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22881680283804365,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13667801199586585,
+          "rail_min_V": {
+            "host": 10.779498298200622,
+            "prot": 10.68027851992868,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.3581661314877556,
+          "rail_min_V": {
+            "host": 10.746275080276838,
+            "prot": 3.9134378815117428,
+            "buck": 0.2587183123298723,
+            "av": 0.008714306834860085,
+            "sd": 0.009889210442347078,
+            "bias": 0.26225337945814703
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.22856790497217042,
+          "rail_min_V": {
+            "host": 10.765714814254176,
+            "prot": 3.7903629306527664,
+            "buck": 0.25084798418905224,
+            "av": 0.0008477376784769518,
+            "sd": 0.0005617214731163269,
+            "bias": 0.25144418178900235
+          },
+          "AVDD_settle_2pct_ms": 7.939577283812824,
+          "SD_settle_2pct_ms": 27.861415325587988,
+          "V5_settle_2pct_ms": 5.821241262137192
+        }
+      }
+    },
+    {
+      "name": "short_write-4",
+      "host_ohm": 1.5,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.13505801949552312,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.08661286876148949,
+          "rail_min_V": {
+            "host": 10.670080696857767,
+            "prot": 10.607231117807896,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.190758320111223,
+          "rail_min_V": {
+            "host": 10.513862519833166,
+            "prot": 10.375351602377682,
+            "buck": 4.943852159861335,
+            "av": 3.1580012650220604,
+            "sd": 3.322593635778519,
+            "bias": 4.967938491411403
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.13546195376467798,
+          "rail_min_V": {
+            "host": 10.596807069352984,
+            "prot": 4.004785538164455,
+            "buck": 0.39234816615851353,
+            "av": 0.14222985015337639,
+            "sd": 0.005894852483254848,
+            "bias": 0.43779665806955026
+          },
+          "AVDD_settle_2pct_ms": 7.887961194348772,
+          "SD_settle_2pct_ms": 27.805925297529093,
+          "V5_settle_2pct_ms": 5.802165551861416
+        }
+      }
+    },
+    {
+      "name": "overload-4",
+      "host_ohm": 1.5,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.009038828507283,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.13505801949552312,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.08661286876148949,
+          "rail_min_V": {
+            "host": 10.670080696857767,
+            "prot": 10.607231117807896,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.3769863627983235,
+          "rail_min_V": {
+            "host": 10.234520455802516,
+            "prot": 3.6852781395912917,
+            "buck": 0.24615425658846443,
+            "av": 1.5282317686677001e-09,
+            "sd": 1.835226859887532e-07,
+            "bias": 0.2464851537270285
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.13502543239838033,
+          "rail_min_V": {
+            "host": 10.59746185140243,
+            "prot": 3.4438953205826928,
+            "buck": 0.24119939779441324,
+            "av": 5.215984496002381e-16,
+            "sd": 3.132309579906512e-10,
+            "bias": 0.2415220921436709
+          },
+          "AVDD_settle_2pct_ms": 7.930958328649387,
+          "SD_settle_2pct_ms": 27.855638752333892,
+          "V5_settle_2pct_ms": 5.8123385616488665
+        }
+      }
+    },
+    {
+      "name": "short_write-5",
+      "host_ohm": 1.5,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.13505801949552312,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.08661286876148949,
+          "rail_min_V": {
+            "host": 10.670080696857767,
+            "prot": 10.607231117807896,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.190758320111223,
+          "rail_min_V": {
+            "host": 10.513862519833166,
+            "prot": 10.375351602377682,
+            "buck": 4.943852159861335,
+            "av": 3.1580012650220604,
+            "sd": 3.322593635778519,
+            "bias": 4.967938491411403
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.13546195376467798,
+          "rail_min_V": {
+            "host": 10.596807069352984,
+            "prot": 4.004785538164455,
+            "buck": 0.39234816615851353,
+            "av": 0.14222985015337639,
+            "sd": 0.005894852483254848,
+            "bias": 0.43779665806955026
+          },
+          "AVDD_settle_2pct_ms": 7.887961194348772,
+          "SD_settle_2pct_ms": 27.805925297529093,
+          "V5_settle_2pct_ms": 5.802165551861416
+        }
+      }
+    },
+    {
+      "name": "overload-5",
+      "host_ohm": 1.5,
+      "effective_fraction": 0.45,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.015565488073227,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.13505801949552312,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -8.639229420401229e-21,
+            "buck": -5.0142468778660114e-23,
+            "av": -5.131381980022753e-22,
+            "sd": 0.0,
+            "bias": -1.0474672601241054e-25
+          },
+          "AVDD_settle_2pct_ms": 9.929149215363529,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.812895496371632
+        },
+        "card_enable": {
+          "peak_input_A": 0.08661286876148949,
+          "rail_min_V": {
+            "host": 10.670080696857767,
+            "prot": 10.607231117807896,
+            "buck": 4.97569750284762,
+            "av": 3.1580012650220435,
+            "sd": -2.5751238751746734e-21,
+            "bias": 4.984661493692438
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.4192530143947324,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.3769863660995181,
+          "rail_min_V": {
+            "host": 10.234520450850724,
+            "prot": 3.6855441471315578,
+            "buck": 0.24615908686460108,
+            "av": 1.5502594117459345e-09,
+            "sd": 1.9385394347058857e-07,
+            "bias": 0.24648999051271314
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.13500441155765594,
+          "rail_min_V": {
+            "host": 10.597493382663517,
+            "prot": 3.4442138814344037,
+            "buck": 0.24120449901263352,
+            "av": 5.290110459344143e-16,
+            "sd": 3.308642199571106e-10,
+            "bias": 0.24152723823451394
+          },
+          "AVDD_settle_2pct_ms": 7.925792820792546,
+          "SD_settle_2pct_ms": 27.85370169108231,
+          "V5_settle_2pct_ms": 5.813261286753385
+        }
+      }
+    },
+    {
+      "name": "short_write-6",
+      "host_ohm": 1.5,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22880921367452828,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13321229744342852,
+          "rail_min_V": {
+            "host": 10.600181553834858,
+            "prot": 10.503478214399811,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.19068975867021493,
+          "rail_min_V": {
+            "host": 10.513965361994678,
+            "prot": 10.375504248770275,
+            "buck": 4.954871386110621,
+            "av": 3.158001265022076,
+            "sd": 3.322715651956687,
+            "bias": 4.976207257838659
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.24098659524647922,
+          "rail_min_V": {
+            "host": 10.438520107130282,
+            "prot": 4.176536742969486,
+            "buck": 1.3354478810712045,
+            "av": 1.0846487313835134,
+            "sd": 0.20466345213352186,
+            "bias": 1.656625402136907
+          },
+          "AVDD_settle_2pct_ms": 7.240715480598514,
+          "SD_settle_2pct_ms": 27.158545879512385,
+          "V5_settle_2pct_ms": 5.364999584990981
+        }
+      }
+    },
+    {
+      "name": "overload-6",
+      "host_ohm": 1.5,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2104809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.024170660742961,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22880921367452828,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13321229744342852,
+          "rail_min_V": {
+            "host": 10.600181553834858,
+            "prot": 10.503478214399811,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.3769783029261026,
+          "rail_min_V": {
+            "host": 10.234532545610847,
+            "prot": 3.9131368935648223,
+            "buck": 0.25860833018669993,
+            "av": 0.008604377226283079,
+            "sd": 0.009764848885666063,
+            "bias": 0.2621022885115911
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.2285830164864702,
+          "rail_min_V": {
+            "host": 10.457125475270296,
+            "prot": 3.790136764242479,
+            "buck": 0.25082820231447367,
+            "av": 0.0008277027341708025,
+            "sd": 0.0005548453356913862,
+            "bias": 0.25141844654096546
+          },
+          "AVDD_settle_2pct_ms": 7.9354566301372,
+          "SD_settle_2pct_ms": 27.860118431953406,
+          "V5_settle_2pct_ms": 5.822427896943553
+        }
+      }
+    },
+    {
+      "name": "short_write-7",
+      "host_ohm": 1.5,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.25,
+      "duration_ms": 0.5,
+      "trip_delay_ms": null,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22880921367452828,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13321229744342852,
+          "rail_min_V": {
+            "host": 10.600181553834858,
+            "prot": 10.503478214399811,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.19068975867021493,
+          "rail_min_V": {
+            "host": 10.513965361994678,
+            "prot": 10.375504248770275,
+            "buck": 4.954871386110621,
+            "av": 3.158001265022076,
+            "sd": 3.322715651956687,
+            "bias": 4.976207257838659
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 0.0,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.24098659524647922,
+          "rail_min_V": {
+            "host": 10.438520107130282,
+            "prot": 4.176536742969486,
+            "buck": 1.3354478810712045,
+            "av": 1.0846487313835134,
+            "sd": 0.20466345213352186,
+            "bias": 1.656625402136907
+          },
+          "AVDD_settle_2pct_ms": 7.240715480598514,
+          "SD_settle_2pct_ms": 27.158545879512385,
+          "V5_settle_2pct_ms": 5.364999584990981
+        }
+      }
+    },
+    {
+      "name": "overload-7",
+      "host_ohm": 1.5,
+      "effective_fraction": 1.0,
+      "trip_A": 0.2704809619238477,
+      "write_A": 0.55,
+      "duration_ms": 9,
+      "trip_delay_ms": 4.036652269997151,
+      "events": {
+        "cold": {
+          "peak_input_A": 0.22880921367452828,
+          "rail_min_V": {
+            "host": 0.0,
+            "prot": -1.4654222204969176e-20,
+            "buck": 0.0,
+            "av": -4.686250356210237e-22,
+            "sd": 0.0,
+            "bias": 0.0
+          },
+          "AVDD_settle_2pct_ms": 9.93613310189506,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": 7.820727073063603
+        },
+        "card_enable": {
+          "peak_input_A": 0.13321229744342852,
+          "rail_min_V": {
+            "host": 10.600181553834858,
+            "prot": 10.503478214399811,
+            "buck": 4.966496850144827,
+            "av": 3.1580012650220532,
+            "sd": -2.2799724122592106e-20,
+            "bias": 4.982109097169076
+          },
+          "AVDD_settle_2pct_ms": 0.0,
+          "SD_settle_2pct_ms": 3.421311110371375,
+          "V5_settle_2pct_ms": 0.0
+        },
+        "write": {
+          "peak_input_A": 0.3769784080208622,
+          "rail_min_V": {
+            "host": 10.234532387968708,
+            "prot": 3.9134836989628243,
+            "buck": 0.25872432776544096,
+            "av": 0.00872031934790477,
+            "sd": 0.009895906652175579,
+            "bias": 0.2622623323405816
+          },
+          "AVDD_settle_2pct_ms": null,
+          "SD_settle_2pct_ms": null,
+          "V5_settle_2pct_ms": null
+        },
+        "loaded_restart": {
+          "peak_input_A": 0.22859984064396371,
+          "rail_min_V": {
+            "host": 10.457100239034055,
+            "prot": 3.790269841774492,
+            "buck": 0.25084783403229277,
+            "av": 0.0008473139203624373,
+            "sd": 0.0005619753370717598,
+            "bias": 0.2514443378878834
+          },
+          "AVDD_settle_2pct_ms": 7.935886857347294,
+          "SD_settle_2pct_ms": 27.86254279390607,
+          "V5_settle_2pct_ms": 5.819563171153341
+        }
+      }
+    }
+  ]
+}

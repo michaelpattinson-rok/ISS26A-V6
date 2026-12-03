@@ -1,7 +1,7 @@
 V6 electrical checks, December 1, 2026
 
 Native checks
-Run 20261201-154911-check-7a8737
+Run 20261201-165419-check-e4f1dc
 
   PASS  configuration
   PASS  checkpoint
@@ -24,7 +24,7 @@ Run 20261201-154911-check-7a8737
 Original report SHA256 b57a838b0912f52317becbbe26054dad0d99be183fddb85be276a279919b08df
 
 Receiver simulation
-Run 20261201-155125-simulate-81cde8
+Run 20261201-170434-simulate-e46d39
 
   PASS  configuration
   PASS  checkpoint

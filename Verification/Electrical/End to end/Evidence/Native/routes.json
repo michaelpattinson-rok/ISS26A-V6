@@ -1,0 +1,186 @@
+[
+  {
+    "station": 1,
+    "board": "Daughterboard",
+    "landing": "D11",
+    "physical_pins": [
+      1,
+      3
+    ],
+    "diode_nets": [
+      "Net-(D11-A)",
+      "K12"
+    ],
+    "first_amp": "U11",
+    "first_output": "Net-(U11-OUT)",
+    "seam": 1,
+    "motherboard_shaper": "U1A",
+    "adc": 0,
+    "ADC_U6_pins_P_N": [
+      "29",
+      "30"
+    ],
+    "rate_family_us": 10
+  },
+  {
+    "station": 1,
+    "board": "Motherboard",
+    "landing": "D11",
+    "physical_pins": [
+      1,
+      2
+    ],
+    "diode_nets": [
+      "Net-(D11-A)",
+      "Net-(D11-K)"
+    ],
+    "first_amp": "U11",
+    "first_output": "Net-(U11-OUT)",
+    "seam": null,
+    "motherboard_shaper": "U1B",
+    "adc": 1,
+    "ADC_U6_pins_P_N": [
+      "32",
+      "31"
+    ],
+    "rate_family_us": 22
+  },
+  {
+    "station": 2,
+    "board": "Daughterboard",
+    "landing": "D21",
+    "physical_pins": [
+      1,
+      3
+    ],
+    "diode_nets": [
+      "Net-(D21-A)",
+      "K12"
+    ],
+    "first_amp": "U21",
+    "first_output": "Net-(U21-OUT)",
+    "seam": 3,
+    "motherboard_shaper": "U2A",
+    "adc": 2,
+    "ADC_U6_pins_P_N": [
+      "1",
+      "2"
+    ],
+    "rate_family_us": 10
+  },
+  {
+    "station": 2,
+    "board": "Motherboard",
+    "landing": "D12",
+    "physical_pins": [
+      1,
+      2
+    ],
+    "diode_nets": [
+      "Net-(D12-A)",
+      "Net-(D12-K)"
+    ],
+    "first_amp": "U12",
+    "first_output": "Net-(U12-OUT)",
+    "seam": null,
+    "motherboard_shaper": "U2B",
+    "adc": 3,
+    "ADC_U6_pins_P_N": [
+      "4",
+      "3"
+    ],
+    "rate_family_us": 22
+  },
+  {
+    "station": 3,
+    "board": "Daughterboard",
+    "landing": "D31",
+    "physical_pins": [
+      1,
+      3
+    ],
+    "diode_nets": [
+      "Net-(D31-A)",
+      "K34"
+    ],
+    "first_amp": "U31",
+    "first_output": "Net-(U31-OUT)",
+    "seam": 5,
+    "motherboard_shaper": "U3A",
+    "adc": 4,
+    "ADC_U6_pins_P_N": [
+      "5",
+      "6"
+    ],
+    "rate_family_us": 10
+  },
+  {
+    "station": 3,
+    "board": "Motherboard",
+    "landing": "D13",
+    "physical_pins": [
+      1,
+      2
+    ],
+    "diode_nets": [
+      "Net-(D13-A)",
+      "Net-(D13-K)"
+    ],
+    "first_amp": "U13",
+    "first_output": "Net-(U13-OUT)",
+    "seam": null,
+    "motherboard_shaper": "U3B",
+    "adc": 5,
+    "ADC_U6_pins_P_N": [
+      "8",
+      "7"
+    ],
+    "rate_family_us": 22
+  },
+  {
+    "station": 4,
+    "board": "Daughterboard",
+    "landing": "D41",
+    "physical_pins": [
+      1,
+      3
+    ],
+    "diode_nets": [
+      "Net-(D41-A)",
+      "K34"
+    ],
+    "first_amp": "U41",
+    "first_output": "Net-(U41-OUT)",
+    "seam": 7,
+    "motherboard_shaper": "U4A",
+    "adc": 6,
+    "ADC_U6_pins_P_N": [
+      "9",
+      "10"
+    ],
+    "rate_family_us": 10
+  },
+  {
+    "station": 4,
+    "board": "Motherboard",
+    "landing": "D14",
+    "physical_pins": [
+      1,
+      2
+    ],
+    "diode_nets": [
+      "Net-(D14-A)",
+      "Net-(D14-K)"
+    ],
+    "first_amp": "U14",
+    "first_output": "Net-(U14-OUT)",
+    "seam": null,
+    "motherboard_shaper": "U4B",
+    "adc": 7,
+    "ADC_U6_pins_P_N": [
+      "12",
+      "11"
+    ],
+    "rate_family_us": 22
+  }
+]

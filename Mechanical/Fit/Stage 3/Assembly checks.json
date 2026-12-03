@@ -1,0 +1,2129 @@
+{
+ "Fusion_tessellation_bodies": 187,
+ "max_reopened_bounds_difference_mm": 0.00648,
+ "board_models": {
+  "Motherboard": {
+   "factory_placements": 223,
+   "modeled_references": 224,
+   "pcb_sha256": "8cd74bf77f25537d9abd239fbd7b3798029b2e32f16d54799237b6d7b25a0b32"
+  },
+  "Daughterboard": {
+   "factory_placements": 15,
+   "modeled_references": 29,
+   "pcb_sha256": "a6f553c0eed306265b4de523536918472062d89ff22533a74cb9f24c0090cd83"
+  }
+ },
+ "geometry_file_sha256": {
+  "Mechanical/MicroLab/MicroLab Host.f3d": "c62c1e3d83e867e063d51d18f21ee1dd24f63c4fadfe3daecaa1ca1c9c1ab2e7",
+  "Mechanical/MicroLab/ISS300_Exp_Template.step": "80a0f05b74ecd1c7063d8add285c55e5d7297295bf6eb2eaa1c30c9db40509ef",
+  "Mechanical/MicroLab/Enclosure/Assembly 1 - EnclosureMetalPrinted.stl": "11968dae60c075f96a867fe798bd9bf6856f4fd81658c37f122eb66232b4b25b",
+  "Blender/MicroLab.blend": "fd80abda939c19306cb0150f11568549ce832f13aa7b9be3c2f0fb1210fe981e",
+  "Visual Rendering/V6 Gallery.blend": "a953e6d7797e435b2efb5dbce48985fb8c3fc2dbace77d8281e1092a99ddd0fa",
+  "Visual Rendering/Inputs/Rev 3 geometry.json.gz": "fda4f09eb291bd2db02d3ada6d65f9c12e484e14e2b458b0b65af1d3f46edaeb"
+ },
+ "host": {
+  "socket_bounds_mm": [
+   [
+    -8.987,
+    -17.09463,
+    -2.86479
+   ],
+   [
+    -1.547,
+    17.09537,
+    1.32521
+   ]
+  ],
+  "missing_male_pins": [
+   17
+  ],
+  "rows": [
+   {
+    "pin": 1,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 2,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 3,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 4,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 5,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 6,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 7,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 8,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 9,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 10,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 11,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 12,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 13,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 14,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 15,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 16,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 17,
+    "shaft_present": false,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": null,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 18,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 19,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 20,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 21,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 22,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 23,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 24,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 25,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 26,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 27,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 28,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 29,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 30,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 31,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 32,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 33,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   },
+   {
+    "pin": 34,
+    "shaft_present": true,
+    "socket_center_depth_mm": 3.1,
+    "male_tip_x_mm": -5.54701,
+    "first_socket_surface_x_mm": -4.647
+   }
+  ],
+  "male_tip_beyond_first_socket_surface_mm": [
+   0.90001,
+   0.90001
+  ],
+  "full_card_trailing_edge_to_cap_at_15_rays_mm": [
+   9.583,
+   10.083
+  ]
+ },
+ "mounts": [
+  {
+   "site": "M3",
+   "offset_mm": -0.3,
+   "board_min_radial_gap_mm": -0.20424,
+   "fixed_restraint_min_radial_gap_mm": -0.09412
+  },
+  {
+   "site": "M3",
+   "offset_mm": 0,
+   "board_min_radial_gap_mm": 0.09321,
+   "fixed_restraint_min_radial_gap_mm": 0.20385
+  },
+  {
+   "site": "M3",
+   "offset_mm": 0.3,
+   "board_min_radial_gap_mm": -0.20424,
+   "fixed_restraint_min_radial_gap_mm": -0.09602
+  },
+  {
+   "site": "M4",
+   "offset_mm": -0.3,
+   "board_min_radial_gap_mm": 0.0932,
+   "fixed_restraint_min_radial_gap_mm": -0.09412
+  },
+  {
+   "site": "M4",
+   "offset_mm": 0,
+   "board_min_radial_gap_mm": 0.10018,
+   "fixed_restraint_min_radial_gap_mm": 0.20385
+  },
+  {
+   "site": "M4",
+   "offset_mm": 0.3,
+   "board_min_radial_gap_mm": 0.0932,
+   "fixed_restraint_min_radial_gap_mm": -0.09602
+  }
+ ],
+ "centered_PCB_fasteners": {
+  "H1": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H2": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H3": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H4": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H5": {
+   "board_radial_gap_mm": 0.09019,
+   "print_radial_gap_mm": 0.20147,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H6": {
+   "board_radial_gap_mm": 0.09019,
+   "print_radial_gap_mm": 0.20147,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H7": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "H8": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "M1": {
+   "board_radial_gap_mm": 0.09018,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "M2": {
+   "board_radial_gap_mm": 0.09019,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "M3": {
+   "board_radial_gap_mm": 0.09019,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  },
+  "M4": {
+   "board_radial_gap_mm": 0.10072,
+   "print_radial_gap_mm": 0.20074,
+   "nut_stack_height_mm": 1.2,
+   "screw_tip_beyond_nut_mm": 0.55
+  }
+ },
+ "M4_local_hole_displacement": {
+  "M3_centered_and_M4_screw_fixed": true,
+  "nut_stack_height_mm": 1.2,
+  "screw_tip_beyond_nut_mm": 0.55,
+  "positions": [
+   {
+    "slot_center_shift_mm": -0.3,
+    "limiting_radial_gap_mm": 0.0932
+   },
+   {
+    "slot_center_shift_mm": 0,
+    "limiting_radial_gap_mm": 0.10018
+   },
+   {
+    "slot_center_shift_mm": 0.3,
+    "limiting_radial_gap_mm": 0.0932
+   }
+  ]
+ },
+ "J4": {
+  "reader_bounds_mm": [
+   [
+    29.065,
+    -20.4,
+    -0.027
+   ],
+   [
+    43.935,
+    -5.9,
+    1.873
+   ]
+  ],
+  "swept_service_box_mm": [
+   [
+    27.065,
+    -37.4,
+    -0.027
+   ],
+   [
+    45.935,
+    -3.9,
+    18.873
+   ]
+  ],
+  "closed_reader_to_first_print_x_mm": 3.785,
+  "expanded_box_to_first_print_x_mm": 1.785,
+  "nearby_board_geometry": [
+   "Motherboard / C413 | C_1210_3225Metric.002",
+   "Motherboard / C424 | C_0603_1608Metric.024",
+   "Motherboard / R403 | R_0603_1608Metric.078",
+   "Motherboard / R432 | R_0603_1608Metric.065",
+   "Motherboard / R435 | R_0603_1608Metric.034",
+   "Motherboard / R437 | R_0603_1608Metric.046",
+   "Motherboard / R441 | R_0603_1608Metric.056",
+   "Motherboard / R442 | R_0603_1608Metric.061"
+  ]
+ },
+ "station_1": {
+  "coupon_bounds_mm": [
+   [
+    57.25,
+    -18.3,
+    13.03
+   ],
+   [
+    72.75,
+    -2.8,
+    21.4085
+   ]
+  ],
+  "package_datum_mm": 18.3,
+  "nominal_surface_checks": {
+   "A": {
+    "sampled_surface_gap_mm": 1.3675,
+    "intersecting_triangle_pairs": 0
+   },
+   "G": {
+    "sampled_surface_gap_mm": 0.4275,
+    "intersecting_triangle_pairs": 0
+   },
+   "K": {
+    "sampled_surface_gap_mm": 1.3675,
+    "intersecting_triangle_pairs": 0
+   },
+   "upper package": {
+    "sampled_surface_gap_mm": 3.5915,
+    "intersecting_triangle_pairs": 0
+   },
+   "A/G": {
+    "sampled_surface_gap_mm": 0.63964,
+    "intersecting_triangle_pairs": 0
+   },
+   "A/K": {
+    "sampled_surface_gap_mm": 2.05904,
+    "intersecting_triangle_pairs": 0
+   },
+   "G/K": {
+    "sampled_surface_gap_mm": 0.68044,
+    "intersecting_triangle_pairs": 0
+   },
+   "red anode to 1 Sensor frame": {
+    "sampled_surface_gap_mm": 0.04373,
+    "intersecting_triangle_pairs": 0
+   },
+   "red anode to 1 Lower wire cap": {
+    "sampled_surface_gap_mm": 0.07924,
+    "intersecting_triangle_pairs": 0
+   },
+   "black cathode to 1 Sensor frame": {
+    "sampled_surface_gap_mm": 0.04373,
+    "intersecting_triangle_pairs": 0
+   },
+   "black cathode to 1 Lower wire cap": {
+    "sampled_surface_gap_mm": 0.07924,
+    "intersecting_triangle_pairs": 0
+   }
+  },
+  "original_stock_routes": {
+   "18.30": [
+    {
+     "pin": "1",
+     "length_mm": 21.74593,
+     "root_straight_mm": 1.25,
+     "tail_xyz_mm": [
+      58.5,
+      1.16,
+      32.1
+     ],
+     "pad_axis_miss_mm": 0.0
+    },
+    {
+     "pin": "2",
+     "length_mm": 28.44309,
+     "root_straight_mm": 1.25,
+     "tail_xyz_mm": [
+      60.5,
+      1.16,
+      32.1
+     ],
+     "pad_axis_miss_mm": 0.0
+    },
+    {
+     "pin": "3",
+     "length_mm": 22.57592,
+     "root_straight_mm": 1.25,
+     "tail_xyz_mm": [
+      62.5,
+      1.16,
+      32.1
+     ],
+     "pad_axis_miss_mm": 0.0
+    }
+   ],
+   "17.30": [
+    {
+     "pin": "1",
+     "length_mm": 22.4096,
+     "root_straight_mm": 1.25,
+     "tail_xyz_mm": [
+      58.5,
+      1.16,
+      32.1
+     ],
+     "pad_axis_miss_mm": 0.0
+    },
+    {
+     "pin": "2",
+     "length_mm": 28.1696,
+     "root_straight_mm": 1.25,
+     "tail_xyz_mm": [
+      60.5,
+      1.16,
+      32.1
+     ],
+     "pad_axis_miss_mm": 0.0
+    },
+    {
+     "pin": "3",
+     "length_mm": 22.87353,
+     "root_straight_mm": 1.25,
+     "tail_xyz_mm": [
+      62.5,
+      1.16,
+      32.1
+     ],
+     "pad_axis_miss_mm": 0.0
+    }
+   ]
+  },
+  "short_trial_route_lower_bounds_to_mesh_mm": {
+   "1": {
+    "coupon": 0.5515,
+    "short frame": 0.06173,
+    "short fork": 1.95406,
+    "upper cap": 0.09381
+   },
+   "2": {
+    "coupon": 0.4015,
+    "short frame": 0.06173,
+    "short fork": 1.93403,
+    "upper cap": 0.09381
+   },
+   "3": {
+    "coupon": 0.5515,
+    "short frame": 0.06174,
+    "short fork": 1.60764,
+    "upper cap": 0.09381
+   }
+  },
+  "tallest_coupon_ledge_witnesses": {
+   "released": [
+    {
+     "outboard_offset_mm": 8,
+     "left_and_right_ledge_witnesses": [
+      9,
+      27
+     ]
+    },
+    {
+     "outboard_offset_mm": 6,
+     "left_and_right_ledge_witnesses": [
+      33,
+      51
+     ]
+    },
+    {
+     "outboard_offset_mm": 4,
+     "left_and_right_ledge_witnesses": [
+      57,
+      75
+     ]
+    },
+    {
+     "outboard_offset_mm": 2,
+     "left_and_right_ledge_witnesses": [
+      81,
+      99
+     ]
+    },
+    {
+     "outboard_offset_mm": 0,
+     "left_and_right_ledge_witnesses": [
+      107,
+      125
+     ]
+    }
+   ],
+   "17.30 trial": [
+    {
+     "outboard_offset_mm": 8,
+     "left_and_right_ledge_witnesses": [
+      9,
+      27
+     ]
+    },
+    {
+     "outboard_offset_mm": 6,
+     "left_and_right_ledge_witnesses": [
+      33,
+      51
+     ]
+    },
+    {
+     "outboard_offset_mm": 4,
+     "left_and_right_ledge_witnesses": [
+      57,
+      75
+     ]
+    },
+    {
+     "outboard_offset_mm": 2,
+     "left_and_right_ledge_witnesses": [
+      81,
+      99
+     ]
+    },
+    {
+     "outboard_offset_mm": 0,
+     "left_and_right_ledge_witnesses": [
+      107,
+      125
+     ]
+    }
+   ]
+  }
+ },
+ "solder": {
+  "circumscribed_faces": 64,
+  "radial_allowance_mm": 0.25,
+  "straight_withdrawal_mm": 8,
+  "open_seam": [
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.89091,
+    "limiting_courtyard": "R11"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 2,
+    "tip_mm": [
+     63.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.74944,
+    "limiting_courtyard": "U11"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.73928,
+    "limiting_courtyard": "U11"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 4,
+    "tip_mm": [
+     66.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.73928,
+    "limiting_courtyard": "U11"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 5,
+    "tip_mm": [
+     68.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.74195,
+    "limiting_courtyard": "U11"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 6,
+    "tip_mm": [
+     69.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.6467,
+    "limiting_courtyard": "R601"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 7,
+    "tip_mm": [
+     71.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.6467,
+    "limiting_courtyard": "R601"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 8,
+    "tip_mm": [
+     72.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.77661,
+    "limiting_courtyard": "R601"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 9,
+    "tip_mm": [
+     74.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 1.70946,
+    "limiting_courtyard": "R601"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 10,
+    "tip_mm": [
+     75.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 1.94677,
+    "limiting_courtyard": "C622"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 11,
+    "tip_mm": [
+     77.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 1.08799,
+    "limiting_courtyard": "R622"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 12,
+    "tip_mm": [
+     78.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.77377,
+    "limiting_courtyard": "R622"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 13,
+    "tip_mm": [
+     80.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.77377,
+    "limiting_courtyard": "R622"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 14,
+    "tip_mm": [
+     81.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.69811,
+    "limiting_courtyard": "R623"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 15,
+    "tip_mm": [
+     83.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.69364,
+    "limiting_courtyard": "R623"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.69364,
+    "limiting_courtyard": "R623"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 17,
+    "tip_mm": [
+     86.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.92284,
+    "limiting_courtyard": "R623"
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 18,
+    "tip_mm": [
+     87.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.90297,
+    "limiting_courtyard": "R75"
+   }
+  ],
+  "service": {
+   "1 shutter out": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     16.5,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.01324,
+    "limiting_courtyard": "R11"
+   },
+   "1 shells and restraint removed": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     16.5,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.01324,
+    "limiting_courtyard": "R11"
+   },
+   "1 toe shutter out": {
+    "body_intersections": [
+     "1 Sensor frame",
+     "1 Station fasteners / Keeper M2.5 x 6",
+     "1 Station fasteners / Keeper heat insert"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -2.05,
+     1.05
+    ],
+    "elevation_yaw_deg": [
+     12,
+     -10
+    ],
+    "package_envelope_reserve_mm": -0.20626,
+    "limiting_courtyard": "U1"
+   },
+   "1 toe shells and restraint removed": {
+    "body_intersections": [
+     "1 Sensor frame",
+     "1 Station fasteners / Keeper M2.5 x 6",
+     "1 Station fasteners / Keeper heat insert"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -2.05,
+     1.05
+    ],
+    "elevation_yaw_deg": [
+     12,
+     -10
+    ],
+    "package_envelope_reserve_mm": -0.20626,
+    "limiting_courtyard": "U1"
+   },
+   "1 negative shell removed": {
+    "body_intersections": [
+     "1 Ceramic keeper",
+     "1 Detector packages and conductors / FDS1010 ceramic package",
+     "1 Sensor frame"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.89091,
+    "limiting_courtyard": "R11"
+   },
+   "1 frame 1 removed": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.89091,
+    "limiting_courtyard": "R11"
+   },
+   "1 shutter installed": {
+    "body_intersections": [
+     "Solder access shutter"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 1,
+    "tip_mm": [
+     62.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     16.5,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.01324,
+    "limiting_courtyard": "R11"
+   },
+   "3 shutter out": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     15,
+     -12
+    ],
+    "package_envelope_reserve_mm": -0.57993,
+    "limiting_courtyard": "U11"
+   },
+   "3 shells and restraint removed": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     15,
+     -12
+    ],
+    "package_envelope_reserve_mm": -0.57993,
+    "limiting_courtyard": "U11"
+   },
+   "3 toe shutter out": {
+    "body_intersections": [
+     "1 Sensor frame",
+     "1 Station fasteners / Keeper M2.5 x 6",
+     "1 Station fasteners / Keeper heat insert"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -2.05,
+     1.05
+    ],
+    "elevation_yaw_deg": [
+     12,
+     -25
+    ],
+    "package_envelope_reserve_mm": -0.05408,
+    "limiting_courtyard": "R11"
+   },
+   "3 toe shells and restraint removed": {
+    "body_intersections": [
+     "1 Sensor frame",
+     "1 Station fasteners / Keeper M2.5 x 6",
+     "1 Station fasteners / Keeper heat insert"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -2.05,
+     1.05
+    ],
+    "elevation_yaw_deg": [
+     12,
+     -25
+    ],
+    "package_envelope_reserve_mm": -0.05408,
+    "limiting_courtyard": "R11"
+   },
+   "3 negative shell removed": {
+    "body_intersections": [
+     "1 Ceramic keeper",
+     "1 Detector packages and conductors / FDS1010 ceramic package",
+     "1 Sensor frame"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.73928,
+    "limiting_courtyard": "U11"
+   },
+   "3 frame 1 removed": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.73928,
+    "limiting_courtyard": "U11"
+   },
+   "3 shutter installed": {
+    "body_intersections": [
+     "Solder access shutter"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 3,
+    "tip_mm": [
+     65.25,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     15,
+     -12
+    ],
+    "package_envelope_reserve_mm": -0.57993,
+    "limiting_courtyard": "U11"
+   },
+   "16 shutter out": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     15,
+     12
+    ],
+    "package_envelope_reserve_mm": -0.28241,
+    "limiting_courtyard": "U13"
+   },
+   "16 shells and restraint removed": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     15,
+     12
+    ],
+    "package_envelope_reserve_mm": -0.28241,
+    "limiting_courtyard": "U13"
+   },
+   "16 toe shutter out": {
+    "body_intersections": [
+     "3 Sensor frame",
+     "3 Station fasteners / Keeper M2.5 x 6",
+     "3 Station fasteners / Keeper heat insert"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -2.05,
+     1.05
+    ],
+    "elevation_yaw_deg": [
+     12,
+     20
+    ],
+    "package_envelope_reserve_mm": -0.10369,
+    "limiting_courtyard": "U3"
+   },
+   "16 toe shells and restraint removed": {
+    "body_intersections": [
+     "3 Sensor frame",
+     "3 Station fasteners / Keeper M2.5 x 6",
+     "3 Station fasteners / Keeper heat insert"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -2.05,
+     1.05
+    ],
+    "elevation_yaw_deg": [
+     12,
+     20
+    ],
+    "package_envelope_reserve_mm": -0.10369,
+    "limiting_courtyard": "U3"
+   },
+   "16 negative shell removed": {
+    "body_intersections": [
+     "3 Ceramic keeper",
+     "3 Detector packages and conductors / FDS1010 ceramic package",
+     "3 Sensor frame"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.69364,
+    "limiting_courtyard": "R623"
+   },
+   "16 frame 3 removed": {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     26,
+     0
+    ],
+    "package_envelope_reserve_mm": 0.69364,
+    "limiting_courtyard": "R623"
+   },
+   "16 shutter installed": {
+    "body_intersections": [
+     "Solder access shutter"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "pin": 16,
+    "tip_mm": [
+     84.75,
+     -1.15,
+     0.65
+    ],
+    "elevation_yaw_deg": [
+     15,
+     12
+    ],
+    "package_envelope_reserve_mm": -0.28241,
+    "limiting_courtyard": "U13"
+   }
+  },
+  "detector_service": [
+   {
+    "body_intersections": [
+     "2 Sensor frame"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "radial_allowance_at_first_contact_mm": [
+     0.23804,
+     0.23877
+    ],
+    "station": 1,
+    "terminal": "G",
+    "tip_mm": [
+     60.74,
+     1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     17,
+     12
+    ],
+    "archived_sampled_spherical_reserve_mm": 0.0058,
+    "alternative": {
+     "body_intersections": [],
+     "gauge_reaches_target": true,
+     "bare_working_end_reaches_target": true,
+     "tip_mm": [
+      60.773,
+      1.37,
+      32.1
+     ],
+     "slopes_deg": [
+      18,
+      14
+     ],
+     "coarse_spherical_reserve_mm": 0.00975,
+     "radial_allowance_at_first_contact_mm": [
+      0.25415,
+      0.25488
+     ]
+    },
+    "before_opposite_frame": {
+     "body_intersections": [],
+     "gauge_reaches_target": true,
+     "bare_working_end_reaches_target": true,
+     "tip_mm": [
+      60.503,
+      1.16,
+      32.1
+     ],
+     "outward_direction": [
+      0,
+      1,
+      0
+     ],
+     "radial_allowance_at_first_contact_mm": [
+      0.75,
+      null
+     ]
+    }
+   },
+   {
+    "body_intersections": [
+     "Daughterboard / C301 | C_0805_2012Metric.007"
+    ],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "radial_allowance_at_first_contact_mm": [
+     0.22852,
+     0.22925
+    ],
+    "station": 4,
+    "terminal": "A",
+    "tip_mm": [
+     87.74,
+     -1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     29,
+     10
+    ],
+    "archived_sampled_spherical_reserve_mm": 0.0038,
+    "before_opposite_frame": {
+     "body_intersections": [],
+     "gauge_reaches_target": true,
+     "bare_working_end_reaches_target": true,
+     "tip_mm": [
+      87.503,
+      -1.16,
+      32.1
+     ],
+     "outward_direction": [
+      0,
+      -1,
+      0
+     ],
+     "radial_allowance_at_first_contact_mm": [
+      0.75,
+      null
+     ]
+    }
+   }
+  ],
+  "later_frame_upper_joints": [
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "station": 2,
+    "terminal": "A",
+    "tip_mm": [
+     67.68,
+     -1.47,
+     32.28
+    ],
+    "slopes_deg": [
+     17,
+     8
+    ]
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "station": 2,
+    "terminal": "G",
+    "tip_mm": [
+     69.26,
+     -1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     -15,
+     10
+    ]
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "station": 2,
+    "terminal": "K",
+    "tip_mm": [
+     71.74,
+     -1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     13,
+     6
+    ]
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "station": 3,
+    "terminal": "A",
+    "tip_mm": [
+     78.5,
+     1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     13,
+     6
+    ]
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "station": 3,
+    "terminal": "G",
+    "tip_mm": [
+     80.5,
+     1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     -23,
+     8
+    ]
+   },
+   {
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true,
+    "station": 3,
+    "terminal": "K",
+    "tip_mm": [
+     82.5,
+     1.47,
+     32.1
+    ],
+    "slopes_deg": [
+     -39,
+     8
+    ]
+   }
+  ],
+  "remaining_first_pass_joints": [
+   {
+    "station": 1,
+    "joint": "FDS100 A",
+    "tip_mm": [
+     58.503,
+     1.16,
+     32.1
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 1,
+    "joint": "FDS100 K",
+    "tip_mm": [
+     62.503,
+     1.16,
+     32.1
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 1,
+    "joint": "FDS1010 1",
+    "tip_mm": [
+     73.2,
+     -11.82,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 1,
+    "joint": "FDS1010 2",
+    "tip_mm": [
+     73.2,
+     -9.28,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 2,
+    "joint": "FDS1010 1",
+    "tip_mm": [
+     73.2,
+     9.28,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 2,
+    "joint": "FDS1010 2",
+    "tip_mm": [
+     73.2,
+     11.82,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 3,
+    "joint": "FDS1010 1",
+    "tip_mm": [
+     76.8,
+     -9.28,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 3,
+    "joint": "FDS1010 2",
+    "tip_mm": [
+     76.8,
+     -11.82,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 4,
+    "joint": "FDS100 G",
+    "tip_mm": [
+     89.503,
+     -1.16,
+     32.1
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 4,
+    "joint": "FDS100 K",
+    "tip_mm": [
+     91.503,
+     -1.16,
+     32.1
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 4,
+    "joint": "FDS1010 1",
+    "tip_mm": [
+     76.8,
+     11.82,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   },
+   {
+    "station": 4,
+    "joint": "FDS1010 2",
+    "tip_mm": [
+     76.8,
+     9.28,
+     -1.965
+    ],
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "body_intersections": [],
+    "gauge_reaches_target": true,
+    "bare_working_end_reaches_target": true
+   }
+  ]
+ },
+ "guide": {
+  "registration_sign": 1,
+  "groove_openings_mm": [
+   1.90568,
+   1.90582,
+   1.90568,
+   1.90582,
+   1.90568,
+   1.90582,
+   1.90568,
+   1.90582
+  ],
+  "end_x_mm": 129,
+  "trajectories": 418023,
+  "intersections": 0,
+  "examples": []
+ },
+ "lower_exits": {
+  "release / seated / split lands": {
+   "tested": 18564,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "release / seated / split at wire mouths": {
+   "tested": 26520,
+   "clear": 356,
+   "station_clear": [
+    90,
+    90,
+    88,
+    88
+   ]
+  },
+  "release / seated / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "release / offset 0.20 / split lands": {
+   "tested": 18564,
+   "clear": 5992,
+   "station_clear": [
+    1504,
+    1504,
+    1492,
+    1492
+   ]
+  },
+  "release / offset 0.20 / split at wire mouths": {
+   "tested": 26520,
+   "clear": 2732,
+   "station_clear": [
+    686,
+    686,
+    680,
+    680
+   ]
+  },
+  "release / offset 0.20 / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "release / no cap / split lands": {
+   "tested": 18564,
+   "clear": 8172,
+   "station_clear": [
+    2049,
+    2049,
+    2037,
+    2037
+   ]
+  },
+  "release / no cap / split at wire mouths": {
+   "tested": 26520,
+   "clear": 3420,
+   "station_clear": [
+    858,
+    858,
+    852,
+    852
+   ]
+  },
+  "release / no cap / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "release / open bores / split lands": {
+   "tested": 18564,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "release / open bores / split at wire mouths": {
+   "tested": 26520,
+   "clear": 9864,
+   "station_clear": [
+    2466,
+    2466,
+    2466,
+    2466
+   ]
+  },
+  "release / open bores / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "release / frame and cap removed / split lands": {
+   "tested": 18564,
+   "clear": 12788,
+   "station_clear": [
+    3215,
+    3215,
+    3179,
+    3179
+   ]
+  },
+  "release / frame and cap removed / split at wire mouths": {
+   "tested": 26520,
+   "clear": 5276,
+   "station_clear": [
+    1324,
+    1324,
+    1314,
+    1314
+   ]
+  },
+  "release / frame and cap removed / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 17684,
+   "station_clear": [
+    4446,
+    4446,
+    4396,
+    4396
+   ]
+  },
+  "trial / seated / split lands": {
+   "tested": 18564,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / seated / split at wire mouths": {
+   "tested": 26520,
+   "clear": 48,
+   "station_clear": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "trial / seated / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / offset 0.20 / split lands": {
+   "tested": 18564,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / offset 0.20 / split at wire mouths": {
+   "tested": 26520,
+   "clear": 48,
+   "station_clear": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "trial / offset 0.20 / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / no cap / split lands": {
+   "tested": 18564,
+   "clear": 7372,
+   "station_clear": [
+    1846,
+    1846,
+    1840,
+    1840
+   ]
+  },
+  "trial / no cap / split at wire mouths": {
+   "tested": 26520,
+   "clear": 2972,
+   "station_clear": [
+    744,
+    744,
+    742,
+    742
+   ]
+  },
+  "trial / no cap / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / open bores / split lands": {
+   "tested": 18564,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / open bores / split at wire mouths": {
+   "tested": 26520,
+   "clear": 200,
+   "station_clear": [
+    50,
+    50,
+    50,
+    50
+   ]
+  },
+  "trial / open bores / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 0,
+   "station_clear": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "trial / frame and cap removed / split lands": {
+   "tested": 18564,
+   "clear": 12788,
+   "station_clear": [
+    3215,
+    3215,
+    3179,
+    3179
+   ]
+  },
+  "trial / frame and cap removed / split at wire mouths": {
+   "tested": 26520,
+   "clear": 5276,
+   "station_clear": [
+    1324,
+    1324,
+    1314,
+    1314
+   ]
+  },
+  "trial / frame and cap removed / ceramic lead pocket": {
+   "tested": 47736,
+   "clear": 17684,
+   "station_clear": [
+    4446,
+    4446,
+    4396,
+    4396
+   ]
+  }
+ }
+}

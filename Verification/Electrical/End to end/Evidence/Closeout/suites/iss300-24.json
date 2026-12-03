@@ -1,0 +1,39 @@
+{
+  "fqbn": "ISS300:rp2040:microlab_rp2350",
+  "default_word_bits": 24,
+  "bin_bytes": 128960,
+  "bin_sha256": "599c18ab0477aaeeaaafe55d7329e60f21afd30be4c6108271e6b35b0655848e",
+  "archives_sha256": {
+    "core": "86b492aafa3fe353156ff16fcb2a54af860d32a479e7a5e892c53b88ad8787bc",
+    "library": "fb9e52f4c14ef53d42de00b7fcda70f34d1abb101a21a1486dea4fd4c8fcfc66",
+    "compiler": "d3fcb0976c8efd8a883e4ae82fbb863b14b372c2fff32846f340351d13dc1bda"
+  },
+  "worker_object": "sketch/WaveCard.cpp.o",
+  "application_origin": "0x10008000",
+  "static_ram_bytes": {
+    ".ram_vector_table": 272,
+    ".data": 8012,
+    ".bss": 287552
+  },
+  "sources_sha256": {
+    "Firmware/MicroLab/V6Acquisition/V6Acquisition.ino": "0cc16286e65a8784a3a07aee5bafa81da36d08cf62d122fcdb478bbdf7a3c27b",
+    "Firmware/MicroLab/V6Acquisition/WaveCard.cpp": "ed3f4850fa11946fde01db6644683f1e0f6ad2c314d3e2520e368e60fb11da18",
+    "Firmware/MicroLab/V6Acquisition/WaveCard.h": "2a4d2125104cc3257c4d8e4d8ecd5d0736a683ec8d8ff2ecda1633e18b453b19",
+    "Firmware/Capture/acquisition.cpp": "c1c27707782f1dc7a7a0fead3c2461aa0cd7c1ee0e91818e35ae4a81030c6ef7",
+    "Firmware/Capture/acquisition.h": "3337b9d74a206bb25c45502f8124fafef263e83a827b3fdf65060ffc4bd7652d",
+    "Firmware/Capture/adc_setup.c": "152694c68414bb130f3edb71634326f78409a94d61e7be7eef3542412d2fccbf",
+    "Firmware/Capture/adc_setup.h": "16b4ade54eb9d53e3901a10726f19abe809877aae2bf6deefdb806239a287b57",
+    "Firmware/Capture/capture.c": "05527f1a9fc78c36ebb39471516a49857e642e4a8473af58b7a74a4030b52df1",
+    "Firmware/Capture/capture.h": "d5680049f69b5a9240af6ede7ff6a2788a6b6954ca476fd2211febae5c65b145",
+    "Firmware/Capture/context.cpp": "d897d67adeff28f67682984dbf9f878161089c5674c0d82f95e790327a541d7c",
+    "Firmware/Capture/context.h": "c54b3796402fce241f1c5eef3b2f3bf4203c9cd5512937409e9f0c13d975c9e7",
+    "Firmware/Capture/frame.c": "556610ed5c08c76903b83aa57b84b33d658c7798bdb502c0192b90edaf9f17bd",
+    "Firmware/Capture/frame.h": "a112a77d9afac3cfd424414c4f3b661e268aaa781998eb0a3937800a00e50aa3",
+    "Firmware/Capture/records.c": "18bbadc54d830ea6f3128b7caf0e39d1360b31f7cf1763c6098b2ef0051dd7c0",
+    "Firmware/Capture/records.h": "beba842227917872805d285a311224b8b383ee0476cdd006b5701d36e1e9058b",
+    "Firmware/Capture/storage.cpp": "7baa93b58e54a8d72a0128772b4b3f2e6b3d3dd07c8458c3316555f827d3c5ae",
+    "Firmware/Capture/storage.h": "a2847fb8999e5dda9a12a5c4acfb64608604c1679470f726d3690fe09aa26b20",
+    "Firmware/Capture/window_queue.c": "6e6d878e33ea5fbf151930f001897d63bbfc4e51dc659ace8e78bbb4e0ff5435",
+    "Firmware/Capture/window_queue.h": "40f3c1b40303e261deca70fdf1b31da1887f6b6ee30c590db119995bdeaa8393"
+  }
+}

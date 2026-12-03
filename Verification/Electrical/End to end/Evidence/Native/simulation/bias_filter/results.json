@@ -1,0 +1,141 @@
+{
+  "source": "simulated V5 trace",
+  "parts": {
+    "R409": 100.0,
+    "R415": 1000.0,
+    "C407": 9.999999999999999e-06
+  },
+  "branches": 6,
+  "branch_R_ohm": 10000.0,
+  "branch_C_F": 1e-06,
+  "cases": [
+    {
+      "case": "short_write-0",
+      "effective_fraction": 0.45,
+      "fitted": {
+        "cathode_min_mV": -2.4559137358204537,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 1.4037990849376445,
+        "step_to_1pct_ms": 22.537134700044405
+      },
+      "trial": {
+        "cathode_min_mV": -1.0181297610334272,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 4.353799084938547,
+        "step_to_1pct_ms": 46.53994104503313
+      }
+    },
+    {
+      "case": "short_write-1",
+      "effective_fraction": 0.45,
+      "fitted": {
+        "cathode_min_mV": -2.4559137358204537,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 1.4037990849376445,
+        "step_to_1pct_ms": 22.537134700044405
+      },
+      "trial": {
+        "cathode_min_mV": -1.0181297610334272,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 4.353799084938547,
+        "step_to_1pct_ms": 46.53994104503313
+      }
+    },
+    {
+      "case": "short_write-2",
+      "effective_fraction": 1.0,
+      "fitted": {
+        "cathode_min_mV": -1.11051548422725,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 2.7720451771947596,
+        "step_to_1pct_ms": 50.08252155565426
+      },
+      "trial": {
+        "cathode_min_mV": -0.4584449937059556,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 9.352045177196775,
+        "step_to_1pct_ms": 103.42209121118474
+      }
+    },
+    {
+      "case": "short_write-3",
+      "effective_fraction": 1.0,
+      "fitted": {
+        "cathode_min_mV": -1.11051548422725,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 2.7720451771947596,
+        "step_to_1pct_ms": 50.08252155565426
+      },
+      "trial": {
+        "cathode_min_mV": -0.4584449937059556,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 9.352045177196775,
+        "step_to_1pct_ms": 103.42209121118474
+      }
+    },
+    {
+      "case": "short_write-4",
+      "effective_fraction": 0.45,
+      "fitted": {
+        "cathode_min_mV": -2.4559137358209635,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 1.4037990850179274,
+        "step_to_1pct_ms": 22.537134700044405
+      },
+      "trial": {
+        "cathode_min_mV": -1.0181297610335105,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 4.353799085018831,
+        "step_to_1pct_ms": 46.53994104503313
+      }
+    },
+    {
+      "case": "short_write-5",
+      "effective_fraction": 0.45,
+      "fitted": {
+        "cathode_min_mV": -2.4559137358209635,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 1.4037990850179274,
+        "step_to_1pct_ms": 22.537134700044405
+      },
+      "trial": {
+        "cathode_min_mV": -1.0181297610335105,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 4.353799085018831,
+        "step_to_1pct_ms": 46.53994104503313
+      }
+    },
+    {
+      "case": "short_write-6",
+      "effective_fraction": 1.0,
+      "fitted": {
+        "cathode_min_mV": -1.1105154842271094,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 2.77204517714158,
+        "step_to_1pct_ms": 50.08252155565426
+      },
+      "trial": {
+        "cathode_min_mV": -0.4584449937057643,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 9.352045177143594,
+        "step_to_1pct_ms": 103.42209121118474
+      }
+    },
+    {
+      "case": "short_write-7",
+      "effective_fraction": 1.0,
+      "fitted": {
+        "cathode_min_mV": -1.1105154842271094,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 2.77204517714158,
+        "step_to_1pct_ms": 50.08252155565426
+      },
+      "trial": {
+        "cathode_min_mV": -0.4584449937057643,
+        "cathode_max_mV": 0.0,
+        "time_of_min_ms": 9.352045177143594,
+        "step_to_1pct_ms": 103.42209121118474
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+run_id,condition,station,capture_rate_Hz,word_bits,temperature_C,upper_preblocking_V,card_VDD_min_V,AVDD_min_V,buck_5V_min_V,BIAS_min_V,VMID_min_V,VMID_max_V,peak_input_mA,elapsed_s,independent_slots,drdy_edges,valid_frames,spi_min_release_us,queue_high_water,max_write_stall_ms,host_growth_bytes,card_growth_bytes,host_usable_bytes,card_usable_bytes,pulser_trials,eligible_pulses,missed_pulses,extra_crossings,dark_live_s,max_rearm_us,lost_conversions,lost_windows,host_recovery,card_recovery,joint_inspection_ref,optical_trace_ref,raw_directory,decision
+,idle,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,real_writes,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,dummy_load,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,writer_stall,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,interrupted_write,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,retaped_idle,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,retaped_writes,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,opaque_idle,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,opaque_writes,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,retaped_opaque_idle,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,retaped_opaque_writes,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

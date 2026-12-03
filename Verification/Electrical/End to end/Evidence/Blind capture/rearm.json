@@ -1,0 +1,57 @@
+{
+  "excursion": {
+    "accepted_frames": 8192,
+    "detected": [
+      1000
+    ],
+    "extra_crossing_frames": [
+      3400
+    ],
+    "frames": 8192,
+    "injected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "observer": {
+      "asserted_tail_frames": 4792,
+      "baseline_codes": -415594,
+      "crossings": 2,
+      "last_sample_codes": 0,
+      "longest_asserted_frames": 4792
+    },
+    "plateau_mV": -60.0,
+    "reported_gaps": []
+  },
+  "flat": {
+    "accepted_frames": 8192,
+    "detected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "extra_crossing_frames": [],
+    "frames": 8192,
+    "injected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "observer": {
+      "asserted_tail_frames": 0,
+      "baseline_codes": 0,
+      "crossings": 5,
+      "last_sample_codes": 0,
+      "longest_asserted_frames": 1
+    },
+    "plateau_mV": 0,
+    "reported_gaps": []
+  },
+  "lockout_reproduced": true
+}

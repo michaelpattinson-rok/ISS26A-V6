@@ -1,0 +1,27 @@
+Synthetic fixture only. The charge column is an arbitrary scoring label. The programmed ADC step was 45 mV.
+idle  8192/8192 verified slots
+  Longest DRDY to select 0.250 µs. Smallest select release margin 0.750 µs.
+45 fC  5/5 matched, 0 excluded. Efficiency 100.00% (95% Wilson 56.55% to 100.00%).
+No dark live time supplied.
+0 triggers fell outside live intervals.
+{
+  "run_id": "software-check",
+  "condition": "idle",
+  "scope": "ee26120200000000000000006f020000.1",
+  "elapsed_s": 0.256,
+  "accepted_frames": 8192,
+  "events_per_elapsed_s": 23.4375,
+  "media": {
+    "host": {
+      "bytes_per_day": 287887500.0,
+      "bytes_30_days": 8636625000,
+      "margin_bytes": 991363375000
+    },
+    "card": {
+      "bytes_per_day": 481950000.0,
+      "bytes_30_days": 14458500000,
+      "margin_bytes": 985541500000
+    }
+  },
+  "unresolved": []
+}

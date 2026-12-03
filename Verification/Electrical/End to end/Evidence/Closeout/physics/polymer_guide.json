@@ -1,0 +1,236 @@
+{
+  "transport": {
+    "engine": "geant4",
+    "material_boxes": 1754,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$"
+  },
+  "electrostatic": [
+    {
+      "pitch_mm": 4,
+      "iterations": 80,
+      "field_axis": "Y",
+      "relative_projected_field": [
+        -0.9465499193077828,
+        -0.7855987225436979,
+        -0.9590097331575316,
+        -0.7914192681900963,
+        -0.8914638445341041,
+        -0.744397987612876,
+        -0.9382700395395593,
+        -0.7750967668149988
+      ],
+      "grounded_cells": 484,
+      "dielectric_cells": 1077
+    },
+    {
+      "pitch_mm": 2,
+      "iterations": 236,
+      "field_axis": "Y",
+      "relative_projected_field": [
+        -0.87653103270927,
+        -0.8704922460908825,
+        -0.8859524020013226,
+        -0.8783555474893504,
+        -0.8400744581266123,
+        -0.8114635793652063,
+        -0.8930987452957984,
+        -0.9000871740749562
+      ],
+      "grounded_cells": 3793,
+      "dielectric_cells": 8731
+    }
+  ],
+  "primaries": 24800,
+  "tracks_and_vias": 3140,
+  "buck_coupling_fF": [
+    0.0005201330671027782,
+    0.000530532294650764,
+    0.00034627840174775637,
+    0.0004020315157378334,
+    0.00022005579646931507,
+    0.0002742499153832257,
+    0.0001562755233160039,
+    0.0002183338477595562
+  ],
+  "adc_clipped_samples": 0,
+  "channels": [
+    {
+      "channel": 0,
+      "deposits": 7,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 61
+    },
+    {
+      "channel": 1,
+      "deposits": 21,
+      "live_deposits": 1,
+      "matched": 0,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 2,
+      "deposits": 3,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 63
+    },
+    {
+      "channel": 3,
+      "deposits": 18,
+      "live_deposits": 1,
+      "matched": 1,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 4,
+      "deposits": 4,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 58
+    },
+    {
+      "channel": 5,
+      "deposits": 24,
+      "live_deposits": 1,
+      "matched": 1,
+      "unmatched_crossings": 1
+    },
+    {
+      "channel": 6,
+      "deposits": 2,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 65
+    },
+    {
+      "channel": 7,
+      "deposits": 18,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 0
+    }
+  ],
+  "capture": {
+    "CH1_observer": {
+      "asserted_tail_frames": 0,
+      "longest_asserted_frames": 0,
+      "crossings": 0
+    },
+    "stop_reason": 1,
+    "stop": 909,
+    "events": 250,
+    "windows": 233,
+    "refused": 0,
+    "host_peak": 242,
+    "context_lost": 0
+  },
+  "recovered": {
+    "scope": "ee261202000000000000000021350000.1",
+    "crossings": 250,
+    "accepted_frames": 909,
+    "final_interval": "closed",
+    "temperatures": [
+      [
+        2500,
+        2525,
+        2475
+      ]
+    ],
+    "gaps": [
+      [
+        0,
+        909,
+        1
+      ],
+      [
+        234,
+        909,
+        1
+      ],
+      [
+        235,
+        909,
+        1
+      ],
+      [
+        236,
+        909,
+        1
+      ],
+      [
+        237,
+        909,
+        1
+      ],
+      [
+        238,
+        909,
+        1
+      ],
+      [
+        239,
+        909,
+        1
+      ],
+      [
+        240,
+        909,
+        1
+      ],
+      [
+        241,
+        909,
+        1
+      ],
+      [
+        242,
+        909,
+        1
+      ],
+      [
+        243,
+        909,
+        1
+      ],
+      [
+        244,
+        909,
+        1
+      ],
+      [
+        245,
+        909,
+        1
+      ],
+      [
+        246,
+        909,
+        1
+      ],
+      [
+        247,
+        909,
+        1
+      ],
+      [
+        248,
+        909,
+        1
+      ],
+      [
+        249,
+        909,
+        1
+      ],
+      [
+        250,
+        909,
+        1
+      ]
+    ],
+    "controls": 0,
+    "problems": []
+  },
+  "verified_windows": 233
+}

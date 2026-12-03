@@ -1,0 +1,15 @@
+Actual sketch exercised RTC, PGOOD, reservation, DMA ownership, both wire widths, warmup, power loss, bad CRC, overlap, timeout and restart.
+Actual sketch exercised RTC, PGOOD, reservation, DMA ownership, both wire widths, warmup, power loss, bad CRC, overlap, timeout and restart.
+Both actual DMA handlers retained GP29 rising ordinals at eight frames backlog and across ring wrap; ordinary capture left GP29 untouched.
+Actual SPI1 worker exercised exclusive runs, stall metrics, partial retry, absent card and a CID swap.
+07000000000000000000000000000000.2   2 resolved crossings   2 control IDs   3 retrieved windows   0.0375 s counted
+3 source files, 0 import issues, 0 disputed fact keys. /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/Firmware/Capture/tmpos582_4z/retrieved/summary.json
+16 bits, 5s stall, case 0: 83 events, 82 synced windows, FIFO 50, 0 refused, 20 row refusals
+16 bits, 7s stall, case 1: 103 events, 83 synced windows, FIFO 51, 19 refused, 20 row refusals
+16 bits, 5s stall, case 2: 83 events, 0 synced windows, FIFO 51, 31 refused, 20 row refusals
+16 bits, 5s stall, case 3: 83 events, 0 synced windows, FIFO 51, 31 refused, 20 row refusals
+24 bits, 5s stall, case 0: 83 events, 82 synced windows, FIFO 50, 0 refused, 20 row refusals
+24 bits, 7s stall, case 1: 103 events, 83 synced windows, FIFO 51, 19 refused, 20 row refusals
+24 bits, 5s stall, case 2: 83 events, 0 synced windows, FIFO 51, 31 refused, 20 row refusals
+24 bits, 5s stall, case 3: 83 events, 0 synced windows, FIFO 51, 31 refused, 20 row refusals
+All signed samples, loss IDs, provider rows and resynchronized card records matched.

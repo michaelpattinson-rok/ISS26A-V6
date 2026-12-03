@@ -1,0 +1,173 @@
+{
+  "adc_clipped_channel_samples": 0,
+  "dark_CH1": {
+    "assumed_writes": {
+      "crossings": 270,
+      "live_seconds": 8.0,
+      "per_hour": 121500.0,
+      "poisson_one_sided_95_upper_per_hour": null
+    },
+    "idle": {
+      "crossings": 0,
+      "live_seconds": 8.0,
+      "per_hour": 0.0,
+      "poisson_one_sided_95_upper_per_hour": 1348.0795230992958
+    }
+  },
+  "generated_corr_max_absolute_error": 0.00783553620565899,
+  "generated_noise_rms_max_relative_error": 0.0023247543709772334,
+  "input_frames": 132944,
+  "load": "combined",
+  "noise_seed": 2601202,
+  "oracle": {
+    "cli_extract_mismatches": 0,
+    "landing_to_measured_channel": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "sample_mismatches": 0,
+    "signed_samples": 663552,
+    "tagged_estimation": [
+      {
+        "mean_fc": -0.6479229015276068,
+        "n": 64,
+        "q_fc": -0.5,
+        "sd_fc": 1.2905971800097356
+      },
+      {
+        "mean_fc": 0.020561778899608474,
+        "n": 64,
+        "q_fc": 0.0,
+        "sd_fc": 1.2058487317608506
+      },
+      {
+        "mean_fc": 0.49727637603395525,
+        "n": 64,
+        "q_fc": 0.5,
+        "sd_fc": 1.1085793057979956
+      }
+    ],
+    "windows": 1296
+  },
+  "producer": {
+    "CH1_observer": {
+      "asserted_tail_frames": 0,
+      "baseline_codes": 408,
+      "crossings": 271,
+      "last_sample_codes": -6400,
+      "longest_asserted_frames": 23
+    },
+    "context_lost": 0,
+    "events": 1296,
+    "host_peak": 6,
+    "refused": 0,
+    "stop": 132944,
+    "stop_reason": 0,
+    "windows": 1296
+  },
+  "rail_fraction": 1.0,
+  "rate": 4000,
+  "rear_singles": [
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 0.0
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 0.5
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 2.0
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 4.0
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 8.0
+    }
+  ],
+  "rear_threshold_codes": 131072,
+  "recovered": {
+    "accepted_frames": 132944,
+    "controls": 10,
+    "crossings": 1286,
+    "final_interval": "closed",
+    "gaps": [],
+    "problems": [],
+    "scope": "ee26120200000000000000002f010000.1",
+    "temperatures": [
+      [
+        2500,
+        2525,
+        2475
+      ]
+    ]
+  },
+  "separate": {},
+  "temp_C": 25,
+  "wire_bits": 16,
+  "wire_sha256": "c64105d63afe2f2ee7b46692d7d4d29d837152ceb7cebdc0c3c6df102676f6c3"
+}

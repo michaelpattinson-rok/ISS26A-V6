@@ -1,0 +1,143 @@
+{
+  "transport": {
+    "engine": "straight"
+  },
+  "electrostatic": [
+    {
+      "pitch_mm": 4,
+      "iterations": 87,
+      "field_axis": "Y",
+      "relative_projected_field": [
+        -0.16182604593132657,
+        -0.34170440819093867,
+        -0.47044026937664707,
+        -0.5846291648332939,
+        -0.1782438161754653,
+        -0.30318756822467174,
+        -0.4774445536421982,
+        -0.583584480895452
+      ],
+      "grounded_cells": 1054,
+      "dielectric_cells": 509
+    },
+    {
+      "pitch_mm": 2,
+      "iterations": 134,
+      "field_axis": "Y",
+      "relative_projected_field": [
+        -0.009377752485573067,
+        -0.010760053490578661,
+        -0.05768836543413249,
+        -0.014840735003544504,
+        -0.008338299723675757,
+        -0.010119388989381795,
+        -0.02296089168374234,
+        -0.025464603675828115
+      ],
+      "grounded_cells": 8743,
+      "dielectric_cells": 3781
+    }
+  ],
+  "primaries": 516,
+  "tracks_and_vias": 3140,
+  "buck_coupling_fF": [
+    0.0005201330671027782,
+    0.000530532294650764,
+    0.00034627840174775637,
+    0.0004020315157378334,
+    0.00022005579646931507,
+    0.0002742499153832257,
+    0.0001562755233160039,
+    0.0002183338477595562
+  ],
+  "adc_clipped_samples": 0,
+  "channels": [
+    {
+      "channel": 0,
+      "deposits": 0,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 1,
+      "deposits": 7,
+      "live_deposits": 7,
+      "matched": 0,
+      "unmatched_crossings": 16
+    },
+    {
+      "channel": 2,
+      "deposits": 1,
+      "live_deposits": 1,
+      "matched": 0,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 3,
+      "deposits": 11,
+      "live_deposits": 11,
+      "matched": 1,
+      "unmatched_crossings": 16
+    },
+    {
+      "channel": 4,
+      "deposits": 0,
+      "live_deposits": 0,
+      "matched": 0,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 5,
+      "deposits": 5,
+      "live_deposits": 5,
+      "matched": 0,
+      "unmatched_crossings": 16
+    },
+    {
+      "channel": 6,
+      "deposits": 1,
+      "live_deposits": 1,
+      "matched": 1,
+      "unmatched_crossings": 0
+    },
+    {
+      "channel": 7,
+      "deposits": 4,
+      "live_deposits": 4,
+      "matched": 0,
+      "unmatched_crossings": 15
+    }
+  ],
+  "capture": {
+    "CH1_observer": {
+      "asserted_tail_frames": 0,
+      "longest_asserted_frames": 170,
+      "crossings": 16
+    },
+    "stop_reason": 0,
+    "stop": 32000,
+    "events": 67,
+    "windows": 67,
+    "refused": 0,
+    "host_peak": 6,
+    "context_lost": 0
+  },
+  "recovered": {
+    "scope": "ee261202000000000000000021350000.1",
+    "crossings": 65,
+    "accepted_frames": 32000,
+    "final_interval": "closed",
+    "temperatures": [
+      [
+        2500,
+        2525,
+        2475
+      ]
+    ],
+    "gaps": [],
+    "controls": 2,
+    "problems": []
+  },
+  "verified_windows": 67
+}

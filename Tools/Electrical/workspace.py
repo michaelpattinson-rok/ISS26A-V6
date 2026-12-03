@@ -94,7 +94,9 @@ def main():
     parser.add_argument('command',choices=['bootstrap','doctor','inventory','baseline','open','render','check','simulate','compare','demo','bom','fabricate','review'])
     parser.add_argument('--board',choices=BOARDS);parser.add_argument('--region');parser.add_argument('--before',type=Path);parser.add_argument('--after',type=Path)
     parser.add_argument('--editor',choices=['pcbnew','eeschema','kicad'],default='kicad')
+    parser.add_argument('--extended', action='store_true', help='Run power, overload recovery and interference regressions with simulate')
     args=parser.parse_args()
+    if args.extended and args.command!='simulate':parser.error('--extended requires simulate')
     selected=[args.board] if args.board else BOARDS
     if args.region and not args.board:parser.error('--region requires --board')
     lock=(RT/'writer.lock').open('a+')
@@ -119,7 +121,7 @@ def main():
                 'source_manifest':'sources.json','support_inputs':{str(p.relative_to(ROOT)):digest(p) for p in [ROOT/'Mechanical/Fit/.work/mesh.json',ROOT/'Mechanical/Fit/Source/dimensions.py'] if p.exists()},
                 'dependencies':{str(p.relative_to(ROOT)):digest(p) for p in list(HERE.glob('*'))+list((ROOT/'Tools').glob('*.py')) if p.is_file()},
                  'exit_status':int(any(v['status'] in ('failed','blocked') for v in results.values())),
-                'scope':{'measured_hardware':'not run','vendor_amplifier_thermal_and_overload_model':'unsupported','full_detector_and_cassette_3d':'unsupported'},
+                'scope':{'measured_hardware':'not run','vendor_amplifier_overload':results.get('recovery',{'status':'not run'})['status'],'physical_overload_recovery':'not measured','full_detector_and_cassette_3d':'unsupported'},
                 'versions':{'KiCad':subprocess.check_output([CLI,'version'],text=True).strip() if CLI.exists() else None,'macOS':platform.mac_ver()[0],'uv':subprocess.check_output([RT/'bin/uv','--version'],text=True).strip() if (RT/'bin/uv').exists() else None},
                 'outputs':inventory,'git':git_state(),'toolchain':{str(p):digest(p) for p in (CLI,KP,PYTHON,RT/'spice/bin/ngspice',RT/'bin/uv') if p.is_file()}}
         dump(run/'report.json',report)
@@ -184,6 +186,23 @@ def main():
         if len(selected)!=2:parser.error('Joined simulations need both boards')
         for label,argv in [('receiver',[PYTHON,work/'Tools/check_receiver_spice.py',*[run/n/'nets.xml' for n in BOARDS]]),('noise',[PYTHON,work/'Tools/receiver_noise.py']),('sweeps',[PYTHON,HERE/'sweep.py',run])]:
             step(label,lambda:execute(argv,run/(label+'.log'),run))
+    if args.extended:
+        suite=work/'Tools/Electrical/regression'
+        if not suite.exists():
+            shutil.copytree(HERE/'regression',suite)
+        dump(run/'regression-inputs.json',{str(p.relative_to(work)):digest(p) for p in suite.rglob('*') if p.is_file()})
+        def run_study(label):
+            dest=run/label
+            dest.mkdir()
+            if label=='recovery':
+                for url,archive,*_ in json.loads((suite/'models.json').read_text()).values():
+                    if not (RT/'models'/archive).is_file():
+                        raise FileNotFoundError(f'Missing pinned model {archive}. Source: {url}')
+            options = ['--json', dest/'results.json'] if label == 'bias_filter' else []
+            execute([PYTHON,suite/(label+'.py'),run,*options],dest/'run.log',dest)
+        for label in ('power','bias_filter','recovery','interference','midpoint_noise'):
+            step(label,lambda:run_study(label))
+        step('extended summary',lambda:execute([PYTHON,suite/'report.py',run],run/'extended-summary.log',run))
     if cmd=='review':step('inspection sheets',lambda:execute([PYTHON,HERE/'contact.py',run],run/'inspection.log'))
     if cmd=='demo':step('bounded edits and fault',lambda:execute([PYTHON,HERE/'demo.py',run,*selected],run/'demo.log'))
     return finish()

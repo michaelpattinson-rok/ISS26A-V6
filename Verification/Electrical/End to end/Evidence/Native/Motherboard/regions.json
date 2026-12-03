@@ -1,0 +1,284 @@
+{
+  "board": "Motherboard",
+  "copper": "saved fills",
+  "pcb_sha256": "8cd74bf77f25537d9abd239fbd7b3798029b2e32f16d54799237b6d7b25a0b32",
+  "underside": "mirrored around crop center",
+  "views": {
+    "ADC-0-input": {
+      "editor_box_mm": [
+        206.665,
+        91.855,
+        213.005,
+        105.745
+      ],
+      "selection": [
+        "C2",
+        "R3",
+        "R4"
+      ]
+    },
+    "ADC-1-input": {
+      "editor_box_mm": [
+        206.665,
+        93.035,
+        213.005,
+        109.305
+      ],
+      "selection": [
+        "C7",
+        "R13",
+        "R14"
+      ]
+    },
+    "ADC-2-input": {
+      "editor_box_mm": [
+        202.095,
+        88.445,
+        210.315,
+        95.635
+      ],
+      "selection": [
+        "C12",
+        "R23",
+        "R24"
+      ]
+    },
+    "ADC-3-input": {
+      "editor_box_mm": [
+        199.945,
+        87.905,
+        208.305,
+        95.635
+      ],
+      "selection": [
+        "C17",
+        "R33",
+        "R34"
+      ]
+    },
+    "ADC-4-input": {
+      "editor_box_mm": [
+        197.905,
+        85.945,
+        206.285,
+        95.635
+      ],
+      "selection": [
+        "C22",
+        "R43",
+        "R44"
+      ]
+    },
+    "ADC-5-input": {
+      "editor_box_mm": [
+        195.995,
+        82.905,
+        204.264999,
+        96.395
+      ],
+      "selection": [
+        "C27",
+        "R53",
+        "R54"
+      ]
+    },
+    "ADC-6-input": {
+      "editor_box_mm": [
+        188.955,
+        90.395,
+        203.905,
+        106.245
+      ],
+      "selection": [
+        "C32",
+        "R63",
+        "R64"
+      ]
+    },
+    "ADC-7-input": {
+      "editor_box_mm": [
+        186.955,
+        95.065,
+        206.945,
+        109.505
+      ],
+      "selection": [
+        "C37",
+        "R73",
+        "R74"
+      ]
+    },
+    "ADC-reference": {
+      "editor_box_mm": [
+        196.045,
+        92.725,
+        210.175,
+        105.075
+      ],
+      "selection": [
+        "U6",
+        "C50"
+      ]
+    },
+    "S1-input-feedback": {
+      "editor_box_mm": [
+        161.975,
+        106.03,
+        176.275,
+        117.145
+      ],
+      "selection": [
+        "D11",
+        "U11",
+        "R603",
+        "C603"
+      ]
+    },
+    "S1-shaper": {
+      "editor_box_mm": [
+        151.295,
+        109.345,
+        165.935,
+        121.255
+      ],
+      "selection": [
+        "U1",
+        "R1",
+        "C1",
+        "C6"
+      ]
+    },
+    "S2-input-feedback": {
+      "editor_box_mm": [
+        161.975,
+        84.93,
+        176.275,
+        96.045
+      ],
+      "selection": [
+        "D12",
+        "U12",
+        "R613",
+        "C613"
+      ]
+    },
+    "S2-shaper": {
+      "editor_box_mm": [
+        155.615,
+        81.365,
+        164.985,
+        96.005
+      ],
+      "selection": [
+        "U2",
+        "R21",
+        "C11",
+        "C16"
+      ]
+    },
+    "S3-input-feedback": {
+      "editor_box_mm": [
+        173.725,
+        103.955,
+        188.025,
+        115.07
+      ],
+      "selection": [
+        "D13",
+        "U13",
+        "R623",
+        "C623"
+      ]
+    },
+    "S3-shaper": {
+      "editor_box_mm": [
+        181.495,
+        107.815,
+        194.135,
+        121.255
+      ],
+      "selection": [
+        "U3",
+        "R41",
+        "C21",
+        "C26"
+      ]
+    },
+    "S4-input-feedback": {
+      "editor_box_mm": [
+        173.725,
+        82.855,
+        188.025,
+        93.97
+      ],
+      "selection": [
+        "D14",
+        "U14",
+        "R633",
+        "C633"
+      ]
+    },
+    "S4-shaper": {
+      "editor_box_mm": [
+        183.495,
+        81.365,
+        195.185,
+        95.755
+      ],
+      "selection": [
+        "U4",
+        "R61",
+        "C31",
+        "C36"
+      ]
+    },
+    "SD": {
+      "editor_box_mm": [
+        126.625,
+        94.75,
+        148.175,
+        122.675
+      ],
+      "selection": [
+        "J4",
+        "U44"
+      ]
+    },
+    "calibration": {
+      "editor_box_mm": [
+        114.36,
+        79.275,
+        137.755,
+        92.005
+      ],
+      "selection": [
+        "R82",
+        "R83",
+        "U46"
+      ]
+    },
+    "joint": {
+      "editor_box_mm": [
+        159.625,
+        96.375,
+        190.375,
+        107.625
+      ],
+      "selection": [
+        "J2"
+      ]
+    },
+    "switching-supply": {
+      "editor_box_mm": [
+        114.125,
+        108.925,
+        129.575,
+        118.675
+      ],
+      "selection": [
+        "U42",
+        "L1"
+      ]
+    }
+  }
+}

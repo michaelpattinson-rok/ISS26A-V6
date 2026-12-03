@@ -2,6 +2,8 @@
 
 [Open the editable Blender gallery](../Visual%20Rendering/V6%20Gallery.blend) · [Render sources and instructions](../Visual%20Rendering/README.md)
 
+Each of the 45 images has a 7680 pixel master and a matching [3840 pixel copy](4K/). The 4K folder mirrors the filenames and subfolders below.
+
 ## Boards
 
 Open a PNG at full size to read the silk, component markings and individual joint numbers. The two views in each row use the same orthographic camera. The motherboard front looks down on the cassette. The upright front looks squarely at its solder lands.
@@ -26,14 +28,14 @@ The motherboard arrives with its hinged MicroSD socket J4 and buck inductor L1 f
 | [5. Four wired stations](Rev%203%20assembly/05%20Four%20wired%20stations.png) | The upper cans and lower ceramics face the lid. Three frames hold coupons. The fourth has the same retaining geometry around the empty control. Seat and lock each frame before soldering its detector leads. |
 | [6. Cassette closed](Rev%203%20assembly/06%20Cassette%20closed.png) | Two engraved shells cover the four stations. The upper restraint and shutter are installed. |
 | [7. Tower closures exploded](Rev%203%20assembly/07%20Tower%20closures%20exploded.png) | Both shells, the shutter and the restraint are separated to expose the closures around the upright. During assembly the shells lower over the frames, then the shutter and upper restraint go on last. |
-| [8. Optical section](Rev%203%20assembly/08%20Station%20one%20optical%20section.png) | The native Fusion section cuts through the detector centers, the specimen and its supports. |
+| [8. Optical section](Rev%203%20assembly/08%20Station%20one%20optical%20section.png) | The Rev 3 meshes are cut at the native Fusion analysis plane through the detector centers, the specimen and its supports. |
 
-Use the [Rev 3 fit record](../Mechanical/Rev%203/Fit%20record.md#assembly) for fastener sizes, lead forming, cap and tape placement, and the assembly order. The earlier cassette images in the gallery root depict previous geometry.
+Use the [Rev 3 fit record](../Mechanical/Rev%203/Fit%20record.md#assembly) for fastener sizes, lead forming, cap and tape placement, and the assembly order. The alternate cassette views in the gallery root show the same Rev 3 geometry.
 
 ## Geometry and markings
 
-The PCB surfaces come from the routed KiCad files, including mask openings, exposed copper, plated holes, both silk layers and the ISS artwork. The detector cases, lead paths, holder, prints and fasteners come from the Rev 3 Fusion archive. The joint close views use Fusion’s nominal solder fillet geometry. Actual fillets vary with wetting and solder volume. [Motherboard](../Motherboard/Motherboard.kicad_pcb) · [Daughterboard](../Daughterboard/Daughterboard.kicad_pcb) · [Fusion archive](../Mechanical/Rev%203/V6%20Rev%203%20Mechanical.f3d)
+The PCB surfaces come from KiCad, including mask openings, copper, plated holes and both silk layers. Detector cases, lead paths and cassette positions come from Rev 3 Fusion. The images show seated terminals, curved solder fillets and threaded fasteners. All 18 board joint fillets are visible on the upright’s contact face. [Motherboard](../Motherboard/Motherboard.kicad_pcb) · [Daughterboard](../Daughterboard/Daughterboard.kicad_pcb) · [Fusion archive](../Mechanical/Rev%203/V6%20Rev%203%20Mechanical.f3d) · [Editable scene](../Visual%20Rendering/V6%20Gallery.blend)
 
-The [earlier detailed board renders](Boards/) show the preceding 222 motherboard and 29 upright factory placements. Use the board table above for the current hand and factory split. In the detailed renders, package geometry substitutes for unavailable native bodies. The ADC, five dual op amps and two regulators use library packages with matching visible outlines and pin pitch. The socket, fuse, relay and oscillator use dimensioned visual models. Exact socket stamping, underside details, surface finishes and production lot markings can differ. The IC top marks use the selected device codes. [TI OPA365](https://www.ti.com/lit/ds/symlink/opa365.pdf) · [TI OPA2320](https://www.ti.com/lit/ds/symlink/opa320.pdf) · [TI ADS131M08](https://www.ti.com/lit/ds/symlink/ads131m08.pdf) · [Molex socket](https://www.molex.com/en-us/products/part-detail/0472192001)
+The [detailed board renders](Boards/) use the same factory and hand populations as the board table. The alternate upright views in the gallery root show the fitted small components with the detector pads exposed. Package geometry substitutes for unavailable native bodies. The ADC, five dual op amps and two regulators use library packages with matching visible outlines and pin pitch. The socket, fuse, relay and oscillator use dimensioned visual models. Exact socket stamping, underside details, surface finishes and production lot markings can differ. The IC top marks use the selected device codes. [TI OPA365](https://www.ti.com/lit/ds/symlink/opa365.pdf) · [TI OPA2320](https://www.ti.com/lit/ds/symlink/opa320.pdf) · [TI ADS131M08](https://www.ti.com/lit/ds/symlink/ads131m08.pdf) · [Molex socket](https://www.molex.com/en-us/products/part-detail/0472192001)
 
 The render registration was checked against the native pad centers. All 18 joints align by number along the row from X 62.25 to 87.75 mm at 1.50 mm pitch. All 20 detector lead landings match the Rev 3 reference coordinates. Fit, solder access and final markings on a delivered assembly still need physical inspection. [Fit evidence](../Mechanical/Rev%203/Evidence/Results.json)

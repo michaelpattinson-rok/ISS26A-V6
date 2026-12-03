@@ -1,0 +1,4 @@
+{
+  "OPA365": ["https://www.ti.com/lit/zip/sboc133","sboc133.zip","657264dc909924bd6fc31224e3f5ed9b8445e05781033f22731cdefab40c5565","OPA365-PSpiceFiles/SCHEMATIC1/TransientAnalysis/OPA365.lib","cc95b072dc92d3730f2d8c292a6657273d5007ceaaa62f7f504d2256ac722fc8"],
+  "OPAx320": ["https://www.ti.com/lit/zip/sbom438","sbom438.zip","d0478194a9914fe1813eb9675623a3127e0fc0c9ee2fe82e4988de710c12deaf","OPAx320.LIB","a3ecb23eb81d73b9d03cc4d44ef0e06ffdaadc995301bad1cb4882ba8a0f3b8c"]
+}

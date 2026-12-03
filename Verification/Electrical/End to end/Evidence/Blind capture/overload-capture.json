@@ -1,0 +1,800 @@
+{
+  "input_sha256": {
+    "recovery/TI-1450us-ch0-leak1-q-250-w0.npz": "fa8cc3f901691420f82a4b3a3bc413d51607e126c14d0004650e806c0bb8e561",
+    "recovery/TI-1450us-ch0-leak1-q-250-w1.npz": "a58687ac7b1b474fb1fcf5b6a3ad1fd002145f06fd41d06d8e2b6120fab8365d",
+    "recovery/TI-1450us-ch0-leak1-q0-w0.npz": "4cd7811f5a6193a4f81afebf286c83ba44ea4302daee8306c3a0146b6a060fd6",
+    "recovery/TI-1450us-ch0-leak1-q0-w1.npz": "3a3b265b3def842b92864f435f0ba198328df71b6e7e8f141732846855965251",
+    "recovery/TI-1450us-ch0-leak1-q250-w0.npz": "7674e53496ada9afaa1c9cbc2f64f581fea7d3848d87f67afaf259bc27528299",
+    "recovery/TI-1450us-ch0-leak1-q250-w1.npz": "8fa55e9bf5bcf1061828a6e115dc5a42a766b9b32e5646ecc1329559f91dd91f",
+    "recovery/TI-1450us-ch1-leak10-q-250-w0.npz": "3a644fe60633a273458d52840329d8533eaed08e2b16c8bf9ebffc251e24d41f",
+    "recovery/TI-1450us-ch1-leak10-q-250-w1.npz": "3cce8fe68b44f7c778c0286fd70227cbe63c8813aa818b44bc61b232fd90357f",
+    "recovery/TI-1450us-ch1-leak10-q0-w0.npz": "fad385acf2cb50a3d2ef64f06f6ec43e59463a97e8af5d9b6d8f4f69251334a5",
+    "recovery/TI-1450us-ch1-leak10-q0-w1.npz": "6beb5a44904c4bf6327243e619f138a1480737c4a2f5d92641dd5303a9f55383",
+    "recovery/TI-1450us-ch1-leak10-q250-w0.npz": "eb678eafe5a9437bbc05fe1c19c059d653960961a1382213b974ca2a4fbcca60",
+    "recovery/TI-1450us-ch1-leak10-q250-w1.npz": "8857922e4ba411d559632864ab920dd3cd1777a9bbd876fd0181bc3d3a363cbf",
+    "recovery/bounded-160000us-ch0-leak1-q-250-w0.npz": "d8ecc8dc34e961ac9b89d6f8b83d8da6e4519a464efe278c5710e854114c312a",
+    "recovery/bounded-160000us-ch0-leak1-q-250-w1.npz": "d32a3512594b8630606bd8bfa32cb1c021cdab64e51850c84702c82bfb625afa",
+    "recovery/bounded-160000us-ch0-leak1-q0-w0.npz": "e9533dfe8afd8d113c01bc53c3d53d87f962a2dda5ca9ee2af2a99f290fb1c7b",
+    "recovery/bounded-160000us-ch0-leak1-q0-w1.npz": "ba48ba243b8339f944ff3397f0e2664daf3877338192681eed9462a54389512e",
+    "recovery/bounded-160000us-ch0-leak1-q250-w0.npz": "a9a663a056e46ce909ae7b494fa953a70928c166c756d47f73fd1e0daed627ac",
+    "recovery/bounded-160000us-ch0-leak1-q250-w1.npz": "ad965a17dbfb29f132966c4cb3a88051021335e12cb96292fd21d32c03458eec",
+    "recovery/bounded-160000us-ch1-leak10-q-250-w0.npz": "3eb51036260969eb3de5d7f60adc042d5dc3082b036652344a7db2ad904e98bb",
+    "recovery/bounded-160000us-ch1-leak10-q-250-w1.npz": "2dcd347900297281510fbb0a3a4f59d2f0e7fbcc8b6ccae87dab437e34566cdf",
+    "recovery/bounded-160000us-ch1-leak10-q0-w0.npz": "8b861c4b172b94a427fb4ba981ce2f54cfded225c134377cff00dd926abb5f37",
+    "recovery/bounded-160000us-ch1-leak10-q0-w1.npz": "e746b011868987732e93c6251ddd9a149cfb359d7dc234ecb9552d1dc566b0c5",
+    "recovery/bounded-160000us-ch1-leak10-q250-w0.npz": "22b7a8ebc1cf95a2c855c893bc500037f15450327aaaa608554e0a3920025366",
+    "recovery/bounded-160000us-ch1-leak10-q250-w1.npz": "0c7602b9c01c53b12cf02c70b0f17561999cc729df41d39af159d7641bdabec0"
+  },
+  "note": "Each input schedule has matched additive noise. A physical single event has no paired noise cancellation.",
+  "paired_captures": 48,
+  "results": [
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.559780943833715,
+        1.5600122454686076
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 3,
+      "leak_nA": 1,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        2.4025440216064453,
+        2.353382110595703,
+        2.363395690917969
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.559780943833715,
+        1.5600122454686076
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 3,
+      "leak_nA": 1,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        2.097415924072265,
+        2.1348476409912105,
+        2.220010757446289
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.4471382389957734,
+        1.5600122344796128
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 4,
+      "leak_nA": 1,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        2.3993968963623047,
+        2.3519039154052734,
+        2.363443374633789
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9986900863352188,
+        0.9993718847509827,
+        1.0000201759341456
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.4471382389957734,
+        1.5600122344796128
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 4,
+      "leak_nA": 1,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        2.095270156860351,
+        2.1331787109375,
+        2.219820022583008
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.998976947210476,
+        0.9992182439525588,
+        0.9999140838112421
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.5597861858902353,
+        1.6728357263519094
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 4,
+      "leak_nA": 1,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        2.400970458984375,
+        2.3519515991210938,
+        2.365446090698242
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9993450431676094,
+        0.9993921465332091,
+        1.000867565168267
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.5597861858902353,
+        1.6728357263519094
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 4,
+      "leak_nA": 1,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        2.094697952270508,
+        2.133417129516601,
+        2.2217750549316406
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9987041331332699,
+        0.9993299233879074,
+        1.0007947247460103
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.5797979449465667,
+        1.5800134149707374
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 3,
+      "leak_nA": 10,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        1.9330501556396482,
+        1.9527912139892576,
+        2.002573013305664
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.5797979449465667,
+        1.5800134149707374
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 3,
+      "leak_nA": 10,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        1.9829750061035154,
+        1.882219314575195,
+        1.918649673461914
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.4751584612221567,
+        1.580164474083954
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 4,
+      "leak_nA": 10,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        1.9333362579345703,
+        1.950263977050781,
+        2.0015716552734375
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0001480056242138,
+        0.9987058335164701,
+        0.9994999642831631
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.4751584612221567,
+        1.580164474083954
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 4,
+      "leak_nA": 10,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        1.9848346710205078,
+        1.8799304962158203,
+        1.917600631713867
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0009378156110231,
+        0.9987839789223014,
+        0.9994532395556328
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.579655897240935,
+        1.6847021370013378
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 3,
+      "leak_nA": 10,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        1.929330825805664,
+        1.950263977050781,
+        2.0002841949462895
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9980759268852217,
+        0.9987058335164701,
+        0.9988570612186587
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.579655897240935,
+        1.6847021370013378
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450
+      ],
+      "horizon_us": 1450,
+      "last_capture_windows": 3,
+      "leak_nA": 10,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        1.9791126251220703,
+        1.8798828124999998,
+        1.9164562225341797
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9980522291155679,
+        0.9987586451498492,
+        0.9988567736163233
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "TI",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.5597227266982705,
+        1.559949048755853
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 6,
+      "leak_nA": 1,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        2.3979663848876953,
+        2.3510932922363277,
+        2.362203598022461,
+        2.0864486694335938,
+        2.0862579345703125
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.5597227266982705,
+        1.559949048755853
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 6,
+      "leak_nA": 1,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        2.093982696533203,
+        2.132129669189453,
+        2.2184371948242188,
+        2.3916244506835933,
+        2.3913860321044917
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.4470863956915436,
+        1.5599490468946295
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 7,
+      "leak_nA": 1,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        2.398681640625,
+        2.350902557373047,
+        2.362203598022461,
+        2.086305618286133,
+        2.0862579345703125
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0002982759649228,
+        0.9999188739707137,
+        1.0,
+        0.9999314379742207,
+        1.0
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.4470863956915436,
+        1.5599490468946295
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 7,
+      "leak_nA": 1,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        2.0949840545654297,
+        2.1317005157470703,
+        2.2182941436767574,
+        2.3914337158203125,
+        2.3913860321044917
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0004782074053833,
+        0.9997987207585991,
+        0.9999355171524372,
+        0.9999202488236704,
+        1.0
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.5597226774583475,
+        1.6728285767928628
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 7,
+      "leak_nA": 1,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        2.3972511291503906,
+        2.3513317108154297,
+        2.3620605468749996,
+        2.0865440368652344,
+        2.0862579345703125
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9997017240350773,
+        1.0001014075366084,
+        0.9999394416520315,
+        1.0000457080171863,
+        1.0
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 0,
+      "first_stage_range_V": [
+        1.5597226774583475,
+        1.6728285767928628
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 7,
+      "leak_nA": 1,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        2.0934104919433594,
+        2.1324634552001953,
+        2.218341827392578,
+        2.3916244506835933,
+        2.3913860321044917
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9997267386254953,
+        1.0001565505210896,
+        0.9999570114349583,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.5797388369008358,
+        1.579949929249752
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 6,
+      "leak_nA": 10,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        1.9316196441650388,
+        1.9495487213134763,
+        1.9992828369140625,
+        1.9600868225097658,
+        1.9599437713623047
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.5797388369008358,
+        1.579949929249752
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 6,
+      "leak_nA": 10,
+      "overload_fc": 0,
+      "paired_signed_witness_peak_mV": [
+        1.981544494628906,
+        1.8791675567626953,
+        1.9155979156494138,
+        1.9633769989013672,
+        1.9632339477539062
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.4750888672689302,
+        1.5801007272818526
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 7,
+      "leak_nA": 10,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        1.9310474395751953,
+        1.9497871398925781,
+        1.9994258880615237,
+        1.9600868225097658,
+        1.9600391387939453
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9997037695326966,
+        1.0001222942399415,
+        1.0000715512306813,
+        1.0,
+        1.0000486582487895
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.4750888672689302,
+        1.5801007272818526
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 7,
+      "leak_nA": 10,
+      "overload_fc": 250,
+      "paired_signed_witness_peak_mV": [
+        1.9809722900390623,
+        1.8793582916259766,
+        1.915454864501953,
+        1.9632339477539062,
+        1.9633769989013672
+      ],
+      "ratio_to_same_phase_nominal": [
+        0.9997112330349408,
+        1.0001014996574387,
+        0.9999253229781196,
+        0.9999271402550091,
+        1.0000728650539201
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.5795915749148548,
+        1.684798892116972
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 6,
+      "leak_nA": 10,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        1.9316196441650388,
+        1.949882507324219,
+        1.9992351531982422,
+        1.9600868225097658,
+        1.9601821899414062
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.000171211935918,
+        0.999976149589773,
+        1.0,
+        1.0001216456219741
+      ],
+      "sample_phase_ticks": 0,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    },
+    {
+      "channel": 1,
+      "first_stage_range_V": [
+        1.5795915749148548,
+        1.684798892116972
+      ],
+      "gaps_us": [
+        80,
+        420,
+        1450,
+        25000,
+        160000
+      ],
+      "horizon_us": 160000,
+      "last_capture_windows": 11,
+      "leak_nA": 10,
+      "overload_fc": -250,
+      "paired_signed_witness_peak_mV": [
+        1.981544494628906,
+        1.879596710205078,
+        1.915454864501953,
+        1.9632339477539062,
+        1.9632816314697261
+      ],
+      "ratio_to_same_phase_nominal": [
+        1.0,
+        1.0002283742292368,
+        0.9999253229781196,
+        0.9999271402550091,
+        1.0000242883513064
+      ],
+      "sample_phase_ticks": 64,
+      "shaper": "bounded",
+      "with_witness_clipped_samples": 0
+    }
+  ]
+}

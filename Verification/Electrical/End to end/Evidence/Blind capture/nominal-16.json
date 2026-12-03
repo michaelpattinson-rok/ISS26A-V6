@@ -1,0 +1,200 @@
+{
+  "adc_clipped_channel_samples": 0,
+  "dark_CH1": {
+    "assumed_writes": {
+      "crossings": 236,
+      "live_seconds": 8.0,
+      "per_hour": 106200.0,
+      "poisson_one_sided_95_upper_per_hour": null
+    },
+    "idle": {
+      "crossings": 0,
+      "live_seconds": 8.0,
+      "per_hour": 0.0,
+      "poisson_one_sided_95_upper_per_hour": 1348.0795230992958
+    }
+  },
+  "generated_corr_max_absolute_error": 0.004787851377139704,
+  "generated_noise_rms_max_relative_error": 0.0015357773154449639,
+  "input_frames": 670256,
+  "load": "combined",
+  "noise_seed": 2601202,
+  "oracle": {
+    "cli_extract_mismatches": 0,
+    "landing_to_measured_channel": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "sample_mismatches": 0,
+    "signed_samples": 621568,
+    "tagged_estimation": [
+      {
+        "mean_fc": -0.41959359527080115,
+        "n": 64,
+        "q_fc": -0.5,
+        "sd_fc": 0.5850938760776102
+      },
+      {
+        "mean_fc": 0.0741492803479922,
+        "n": 64,
+        "q_fc": 0.0,
+        "sd_fc": 0.6028992162394416
+      },
+      {
+        "mean_fc": 0.5422786029183606,
+        "n": 64,
+        "q_fc": 0.5,
+        "sd_fc": 0.5143115997965833
+      }
+    ],
+    "windows": 1214
+  },
+  "producer": {
+    "CH1_observer": {
+      "asserted_tail_frames": 149354,
+      "baseline_codes": -1799932,
+      "crossings": 237,
+      "last_sample_codes": 19200,
+      "longest_asserted_frames": 149354
+    },
+    "context_lost": 0,
+    "events": 1214,
+    "host_peak": 107,
+    "refused": 0,
+    "stop": 670256,
+    "stop_reason": 0,
+    "windows": 1214
+  },
+  "rail_fraction": 1.0,
+  "rate": 32000,
+  "rear_singles": [
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 0.0
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 0.5
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 2.0
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 4.0
+    },
+    {
+      "efficiency_95": [
+        0.0,
+        0.05662405979280239
+      ],
+      "eligible": 64,
+      "matched": 0,
+      "offered": 64,
+      "q_fc": 8.0
+    }
+  ],
+  "rear_threshold_codes": 131072,
+  "recovered": {
+    "accepted_frames": 670256,
+    "controls": 10,
+    "crossings": 1204,
+    "final_interval": "closed",
+    "gaps": [],
+    "problems": [],
+    "scope": "ee26120200000000000000002c010000.1",
+    "temperatures": [
+      [
+        2500,
+        2525,
+        2475
+      ]
+    ]
+  },
+  "separate": {
+    "card": {
+      "accepted_frames": 670256,
+      "controls": 10,
+      "crossings": 1204,
+      "final_interval": "closed",
+      "gaps": [],
+      "problems": [],
+      "scope": "ee26120200000000000000002c010000.1",
+      "temperatures": []
+    },
+    "host": {
+      "accepted_frames": 670256,
+      "controls": 10,
+      "crossings": 1204,
+      "final_interval": "closed",
+      "gaps": [],
+      "problems": [],
+      "scope": "ee26120200000000000000002c010000.1",
+      "temperatures": [
+        [
+          2500,
+          2525,
+          2475
+        ]
+      ]
+    }
+  },
+  "temp_C": 25,
+  "wire_bits": 16,
+  "wire_sha256": "4900552accd91857705e39c09585be164393e98f95067c81825c004bfe7594e1"
+}

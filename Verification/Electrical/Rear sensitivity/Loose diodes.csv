@@ -1,0 +1,9 @@
+device_id,station,model_C,measured_C,feed_V,diode_V,bias_uncertainty_V,dark_nA,empty_nA,current_uncertainty_nA,cap_pF,cap_uncertainty_pF,lcr_Hz,lcr_mV,instrument_and_run
+,1,25,,,,,,,,,,,,
+,2,25,,,,,,,,,,,,
+,3,25,,,,,,,,,,,,
+,4,25,,,,,,,,,,,,
+,1,55,,,,,,,,,,,,
+,2,55,,,,,,,,,,,,
+,3,55,,,,,,,,,,,,
+,4,55,,,,,,,,,,,,

@@ -63,7 +63,7 @@ def value(text):
                             "M": 1e6, "R": 1, "": 1}[unit]
 
 
-def receiver(mother, daughter):
+def receiver(mother, daughter, *, node_map=None):
     terminals, elements = [], []
     for source in (mother, daughter):
         tree = ET.parse(source)
@@ -118,7 +118,10 @@ def receiver(mother, daughter):
         ref = f"D{10*(i//2+1)+1}" if board else f"D{11+i//2}"
         diodes.append((pin(board, ref, 1), pin(board, ref, 3 if board else 2)))
         drives.append(pin(board, ref.replace('D', 'U'), 1))
-    return lines, adc, diodes, drives, node(0, "CAL_CTL")
+    cal = node(0, "CAL_CTL")
+    if node_map is not None:
+        node_map.update(names)
+    return lines, adc, diodes, drives, cal
 
 
 def simulate(engine, network, target, charge=.5, upper_pf=24, lower_pf=375, upper_na=1, lower_na=10, step_us=.12, aggressor=None):

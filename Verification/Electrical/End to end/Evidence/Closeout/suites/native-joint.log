@@ -1,0 +1,33 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/mount/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/check_joint.py']
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpks9e_yof/Motherboard-F_Cu.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpks9e_yof/Motherboard-F_Paste.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpks9e_yof/Motherboard-B_Paste.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpks9e_yof/Motherboard-F_Mask.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpks9e_yof/Motherboard-B_Mask.gbr'.
+06:17:31 PM: Debug: Adding duplicate image handler for 'PNG file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'JPEG file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'TIFF file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'GIF file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'PNM file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'PCX file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'IFF file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'Windows icon file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'Windows cursor file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'TGA file'
+06:17:31 PM: Debug: Adding duplicate image handler for 'XPM file'
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpl5awazhm/Daughterboard-F_Cu.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpl5awazhm/Daughterboard-F_Paste.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpl5awazhm/Daughterboard-B_Paste.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpl5awazhm/Daughterboard-F_Mask.gbr'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/tmpl5awazhm/Daughterboard-B_Mask.gbr'.
+Motherboard component courtyard/height screen: limiting reserve 0.125 mm, seam 1, U11.
+106 populated motherboard sites underneath mechanical geometry. Smallest height reserve 0.400 mm over C70 at Lift out solder window shutter.
+Motherboard: independently matched 223 parts to both factory CSVs and checked stencil sides.
+Motherboard: both faces show all four quadrants and the correct FDS1010 lead at every pad. Printed letters clear routing drills.
+Motherboard: all 18 pads match assembly X, net order, mask webs and one face of copper. Gerber flashes verified on front copper and mask, clear of the reverse mask and both stencils.
+Motherboard: all 17 service IDs identify the nearest intended pad on the correct face.
+Daughterboard: independently matched 15 parts to both factory CSVs and checked stencil sides.
+Daughterboard: both faces show all four quadrants and the correct FDS100 lead at every pad. Printed letters clear routing drills.
+Daughterboard: all 18 pads match assembly X, net order, mask webs and one face of copper. Gerber flashes verified on front copper and mask, clear of the reverse mask and both stencils.
+Daughterboard: all 2 service IDs identify the nearest intended pad on the correct face.

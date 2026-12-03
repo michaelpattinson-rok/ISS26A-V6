@@ -1,0 +1,62 @@
+{
+  "excursion": {
+    "accepted_frames": 8192,
+    "asserted_ms": 8.375,
+    "detected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "extra_crossing_frames": [
+      3400
+    ],
+    "frames": 8192,
+    "injected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "missed": [],
+    "observer": {
+      "asserted_tail_frames": 0,
+      "crossings": 6,
+      "longest_asserted_frames": 268
+    },
+    "plateau_mV": -60.0,
+    "reported_gaps": [],
+    "windows": 7
+  },
+  "flat": {
+    "accepted_frames": 8192,
+    "asserted_ms": 0.03125,
+    "detected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "extra_crossing_frames": [],
+    "frames": 8192,
+    "injected": [
+      1000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "missed": [],
+    "observer": {
+      "asserted_tail_frames": 0,
+      "crossings": 5,
+      "longest_asserted_frames": 1
+    },
+    "plateau_mV": 0,
+    "reported_gaps": [],
+    "windows": 6
+  }
+}

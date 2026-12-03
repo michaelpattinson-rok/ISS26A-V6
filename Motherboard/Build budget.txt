@@ -19,10 +19,11 @@ Delivered planning total, including loose parts                    834.68       
 Assumptions: 35% import and 10% tax on JLC merchandise, $35 combined
 freight. Loose material $63.13, 10% tax and $8.49 domestic freight.
 Confirm single face eligibility, panelization, allocation and freight.
-Seven motherboard and two upright lines need supplier allocation.
-L1 (Bourns SRP5030T-150M, C1518025) showed zero stock on December 1;
-13 pieces at $0.7468 gives $9.71 material plus a feeder. The upright's
-2.2 pF KEMET and exact 20 MΩ Vishay also require allocation.
+The December 2 catalog check flags eight motherboard and two upright
+lines, including RT1/RT2. L1 (Bourns SRP5030T-150M, C1518025) still
+shows zero stock. The budget allows 13 pieces at $0.7468 plus a feeder.
+The upright's 2.2 pF KEMET and exact 20 MΩ Vishay need sourcing.
+See ../Verification/Factory review/Parts check.csv for current counts.
 
 LOOSE MATERIAL FOR TWO PAIRS
 Exact MPN           Fit  Service  Buy  Budget USD each

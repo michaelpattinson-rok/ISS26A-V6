@@ -21,6 +21,7 @@ Run the launcher from the V6 root. It prints the absolute run directory. Open it
 | `render` | SVG drawings, printable schematic PDF, PNG previews, front and underside assembly, four copper layers, three native 3D views. Use a board and a reference, net or box to select another region. |
 | `check` | Native checks, connectivity, analog topology, CAM reconstruction and injected faults, assembly marks, joint and historical fit screens |
 | `simulate` | Standalone RC and AC decks, joined receiver transient and operating points, analytical noise, detector and supply sweeps, signed waveform and all 128 conversion phases |
+| `simulate --extended` | Power and SD transients, paired overload witnesses, rail and lead pickup, joined midpoint noise and an injected feedback fault. [Inputs and outputs](regression/README.md) |
 | `bom` | Searchable offline parts and net table for each board, saved factory BOM and placements copied to the draft folder |
 | `fabricate` | Draft Gerber, drill, assembly BOM and CPL in each board's folder. Use `check` to compare the saved order archives independently before release. |
 | `demo` | Two annotation and two legend edits on private boards, byte identical no-op, before/after views, geometry, pin equivalence and deliberate copper opens |

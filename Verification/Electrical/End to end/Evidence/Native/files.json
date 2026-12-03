@@ -1,0 +1,42 @@
+{
+  "sha256": {
+    "Daughterboard/drc.json": "04bf2cb1feef322d1083eaaaccd0a8b4eb99fb559f6fada82c63f3b2be187f91",
+    "Daughterboard/erc.json": "1fc468e8b0624aeb5c91607ea157e99215ea399c2ff23f47ac2e453ccc1ae834",
+    "Daughterboard/nets.xml": "d555e9fec7b7a81fa99f5c5bc8b9aaf4d6a83708fd765bac342e3df7fa59c385",
+    "Daughterboard/regions.json": "175922d03c6acd254642cb72998af658b0e130a1864be31a8a5a5c2a6a5c6495",
+    "Motherboard/drc.json": "63f665fa0ad5d422ff901401dfac6ea902eeefc8e4466d3f5cd615644afe8930",
+    "Motherboard/erc.json": "3d49b0de85c15cbcc215af2dfd2dd7613e65c83718240a6e4a57e288ef22fc14",
+    "Motherboard/nets.xml": "a3aa8e42e07094c5dc5531cbfd233510639ee0e1dbd7651504fb6a16dc6886a5",
+    "Motherboard/regions.json": "99f1d8ca519ea1bd647da4352a898236442d38ad593f7f514208469458e7ea1d",
+    "review/CAM.log": "fc7ec1835382c20357554cc02945eb6d8828561d5d6d0b3ce4f80b83750d3770",
+    "review/capacity.log": "005dc8802958791f2824414a97f45747088685b2ef5104f649113410662f654c",
+    "review/electrical.log": "59fc303f2912403dbe2805a3d00b5f0b452817ed6e31bf161dc203eecd07ac5e",
+    "review/joint.log": "3ed9fde99a65e50a981193ee57462df9222171a144eb274d4a4efe3a609beb54",
+    "review/lower fit.log": "6954c3c2ea017a3d29fb1085f111f40dbe85bd8534c23402716d6f11361196dc",
+    "review/report.json": "7566a8ccf0813b2485007e1bfe35bf39229bde141b054199c624b63b677b84ea",
+    "review/sources.json": "4d1c3fe7dc93e73b906daec355351e8232da3479668a4cb3a965ab49e28b0157",
+    "review/upright-fit.log": "ce5a2388436a41639e9c9dd3519f8eb8fc49ccaff22592dab4a1164fd2193e79",
+    "simulation/bias_filter/results.json": "985249e5b79f4f62c2646bdb0b2442779d3b5bd2b8ea7367217830a8f689145a",
+    "simulation/extended.md": "313f458af7c3a03c9c45d86ae09512e4977ed50f1a5d428fd4a169e5505b9ff5",
+    "simulation/interference/results.json": "8fa4a3481224215c69769a235edd47c8ace797a1932249cedecb7c0248dcb61a",
+    "simulation/midpoint_noise/25C-ch1.cir": "b6b78f77a1b316a87af307cef422eb2ca9fcc3eb0a272bea335b6f67d0d92604",
+    "simulation/midpoint_noise/25C-ch1.npz": "1e1d6cdb996db2117562f9acd7a695eb632625c9641ddcf11e670ebb1c080585",
+    "simulation/midpoint_noise/55C-ch1.cir": "b622b56e2885871fb91b9c8b3bbb812021ae70a335dc9ec274f8136c9036e6dc",
+    "simulation/midpoint_noise/results.json": "479dfa9279141664a677e4daf7b8485b5ea4212fcac15332384972b4a57a0fd9",
+    "simulation/noise.log": "fab71b6408e8d4abac2cfe2f664fbe49bb9b6d7831ea3798c522e198556b8d8a",
+    "simulation/power/overload-0.npz": "f986ded7e64f7d00104fa5d2774c91a76baeec4e86e2cdcf240ba29f189c7ef8",
+    "simulation/power/results.json": "6f582f90db945367ef63512050f709816a345e23a28448e8d659807dd71cda8c",
+    "simulation/power/short_write-0.npz": "f50443aa8b8c72110afd472791083eeb839453a9b1477b5247add04a3a692b6e",
+    "simulation/receiver.log": "e68b7e036090dd256b4e987c5614f70e57ab162c5c2f8970598e6cc01f0f2407",
+    "simulation/recovery/TI-1450us-ch1-leak10-q250-w1.npz": "8857922e4ba411d559632864ab920dd3cd1777a9bbd876fd0181bc3d3a363cbf",
+    "simulation/recovery/results.json": "2243394c58435107e44198a25cd9210cf44fe9b2a0947d3a91f954a90c1ae574",
+    "simulation/regression-inputs.json": "b1bdc63e721e557f5d2962df346ef36bc0415795dea04fb9dbb6ccc03e348672",
+    "simulation/report.json": "6502b1f9b127f6e55887ea3c055e8486406658f8ec516bfec4c94d5732c05c45",
+    "simulation/sources.json": "4d1c3fe7dc93e73b906daec355351e8232da3479668a4cb3a965ab49e28b0157",
+    "simulation/sweeps.log": "39abd354438c18791054087580ab6f921db0bc248cc4acfc201f7a8d20ce26fb"
+  },
+  "source_runs": [
+    ".tools/electrical/runs/20261202-152100-review-7b428b",
+    ".tools/electrical/runs/20261202-151443-simulate-d8e860"
+  ]
+}

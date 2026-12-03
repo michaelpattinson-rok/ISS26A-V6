@@ -1,0 +1,23 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-151443-simulate-d8e860/checkpoint/Tools/check_receiver_spice.py', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-151443-simulate-d8e860/Motherboard/nets.xml', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-151443-simulate-d8e860/Daughterboard/nets.xml']
+CH0 at 0.5 fC: 2.0574 to 2.3993 mV; largest quiet peak 0.000058 mV; first stage DC 1.5600 V
+CH1 at 0.5 fC: 1.8140 to 2.0163 mV; largest quiet peak 0.000004 mV; first stage DC 1.5800 V
+CH2 at 0.5 fC: 2.0574 to 2.3993 mV; largest quiet peak 0.000058 mV; first stage DC 1.5600 V
+CH3 at 0.5 fC: 1.8140 to 2.0163 mV; largest quiet peak 0.000007 mV; first stage DC 1.5800 V
+CH4 at 0.5 fC: 2.0574 to 2.3993 mV; largest quiet peak 0.000058 mV; first stage DC 1.5600 V
+CH5 at 0.5 fC: 1.8140 to 2.0163 mV; largest quiet peak 0.000005 mV; first stage DC 1.5800 V
+CH6 at 0.5 fC: 2.0574 to 2.3993 mV; largest quiet peak 0.000058 mV; first stage DC 1.5600 V
+CH7 at 0.5 fC: 1.8140 to 2.0163 mV; largest quiet peak 0.000003 mV; first stage DC 1.5800 V
+Common calibration step, eight peaks (mV): [33.316 29.083 33.316 29.083 33.316 29.083 33.316 29.083]
+CH0, doubled detector capacitance: 2.0588 to 2.4000 mV
+CH1, doubled detector capacitance: 1.7560 to 1.9542 mV
+Upper leakage 0 nA, lower 600 nA: upper first stage 1.5800 V; upper ADC DC 0.0001 mV
+Upper leakage 20 nA, lower 600 nA: upper first stage 1.1800 V; upper ADC DC 0.0001 mV
+Upper leakage 80 nA, lower 600 nA: upper first stage -0.0200 V; upper ADC DC 0.0001 mV
+CH0 5 fC / 0.5 fC peak ratio 10.00081
+CH0 opposite polarity verified; halved time step changes peak 0.0001%
+CH0 hypothetical 0.15 fF from 3.3 V, one persistent edge: 2.0344 to 2.3745 mV
+CH0 hypothetical 0.15 fF from 3.3 V, 64 cycles at 8.333 MHz: 0.1515 to 0.2484 mV
+CH1 5 fC / 0.5 fC peak ratio 9.99900
+CH1 opposite polarity verified; halved time step changes peak 0.0010%
+CH1 hypothetical 0.15 fF from 3.3 V, one persistent edge: 1.7946 to 1.9958 mV
+CH1 hypothetical 0.15 fF from 3.3 V, 64 cycles at 8.333 MHz: 0.1268 to 0.1904 mV

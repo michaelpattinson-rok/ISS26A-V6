@@ -10,7 +10,7 @@
 	)
 
 	(paper "User" 1682 1189)
-	(title_block (title "ISS26A | Motherboard") (rev "V6") (company "ISS26A") (comment 1 "Detector conditioning and acquisition"))
+	(title_block (title "ISS26A | Motherboard") (rev "V6") (company "ISS26A") (comment 1 "Detector conditioning and acquisition") (comment 2 "Rear charge: inject at diode lands. Common CAL bypasses the input capacitor."))
 	(lib_symbols
 		(symbol "AnalogV6:OPA2320AIDRGT"
 			(pin_names

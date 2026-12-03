@@ -1,0 +1,2 @@
+Passed signed calibration, channel selection, offset rejection and missing trial recovery.
+Passed four station phase fits, signed charge, whole frame delays, quiet windows, calibration rejection and conflicting records.

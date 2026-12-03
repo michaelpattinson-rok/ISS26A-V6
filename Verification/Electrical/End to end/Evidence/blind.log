@@ -1,0 +1,20 @@
+nominal-16 670256 1214 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+nominal-24 670256 1218 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+lower-10mV 670256 1148 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+nominal-4k 132944 1296 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+warm-4k 132944 1851 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+warm-pressure 6718 521 {'q_fc': 0.5, 'offered': 64, 'eligible': 0, 'matched': 0, 'efficiency_95': None}
+fault-wiring 670256 1214 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+fault-crc 335128 558 {'q_fc': 0.5, 'offered': 64, 'eligible': 0, 'matched': 0, 'efficiency_95': None}
+quiet-16 670256 283 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+quiet-24 670256 283 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+quiet-10mV 670256 386 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+rails-only 670256 1214 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+pickup-only 670256 283 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+rails-10pct 670256 283 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+rails-25pct 670256 284 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+rails-50pct 670256 7054 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+rails-75pct 670256 10180 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+quiet-repeat 670256 285 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+combined-repeat 670256 1203 {'q_fc': 0.5, 'offered': 64, 'eligible': 64, 'matched': 0, 'efficiency_95': [0.0, 0.05662405979280239]}
+Pulse counting after a negative baseline excursion: failed

@@ -1,0 +1,35 @@
+$ ['/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/venv/bin/python', '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/check_electrical.py', '--layout', '--jlc-silk']
+Found 0 violations
+Saved ERC Report to /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard.rpt
+Found 0 violations
+Saved ERC Report to /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard.rpt
+Verified four FDS100 coupling capacitors, four FDS1010 amplifiers, eight shapers, ADC inputs, midpoint drivers, calibration, supplies and clock.
+Upright: 20 nets, 100 pins, 29 electronic parts, four FDS100 detectors and 18 solder lands verified.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard_silk/Motherboard-F_Silkscreen.svg'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard_silk/Motherboard-B_Silkscreen.svg'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard_silk/Motherboard-F_Fab.svg'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard_silk/Motherboard-B_Fab.svg'.
+Done.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard.drc.json
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard_silk/Daughterboard-F_Silkscreen.svg'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard_silk/Daughterboard-B_Silkscreen.svg'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard_silk/Daughterboard-F_Fab.svg'.
+Plotted to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard_silk/Daughterboard-B_Fab.svg'.
+Done.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard.drc.json
+Wrote position data to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Motherboard_pos.csv'.
+Wrote position data to '/Users/xploregamerz/Library/Mobile Documents/com~apple~CloudDocs/ISS/V6/.tools/electrical/runs/20261202-181626-review-255d6f/checkpoint/Tools/.check-ek0fq6d2/Daughterboard_pos.csv'.
+Verified all 34 host contacts, all 18 solder joints and three temperature dividers.
+Verified protection, regulation, rail monitoring, partial power interfaces and SD socket pin maps.
+Verified host landed pin order, contact 17 on the bottom face, and hand footprint stencil exclusions.
+Motherboard: 223 factory placements, 46 order lines.
+ORDER HOLD: Daughterboard R103, R303 require exact CRCW080520M0JPEAHR allocation by JLCPCB.
+Daughterboard: 15 factory placements, 7 order lines.
+Motherboard: checked 223 positions, rotations and faces.
+Daughterboard: checked 15 positions, rotations and faces.

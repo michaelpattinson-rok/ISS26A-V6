@@ -6,10 +6,12 @@ All times use the sample counter; execution advances virtual time without sleepi
 import base64
 import binascii
 from collections import Counter, deque
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import math
+from io import BytesIO
 from pathlib import Path
 import random
+import re
 import struct
 import tempfile
 import zlib
@@ -33,6 +35,7 @@ MAGIC = b'ISW6'
 U32 = struct.Struct('<I')
 QUIET, ENTROPY = 1, 2
 MISSING, BAD_ADC, QUEUE, CAPACITY = range(1,5)
+UPPER_TRIGGER, LOWER_TRIGGER, TIMED, EXTERNAL = 0x10, 0x20, 0x40, 0x80
 
 
 def samples(run, eid):
@@ -144,17 +147,22 @@ class Writer:
         self.seq = 0
         self.pending = []
         self.start = START.pack(utc,RATE,FRAMES,PRE,255)
-        assert self.emit(b'S',self.start) and card.put(block(3,run,0,0,self.start))
+        self.host_started = self.emit(b'S',self.start)
+        self.card_started = card.put(block(3,run,0,0,self.start))
 
     def emit(self,tag,body,frame=0,footer=False):
         self.seq += 1
         return self.host.put(row(tag,self.run,self.seq,body,frame,self.utc),footer)
 
-    def event(self,eid,frame,raw,flags=0):
+    def event(self,eid,frame,raw,flags=0,causes=0):
+        if flags & ~0x0f or causes & ~0xf0:
+            raise ValueError('Invalid status or trigger cause')
         ch = eid%CHANNELS
         offset = (PRE*CHANNELS+ch)*3
         peak = int.from_bytes(raw[offset:offset+3],'little',signed=True)
-        self.pending.append(EVENT.pack(eid,frame,peak,1<<ch,flags))
+        if len(self.pending) == 3 and not self.flush():
+            return False
+        self.pending.append(EVENT.pack(eid,frame,peak,1<<ch,flags | causes))
         return len(self.pending)<3 or self.flush()
 
     def flush(self):
@@ -162,14 +170,16 @@ class Writer:
             return True
         frame = EVENT.unpack(self.pending[-1])[1]
         body = b''.join(self.pending)
+        if not self.emit(b'E',body,frame):
+            return False
         self.pending.clear()
-        return self.emit(b'E',body,frame)
+        return True
 
     def end(self,count,stop):
         accepted = self.flush()
-        assert self.emit(b'Z',END.pack(count,stop),stop,True)
-        assert self.card.put(block(4,self.run,count,stop),True)
-        return accepted
+        host_closed = self.emit(b'Z',END.pack(count,stop),stop,True)
+        card_closed = self.card.put(block(4,self.run,count,stop),True)
+        return accepted and host_closed and card_closed
 
 
 @dataclass
@@ -183,6 +193,21 @@ class History:
     host_packets: dict
     bad_rows: int = 0
     bad_blocks: int = 0
+    host_ends: dict = field(default_factory=dict)
+    card_ends: dict = field(default_factory=dict)
+    provider_notes: list = field(default_factory=list)
+    metadata_conflicts: dict = field(default_factory=dict)
+
+    def metadata(self, tag, key, value, target):
+        variants = self.metadata_conflicts.get((tag,key))
+        if variants is not None:
+            variants.add(value)
+        elif key in target and target[key] != value:
+            self.metadata_conflicts[tag,key] = {target.pop(key),value}
+        else:
+            target[key] = value
+            return
+        self.bad_rows += 1
 
 
 def recover(host,card,oracle):
@@ -200,6 +225,7 @@ def recover(host,card,oracle):
             start = START.unpack(body)
             assert start==state.starts.setdefault(run,start)
         elif kind==4:
+            state.card_ends[run] = eid,frame
             assert (eid,frame)==state.ends.setdefault(run,(eid,frame))
         else:
             assert (run,eid) not in state.wave_ids
@@ -208,7 +234,7 @@ def recover(host,card,oracle):
             assert frame==expected_frame and recovered==original
             if (run,eid) in state.events:
                 host_frame,peak,mask,flags = state.events[run,eid]
-                assert frame==host_frame and mask.bit_count()==1 and not flags
+                assert frame==host_frame and mask.bit_count()==1 and (flags & 0x0f)==0
                 offset = (PRE*CHANNELS+mask.bit_length()-1)*3
                 assert peak==int.from_bytes(recovered[offset:offset+3],'little',signed=True)
             state.wave_ids.add((run,eid))
@@ -216,35 +242,94 @@ def recover(host,card,oracle):
 
 
 
-def read_host(source,state):
+def provider_rows(source):
+    # A reset can remove just the newline. Keep complete checksummed records
+    # on both sides of that boundary, including old files without a delimiter.
+    sizes = {b'E': [n * EVENT.size for n in (1, 2, 3)], b'T': [TEMP.size],
+             b'G': [GAP.size], b'Z': [END.size], b'S': [START.size]}
     for line in source:
+        if line.count(b',') <= 3:
+            yield line
+            continue
+        start = 0
+        for header in re.finditer(rb',([ETGZS]),', line):
+            tag = header[1]
+            for size in sizes[tag]:
+                count = ((META.size + size + 4) * 4 + 2) // 3
+                end = header.end() + count
+                coded = line[header.end():end]
+                try:
+                    packet = base64.b64decode(coded + b'='*(-count % 4), altchars=b'-_', validate=True)
+                except ValueError:
+                    continue
+                if len(packet) == META.size + size + 4 and U32.unpack(packet[-4:])[0] == zlib.crc32(tag + packet[:-4]):
+                    yield line[start:end]
+                    start = end
+                    break
+        if line[start:].rstrip(b'\r\n'):
+            yield line[start:]
+
+
+def read_host(source,state):
+    for line in provider_rows(source):
         line = line.rstrip(b'\r\n')
+        # Provider timestamps are transport metadata. After a torn append,
+        # decode the final tag and payload using their own checksum.
+        fields = line.rsplit(b',', 3)
         try:
-            _,_,tag,coded = line.split(b',',3)
+            if len(fields) != 4:
+                raise ValueError('Missing provider fields')
+            prefix, elapsed, tag, coded = fields
+            if not elapsed.isdigit() or len(coded) >= 128:
+                raise ValueError('Invalid provider fields')
+            if tag in (b'V6ctx', b'V6status', b'V6config', b'V6fault', b'V6startup'):
+                # The application also writes plain text diagnostics. Keep their
+                # transport timestamps apart from the checksummed science stream.
+                if (not prefix.isdigit() or not coded or len(tag)+len(coded)+1 >= 128 or
+                        any(c < 32 or c > 126 for c in coded)):
+                    raise ValueError('Malformed provider diagnostic')
+                state.provider_notes.append((int(prefix), int(elapsed), tag, coded))
+                continue
             packet = base64.b64decode(coded+b'='*(-len(coded)%4),altchars=b'-_',validate=True)
-            assert len(packet)>=META.size+4
+            if base64.urlsafe_b64encode(packet).rstrip(b'=') != coded:
+                raise ValueError('Noncanonical packet encoding')
+            if len(packet) < META.size + 4:
+                raise ValueError('Short packet')
             data,crc = packet[:-4],U32.unpack(packet[-4:])[0]
-            assert zlib.crc32(tag+data)==crc
+            if zlib.crc32(tag+data) != crc:
+                raise ValueError('Invalid packet checksum')
             run,seq = META.unpack_from(data)
             body = data[META.size:]
+            if seq in state.host_packets.get(run, ()):
+                raise ValueError('Repeated packet sequence')
             if tag==b'E':
                 rows=list(EVENT.iter_unpack(body))
-                assert 1<=len(rows)<=3
+                keys = {(run, row[0]) for row in rows}
+                if not 1 <= len(rows) <= 3 or len(keys) != len(rows) or any(key in state.events for key in keys):
+                    raise ValueError('Invalid or duplicate event batch')
+                if any(mask.bit_count() != 1 or not -(1 << 23) <= peak < (1 << 23)
+                       for _,_,peak,mask,_ in rows):
+                    raise ValueError('Invalid event channel or peak')
                 for eid,frame,peak,mask,flags in rows:
-                    assert (run,eid) not in state.events
                     state.events[run,eid] = frame,peak,mask,flags
             elif tag==b'T':
                 frame,*temps = TEMP.unpack(body)
-                state.temps[run,frame] = tuple(temps)
+                state.metadata('T',(run,frame),tuple(temps),state.temps)
             elif tag==b'G':
                 eid,first,why = GAP.unpack(body)
-                state.gaps[run,eid] = first,why
+                state.metadata('G',(run,eid),(first,why),state.gaps)
             elif tag==b'Z':
-                state.ends[run] = END.unpack(body)
+                state.metadata('Z',run,END.unpack(body),state.host_ends)
+                if run in state.host_ends:
+                    state.ends[run] = state.host_ends[run]
+                else:
+                    state.ends.pop(run,None)
             elif tag==b'S':
-                state.starts[run] = START.unpack(body)
+                state.metadata('S',run,START.unpack(body),state.starts)
             else:
                 raise ValueError('Unknown packet')
+            if not prefix.isdigit():
+                state.bad_rows += 1  # Recovered a valid suffix after damaged metadata.
             state.host_packets.setdefault(run,set()).add(seq)
         except (ValueError,struct.error,AssertionError):
             state.bad_rows += 1
@@ -287,16 +372,23 @@ def month(root):
     return count,host.path.stat().st_size,card.path.stat().st_size,sizes
 
 
-def capture(raw, trigger, inject=0):
-    """Model DRDY indices separately from the ten 24 bit words seen on MISO."""
+def capture(raw, trigger, inject=0, word_bytes=3):
+    """Model indexed SPI frames. Store signed samples in the existing 24 bit format."""
+    if word_bytes not in (2, 3):
+        raise ValueError('Expected a 16 or 24 bit wire word')
+    if len(raw) != RAW_SIZE:
+        raise ValueError('Incomplete ADC sample window')
+    if len(raw) != RAW_SIZE:
+        raise ValueError('Wrong waveform length')
     frames=[]
     for i in range(FRAMES):
         counter=trigger-PRE+i
         payload=raw[i*24:(i+1)*24]
         # Default CCITT output CRC is left aligned in the last 24 bit word.
-        frame=b'\x00\xff\x00'+b''.join(payload[k:k+3][::-1] for k in range(0,24,3))
+        status = ((word_bytes - 2) << 8) | 0xff
+        frame=(status.to_bytes(2,'big') + bytes(word_bytes-2))+b''.join(payload[k:k+3][::-1][:word_bytes] for k in range(0,24,3))
         crc=binascii.crc_hqx(frame,0xffff)
-        wire=bytearray(frame+crc.to_bytes(2,'big')+b'\x00')
+        wire=bytearray(frame+crc.to_bytes(2,'big')+bytes(word_bytes-2))
         if i==PRE-7:
             if inject==MISSING:
                 continue
@@ -308,10 +400,10 @@ def capture(raw, trigger, inject=0):
     for counter,wire in frames:
         if counter!=expected:
             return MISSING,expected,None
-        if binascii.crc_hqx(wire[:-3],0xffff)!=int.from_bytes(wire[-3:-1],'big'):
+        if binascii.crc_hqx(wire[:-word_bytes],0xffff)!=int.from_bytes(wire[len(wire)-word_bytes:][:2],'big'):
             return BAD_ADC,counter,None
-        for k in range(3,27,3):
-            output.extend(wire[k:k+3][::-1])
+        for k in range(word_bytes,9*word_bytes,word_bytes):
+            output.extend(bytes(3-word_bytes) + wire[k:k+word_bytes][::-1])
         expected+=1
     if expected!=trigger-PRE+FRAMES:
         return MISSING,expected,None
@@ -388,11 +480,16 @@ def fault_run(root):
     host = Medium(root/'unclean-events',2_000_000_000)
     card = Medium(root/'unclean-waves',256_000_000_000)
     writer=Writer(host,card,21)
-    assert writer.event(1,RATE,samples(21,1)) and writer.flush()
+    assert writer.event(1,RATE,samples(21,1),causes=UPPER_TRIGGER | EXTERNAL) and writer.flush()
     host.file.close()
     card.file.close()
     state=recover(host,card,lambda *_:None)
+    assert state.events[21,1][-1] == UPPER_TRIGGER | EXTERNAL
     assert set(state.starts)-set(state.ends)=={21}
+    with host.path.open('ab') as provider:
+        provider.write(row(b'Z',21,3,END.pack(1,RATE+1),RATE+1))
+    single_footer = recover(host,card,lambda *_:None)
+    assert 21 in single_footer.host_ends and 21 not in single_footer.card_ends
     assert set(state.events)-state.wave_ids=={(21,1)}
 
 
@@ -411,6 +508,8 @@ def full_media(root):
         assert w.event(eid,frame,raw)
         if not w.flush():
             missing_events.add((3,eid))
+            # Deliberate permanent-full policy; transient refusals can be retried.
+            w.pending.clear()
     assert w.end(100,101*RATE)
     host.file.close()
     card.file.close()
@@ -423,12 +522,12 @@ def full_media(root):
     return len(missing_events),len(missing_waves)
 
 
-def stalls(root):
+def stalls(root, capacity=32768, raw_only=False):
     # A 32 KiB queue, 10 windows/s, no writer service in the specified intervals.
     # Convert captured DMA blocks concurrently. Each write service retires one whole
     # queued window every 5 ms (an assumption, not a measured card throughput).
-    host=Medium(root/'stall-events',2_000_000_000)
-    card=Medium(root/'stall-waves',256_000_000_000)
+    host=Medium(root/f'stall-events-{capacity}',2_000_000_000)
+    card=Medium(root/f'stall-waves-{capacity}',256_000_000_000)
     w=Writer(host,card,5)
     q=deque()
     used=peak=0
@@ -442,7 +541,9 @@ def stalls(root):
             raw=samples(5,eid)
             assert w.event(eid,frame,raw)
             record=waveform(5,eid,frame,raw)
-            if used+len(record)>32768:
+            if raw_only:
+                record=block(ENTROPY,5,eid,frame,raw)
+            if used+len(record)>capacity:
                 dropped.add((5,eid))
                 assert w.emit(b'G',GAP.pack(eid,frame,QUEUE),frame)
             else:
@@ -456,7 +557,7 @@ def stalls(root):
             record=q.popleft()
             assert card.put(record)
             used-=len(record)
-    assert not q and used==0 and dropped and w.end(130,13000*32)
+    assert not q and used==0 and w.end(130,13000*32)
     host.file.close()
     card.file.close()
     s=recover(host,card,lambda r,e:((e-1)*3200+PRE,samples(r,e)))
@@ -465,15 +566,80 @@ def stalls(root):
     return peak,len(dropped),list(maxima.values())
 
 
+def recovery_regressions():
+    class RetryMedium:
+        def __init__(self):
+            self.records = []
+            self.refuse = False
+
+        def put(self, data, footer=False):
+            if self.refuse:
+                return False
+            self.records.append(data)
+            return True
+
+    def read(data):
+        state = History({}, {}, {}, {}, {}, set(), {})
+        read_host(BytesIO(data),state)
+        return state
+
+    medium = RetryMedium()
+    writer = Writer(medium, RetryMedium(), 1)
+    medium.refuse = True
+    for eid in range(1,4):
+        assert writer.event(eid,32*eid,samples(1,eid)) == (eid < 3)
+    assert len(writer.pending) == 3
+    medium.refuse = False
+    assert writer.flush() and len(read(b''.join(medium.records)).events) == 3
+
+    offline, online = RetryMedium(), RetryMedium()
+    offline.refuse = True
+    split = Writer(offline, online, 2)
+    assert not split.host_started and split.card_started
+    assert not split.end(0,0) and len(online.records) == 2
+
+    one = EVENT.pack(1,32,-3,1,0)
+    two = EVENT.pack(2,64,5,2,0)
+    first = row(b'E',1,1,one,frame=RATE)
+    second = row(b'E',1,2,two,frame=2*RATE)
+    note = b'1800000000010,10,V6status,1 ring=9 fifo=2\n'
+    combined = read(first + note + second)
+    assert not combined.bad_rows and len(combined.events) == 2
+    assert combined.provider_notes == [(1800000000010, 10, b'V6status', b'1 ring=9 fifo=2')]
+    assert combined.host_packets == {1:{1,2}}
+    assert (1,2) in read(note.rstrip() + second).events
+    assert read(b'bad,10,V6fault,bad\n' + first).bad_rows == 1
+    for cut in range(len(first)+1):
+        assert (1,2) in read(first[:cut]+second).events
+    assert len(read(first.rstrip() + second).events) == 2
+    third = row(b'E',1,3,EVENT.pack(3,96,1,1,0))
+    assert set(read(first[:25] + second.rstrip() + third).events) == {(1,2),(1,3)}
+    for batch in (two+one, two+two, two+EVENT.pack(3,96,1,0,0)):
+        rejected = read(first + row(b'E',1,2,batch))
+        assert set(rejected.events) == {(1,1)} and rejected.bad_rows == 1
+
+    raw = samples(9,17)
+    truncated = bytearray(raw)
+    truncated[::3] = bytes(len(raw)//3)
+    for width,expected in ((2,truncated),(3,raw)):
+        assert capture(raw,100,word_bytes=width) == (0,None,expected)
+        for fault in (BAD_ADC,MISSING):
+            assert capture(raw,100,fault,width) == (fault,93,None)
+
+
 def main():
     if not __debug__:
         raise SystemExit('Run without -O so the replay assertions are enabled.')
     assert binascii.crc_hqx(b'123456789',0xffff)==0x29b1
     with tempfile.TemporaryDirectory(prefix='.replay-',dir=Path(__file__).resolve().parent) as temp:
         root=Path(temp)
+        recovery_regressions()
         fault_run(root)
         missing=full_media(root)
         peak,lost,levels=stalls(root)
+        assert lost == 10
+        raw_peak, raw_lost, _ = stalls(root, 51*(HEADER.size+RAW_SIZE), raw_only=True)
+        assert raw_lost == 0 and raw_peak == 51*(HEADER.size+RAW_SIZE)
         count,host,card,sizes=month(root)
     mean=sum(k*v for k,v in sizes.items())/count
     # A conservative 160 charged bytes for each provider row (including metadata).
@@ -488,6 +654,7 @@ def main():
           f'{worst*10*SECONDS+2*HEADER.size+START.size:,} bounded.')
     print(f'Stalls 0.1 / 1 / 5 s: queue peaks {levels} bytes; {lost} omitted, all identified, global peak {peak}.')
     print(f'Nearly full: {missing[0]} missing host events, {missing[1]} missing waveforms, both footers recovered.')
+    print(f'Raw queue with 51 slots reached {raw_peak} bytes with zero lost windows.')
     print('Partial provider row, silent row loss, torn waveform, corrupt waveform, gaps, ADC error status, '
           'two run epochs, lost final window and unclosed tail all detected.')
 

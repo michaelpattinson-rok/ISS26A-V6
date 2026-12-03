@@ -1,0 +1,162 @@
+{
+ "release_hashes_matched": {
+  "Rev 3": 42,
+  "Underside seal and spacing": 15
+ },
+ "archives": {
+  "V6 Mech.3mf": {
+   "instances_per_plate": [
+    2,
+    4,
+    20,
+    3
+   ],
+   "gcode_sha256": {
+    "plate_1.gcode": "688d0b9b6af8ed7f269a434d697cab7ebbd449a9695a7da21b268e10426819ff",
+    "plate_2.gcode": "9da36bfa0520b9d46dfa351c2a14985942e39116660ae8816a3ad0fd9a762bbd",
+    "plate_3.gcode": "5f96ed73c0462efd76270a0aad0aafbf7695806cc3eca73252345613c878369f",
+    "plate_4.gcode": "e6b68118c1c995ab1a4acd068536b39f7e9ccc2ddf070cbd31c5aa40c0d01d6a"
+   },
+   "settings": {
+    "printer_model": "Bambu Lab H2D",
+    "nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "layer_height": "0.16",
+    "initial_layer_print_height": "0.16",
+    "filament_type": [
+     "PLA"
+    ],
+    "filament_colour": [
+     "#000000"
+    ]
+   }
+  },
+  "V6 PCB's.3mf": {
+   "instances_per_plate": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "gcode_sha256": {
+    "plate_1.gcode": "fb0a543511fc37589bb55d4896e089ba67356872c4eeeea48e54a130e93eb4d6",
+    "plate_2.gcode": "c1ae5e5f3b683fab86f296eed62666cb071729131aed03893ec8d54cbbb5f323",
+    "plate_3.gcode": "64bff9ed8a36c8fc8264647e967f2dee9403eab395fbba7125ee00bf4b18f18d",
+    "plate_4.gcode": "e05f97084c2f19d55b548d461aa96d238e49b26b01cd63b32fc690638e094034"
+   },
+   "settings": {
+    "printer_model": "Bambu Lab H2D",
+    "nozzle_diameter": [
+     "0.2",
+     "0.2"
+    ],
+    "layer_height": "0.08",
+    "initial_layer_print_height": "0.1",
+    "filament_type": [
+     "PETG",
+     "PLA",
+     "PLA",
+     "PLA",
+     "PLA"
+    ],
+    "filament_colour": [
+     "#688197",
+     "#61C680",
+     "#000000",
+     "#F4EE2A",
+     "#FFFFFF"
+    ]
+   },
+   "matched_populated_packages": {
+    "Motherboard": 224,
+    "Daughterboard": 29
+   }
+  },
+  "Four station seals H2D PETG.3mf": {
+   "instances_per_plate": [
+    8
+   ],
+   "gcode_sha256": {
+    "plate_1.gcode": "6b01c76adde4d38a419e51a4b5af0b1fc5eb5b49b71b9ba8c2917ee8839a211d"
+   },
+   "settings": {
+    "printer_model": "Bambu Lab H2D",
+    "nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "layer_height": "0.16",
+    "initial_layer_print_height": "0.16",
+    "filament_type": [
+     "PETG"
+    ],
+    "filament_colour": [
+     "#000000"
+    ]
+   }
+  },
+  "Station 1 spacing H2D PETG.3mf": {
+   "instances_per_plate": [
+    2
+   ],
+   "gcode_sha256": {
+    "plate_1.gcode": "de350ee0b61473a4a83de857279bf238a247b45e4fc31920d63668079320d446"
+   },
+   "settings": {
+    "printer_model": "Bambu Lab H2D",
+    "nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "layer_height": "0.16",
+    "initial_layer_print_height": "0.16",
+    "filament_type": [
+     "PETG"
+    ],
+    "filament_colour": [
+     "#000000"
+    ]
+   }
+  }
+ },
+ "matched_trial_parts": [
+  8,
+  2
+ ],
+ "matched_object_section_witnesses": 84,
+ "matched_slot_and_bore_layer_profiles": true,
+ "printed_card": {
+  "nominal_gauge_mesh_mm": [
+   15,
+   11,
+   1
+  ],
+  "maximum_card_section_tested_mm": [
+   11.1,
+   1.1
+  ],
+  "sweep_z_board_mm": [
+   1.92,
+   3.02
+  ],
+  "sweep_y_board_mm": [
+   -33.0,
+   -8.43
+  ],
+  "raster_pitch_mm": 0.025,
+  "checks": {
+   "Motherboard": {
+    "sampled_layers": 14,
+    "occupied_pixels": 0
+   },
+   "J4": {
+    "sampled_layers": 14,
+    "occupied_pixels": 0
+   }
+  },
+  "gauge_center_deposited_layers": 13,
+  "nominal_grip_beyond_entrance_mm": 2.85
+ }
+}

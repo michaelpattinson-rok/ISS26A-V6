@@ -1,0 +1,10 @@
+{
+  "board": "pico2",
+  "cmake": "/Users/xploregamerz/.pico-sdk/cmake/v4.3.4/CMake.app/Contents/bin/cmake",
+  "compiler": "/Users/xploregamerz/.pico-sdk/toolchain/15_2_Rel1",
+  "library_bytes": 777252,
+  "library_sha256": "447426456c61d339ba2b036f8b6afc188e060e93177c3cb073a4a86554272949",
+  "ninja": "/Users/xploregamerz/.pico-sdk/ninja/v1.13.2/ninja",
+  "sdk": "/Users/xploregamerz/.pico-sdk/sdk/2.3.1",
+  "status": "passed"
+}

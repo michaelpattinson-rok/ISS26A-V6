@@ -1,58 +1,41 @@
-"""Render the saved Blender scenes onto the gallery's neutral background."""
+"""Render editable V6 gallery cameras with Metal Cycles."""
+
 import argparse
-import os
 from pathlib import Path
-import shutil
 import subprocess
 import tempfile
 
 from PIL import Image
 
+from gallery_export import ASSEMBLY, flatten
+
 HERE = Path(__file__).resolve().parents[1]
 BLENDER = '/Applications/Blender.app/Contents/MacOS/Blender'
-OPTICAL = '08 Station one optical section'
-# Blender's --python-expr receives fixed code. View names and paths are passed as data.
-RENDER = """
-import bpy, os
-from pathlib import Path
-out = Path(os.environ['V6_RENDER_TEMP'])
-requested = os.environ['V6_RENDER_VIEW']
-scenes = [bpy.data.scenes[requested]] if requested else list(bpy.data.scenes)
-for scene in scenes:
-    assert scene.camera and Path(scene.name).name == scene.name
-    scene.render.resolution_percentage = int(os.environ['V6_RENDER_SCALE'])
-    scene.render.filepath = str(out / (scene.name + '.png'))
-    bpy.ops.render.render(write_still=True, scene=scene.name)
-"""
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--view', default='', help='Exact Blender scene name, or the optical section title')
+    parser.add_argument('--view', help='Exact Blender scene name')
     parser.add_argument('--scale', type=int, choices=range(1,101), metavar='1..100', default=100)
     parser.add_argument('--output', type=Path, default=HERE/'Renders')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    if args.view != OPTICAL:
-        with tempfile.TemporaryDirectory(dir=args.output) as tmp:
-            subprocess.run([BLENDER, '-b', '--disable-autoexec', str(HERE/'V6 Gallery.blend'),
-                            '--python-exit-code','1','--python-expr',RENDER], check=True,
-                           env={**os.environ,'V6_RENDER_TEMP':str(Path(tmp).resolve()),
-                                'V6_RENDER_VIEW':args.view,'V6_RENDER_SCALE':str(args.scale)})
-            for src in Path(tmp).glob('*.png'):
-                with Image.open(src) as rgba:
-                    rgb = Image.new('RGB',rgba.size,(239,242,241))
-                    rgb.paste(rgba,mask=rgba.getchannel('A'))
-                    rgb.save(args.output/src.name)
-    if args.view in ('',OPTICAL):
-        source=HERE.parent/'Mechanical/Rev 3/Views/Station 1 optical section.png'
-        dest=args.output/(OPTICAL+'.png')
-        if args.scale==100:
-            shutil.copyfile(source,dest)
-        else:
-            with Image.open(source) as image:
-                image.resize(tuple(max(1,n*args.scale//100) for n in image.size),Image.Resampling.LANCZOS).save(dest)
+    with tempfile.TemporaryDirectory(dir=args.output) as raw:
+        command = [BLENDER, '-b', str(HERE/'V6 Gallery.blend'), '--disable-autoexec',
+                   '--python-exit-code', '1', '-P', str(HERE/'Source/cycles_camera.py'),
+                   '--', raw, '--scale', str(args.scale)]
+        if args.view:
+            command.extend(('--view', args.view))
+        subprocess.run(command, check=True)
+        for src in Path(raw).glob('*.png'):
+            destination = args.output/src.name
+            with Image.open(src) as rgba:
+                frame = flatten(rgba)
+            if src.stem == ASSEMBLY[-1]:
+                frame = frame.convert('RGBA')
+            frame.save(src, format='PNG')
+            src.replace(destination)
 
 
-if __name__=='__main__':
+if __name__ == '__main__':
     main()

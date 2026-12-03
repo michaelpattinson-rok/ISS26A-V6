@@ -1,0 +1,7 @@
+{
+  "host_V": 10.8, "host_ohms": [0.15, 1.5], "effective_cap_fraction": [0.45, 1.0],
+  "card_idle_A": 0.012, "card_write_A": 0.25, "overload_A": 0.55, "acquisition_A": 0.080,
+  "efficiency": 0.85, "breaker_equation_offsets_A": [-0.03, 0.03], "timeout_ms": 4.0,
+  "reference": "Verification/Session swarm/04 Power and protection.md",
+  "provenance": "All loads, source impedance and effective C fractions are scenarios. No V6 card or provider current waveform was available."
+}

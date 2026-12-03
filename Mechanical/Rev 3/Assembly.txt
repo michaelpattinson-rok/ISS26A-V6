@@ -1,35 +1,170 @@
-Rev 3 cassette assembly
+Rev 3 cassette assembly and first article inspection
 
-Practice with the printed boards, one dummy detector pair and the thickest
-coupon first. Use matched Rev 3 shells and holder. Both detector windows
-face the lid. Check the fit of the screws, nuts, inserts and driver on
-the actual print before fitting a detector.
+Record the build ID, print material, hardware, detector IDs and actual
+coupon thicknesses. Start with the PLA fit set, real screws, one dummy
+detector pair and the tallest coupon (station 1). Try both ends of the
+M4 slot with a loose gauge. During restraint fit, locate the upright
+on M3 and keep the M4 screw centered in its own bore and captive nut.
+The slot absorbs local hole position error. Use matched PETG shells and holder,
+the actual populated board heights and the intended tape for final checks.
+Try the M1.4 × 5 mm PCB screws and M2.5 × 6 mm mechanical screws on the
+print. Check nut and insert seating, tip clearance and driver reach.
+Use fabricated practice coupons for soldering. The printed PCB replicas
+are for cold fit and tool reach only.
 
-1. Join the boards with the holder open
-   Fit the four keeper inserts from below. Load the frame nuts from the
-   nearest X end and the tower nuts from the sides. Mount the boards
-   square with M1.4 hardware. With frames, shells and shutter off,
-   solder, clean and inspect all 18 contacts.
+1. Join and inspect the 18 contacts before installing detectors
 
-2. Build each station on the bench
-   Seat the FDS1010 with its wires straight. Fit the ceramic keeper
-   before the coupon and upper hardware. Support the terminations while
-   forming the insulated wires. Seat the FDS100, engage its tab and
-   secure the flange fork before forming its three leads.
+   Use the two practice toe lengths with the intended iron, flux and wick.
+   Production uses 1.80 mm. On each isolated joined pair measure all 18
+   paths end to end and all 153 distinct pairs for isolation. Wick and
+   remake 1, 9 and 18, then repeat both sets of readings and photographs.
+   Record the tip, braid width and access at 1, 3 and 16 on a sacrificial
+   populated assembly. For later 26 degree service, remove the shutter,
+   upper restraint and negative Y shell. The sampled path also needs
+   frame 1 out at pins 1 and 3, frame 3 out at pin 16. Support a wired
+   frame and free its five soldered tails before lifting it.
 
-3. Load the coupon and fit the frame
-   Support the coupon as it slides to its stops. Fit the rail at all
-   four stations, including the empty control. Seat and tape the lower
-   wire cap. Check that a gentle pull on the jackets loads the shoulder.
-   Guide the upper leads into the upright and the lower tails through
-   the motherboard. Lock the frame before soldering either detector.
-   Inspect the opposite faces. Practice the station 4 anode beside C301.
+   Disconnect power, host and external test leads. Fit the four keeper
+   inserts from below. Load the frame nuts from the ends and tower nuts
+   from the sides. Mount H1 through H8 and the lower upright M1 and M2
+   with M1.4 × 5 mm screws. Leave frames, shells, shutter and upper
+   restraint off. Seat the upright square with J1 pin 1 over motherboard
+   J2 pin 1 at the nose. Tack at the ends and recheck the row before
+   finishing all 18 fillets from the upright front (negative Y).
 
-4. Close the towers
-   Slide on and tape each upper lead cap. Lower each shell over its
-   two frames and secure it. Install the shutter and upper restraint
-   last. Check that each shell can lift without pulling a lead.
+   Clean and dry the joint. Take straight and oblique magnified photos
+   of the numbered row. For every position check wetting on the upright
+   and motherboard lands, pad adhesion and the gap to its neighbor.
+   Resolve bridges, loose beads, cracks, lifted lands or obscured toes
+   before loading a frame. Repeat the affected checks after rework.
 
-Fit record.md gives the screw sizes, detector pin mapping, dimensions
-and measured CAD clearances. Check light sealing and retention on the
-assembled hardware.
+   Mark each fillet independently. With power off, null the meter leads
+   and measure the odd paths between remote terminals on the two boards.
+   Compare unexpected shorts or settling to the unjoined board readings.
+
+   Signal       Motherboard   Upright    Visual, odd / even      Ohms
+   OUT1A        C70.1         R104.2      1 ___  /  2 ___       ______
+   OUT2A        C71.1         R204.2      3 ___  /  4 ___       ______
+   OUT3A        C72.1         R304.2      5 ___  /  6 ___       ______
+   OUT4A        C73.1         R404.2      7 ___  /  8 ___       ______
+   AVDD         C54.1         C105.1      9 ___  / 10 ___       ______
+   BIAS         C407.1        R101.1     11 ___  / 12 ___       ______
+   VMID         C53.1         U21.3      13 ___  / 14 ___       ______
+   TEMP_UP      R522.1        TH1.1      15 ___  / 16 ___       ______
+   CAL          R82.2         C104.1     17 ___  / 18 ___       ______
+   Common GND   J1.29         C105.2     Group reading only     ______
+
+   The nine even contacts share ground on each board. One sound return
+   can mask eight open fillets on the meter. Keep the photo inspection
+   for all nine. The 153 pair isolation test belongs to the practice set.
+
+2. Restrain the detectors and load each station
+
+   While each detector window is accessible on the detector bench,
+   record a small, repeatable, unsaturated signal as a steady lamp is
+   covered and uncovered. Save its detector ID, channel, settings and
+   signed capture. Do this before the coupon shields the lower window.
+   The closed light test uses this response as its positive control.
+
+   Keep both windows facing the lid. Seat the FDS1010 with its factory
+   wires straight and fit the keeper before the coupon. Support the wire
+   near each termination while forming the jackets into separate guides.
+   Seat the FDS100 by its keyed metal flange. Secure the fork against its
+   stops and support each leg outside the glass seal while forming it.
+   Leave the window clear. The three legs must reach their own holes
+   without pulling the can or using the solder joint to hold a bend.
+
+   Support the coupon onto both ledges, slide it home and fit the rail.
+   Check all four chamfers sit under their lips. In a supported dummy
+   frame, gently change orientation over a tray and record vertical play.
+   Refit if a corner misses its lip or the coupon can escape. Station 4
+   gets both detectors and the rail, with no coupon.
+
+   Seat the lower cap from the frame end and tape the jackets to the
+   fixed shoulder before fitting the frame. On the dummy, mark the
+   jackets where they leave the shoulder, gently move each free tail and
+   watch the marks and ceramic terminations under magnification. Refit
+   if a jacket slips, tape lifts or the wire moves at the ceramic.
+   Photograph the routes and check for damaged insulation or bare tails
+   caught under the cap.
+
+   Feed the leads freely, lock the frame, then solder. Upper pins 1/2/3
+   go to A/G/K. Lower red goes to pad 1, black to pad 2. Inspect upper
+   fillets on the opposite upright face and lower fillets underneath.
+   Leave all upper caps off through detector soldering. Install stations
+   1 and 4 first. Reach the station 1 case lead from positive Y with
+   frame 2 out, and the station 4 anode from negative Y with frame 3
+   out. Work normal to the upright, inspect, then fit stations 2 and 3.
+   Cold rehearse tip contact, wick and withdrawal with dummy leads and
+   the real tool before applying heat. See ../Fit/Stage 3/Workshop sheet.md.
+   Verify all eight wired channels under the separate opaque hood before
+   fitting upper caps. Save the capture and disconnect power for closure.
+
+3. Close and reopen both towers on the bench
+
+   Match each outer square to the PCB, viewed from the end opposite
+   MicroLab. The negative Y shell covers 1 and 3, the positive Y shell
+   covers 2 and 4. Seat each upper cap from outboard and tape it to the
+   fixed shoulders. Check that all three legs stay in their own grooves.
+   With both frames wired in each shell position, lower the shell by
+   hand to its holder seat. Lift it straight back off and compare the
+   leads, caps, tape edges and coupon rail with the preclosure photo.
+   A snag, new rub mark, lifted cap or shifted lead needs correction
+   before tightening. Let the shell seat fully before driving its screws.
+
+   Refit both shells, secure them, slide the shutter fully into its
+   rebate, then fit the upper restraint at M3 and M4. Record seating
+   and clearance to the populated boards. With hardware installed,
+   try the full guide stroke, key, seating and withdrawal in the real
+   host. To reopen, release the restraint, shutter and shell screws
+   before lifting. Keep soldered frames fixed to the holder.
+
+4. Test light sealing on the final PETG assembly
+
+   With the closed cassette accessible on the bench, fix bias, gain,
+   lamp position for each site and SD state. Log temperature and record
+   all eight signed channels in timed windows independent of event
+   triggers. Repeat covered, illuminated and covered intervals, marking
+   both transitions. Stations 1 through 4 use upper/lower channels
+   0/1, 2/3, 4/5 and 6/7. Keep the lamp powered and use an opaque flag.
+   Repeat with an independent opaque cover over the cassette to measure
+   pickup and repeatability under the same conditions.
+
+   Illuminate one site at a time while masking the others. Test both
+   roofs, screw wells, the shutter seam, board side slots and especially
+   the underside wire exits. Illuminate each chamber in turn and observe
+   its neighbor and the opposite tower, including the empty control.
+   Measure the signed change from the baseline just before each edge.
+   Compare each channel with its own shielded reference. If a change
+   repeats with light, mask the suspect seam and repeat. Record
+   the location, repair and retest after removing and refitting the shell.
+   Repeat the closed comparison with the card idle and during real
+   writes at comparable temperature. Check the assembled host under
+   external illumination as a separate configuration.
+
+   For each station record fit observations, lead and cap photos before
+   and after closure, light site, test conditions, raw capture ID and
+   the measured light response with its repeatability. Report the
+   smallest change the test could resolve. If the positive control
+   failed or an agreed leak limit is below that resolution, mark the
+   result inconclusive. Until a limit is agreed, report the measured
+   bound. Fit record.md gives the dimensions and CAD results.
+
+5. Record the decision for each station before final closure
+
+   Build ID __________     Reviewer __________     Date __________
+   Station  Upper ID  Rear ID  Lead/polarity photo  Warm dark run  Light retest
+      1     ________  _______  ___________________  _____________  ____________
+      2     ________  _______  ___________________  _____________  ____________
+      3     ________  _______  ___________________  _____________  ____________
+      4     ________  _______  ___________________  _____________  ____________
+
+   Record all 18 joint continuity readings and check isolation against the
+   actual net map. Several populated joint lands intentionally share nets.
+   Inspect high impedance sites for dry, clean surfaces and supported leads.
+   For each row attach polarity and channel injection, warm headroom, dark
+   rate and signed rear charge error with idle and writing cards. Compare
+   the opaque cover at matched temperature and repeat after reopening and
+   retaping. Record worst conversion and storage margin, interrupted run
+   recovery, limits agreed before testing and any failed or missing result.
+   Keep the closure reversible until all four rows meet those limits.

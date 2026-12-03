@@ -9,9 +9,12 @@
       "instances": 1,
       "nozzle_mm": 0.2,
       "layer_mm": 0.08,
-      "seconds": 46197,
-      "grams": 63.0,
-      "gcode_sha256": "9f2230f46ef5afa2854dec62bb88578badde61dcbea377a7ecca4da9b17613a9"
+      "seconds": 30406,
+      "grams": 43.06,
+      "gcode_sha256": "fb0a543511fc37589bb55d4896e089ba67356872c4eeeea48e54a130e93eb4d6",
+      "reslice_commands_match": false,
+      "reslice_gcode_sha256": "598945fe993b93e34367f4f4c44d85e6477e077ba52b12f04cd33d1749840fbc",
+      "reslice_seconds": 30408
     },
     {
       "project": "V6 PCB's.3mf",
@@ -20,9 +23,12 @@
       "instances": 1,
       "nozzle_mm": 0.2,
       "layer_mm": 0.08,
-      "seconds": 14148,
+      "seconds": 14146,
       "grams": 19.36,
-      "gcode_sha256": "27a981344ea1910e4f0697acc0a44cb42b9a29e0a7db21e443e527e270fb68de"
+      "gcode_sha256": "c1ae5e5f3b683fab86f296eed62666cb071729131aed03893ec8d54cbbb5f323",
+      "reslice_commands_match": false,
+      "reslice_gcode_sha256": "5a49b02eb48004036c94296ff158b2d64b818a0471b3433cfd2a71cc7f176cf0",
+      "reslice_seconds": 14142
     },
     {
       "project": "V6 PCB's.3mf",
@@ -31,9 +37,26 @@
       "instances": 1,
       "nozzle_mm": 0.2,
       "layer_mm": 0.08,
-      "seconds": 12879,
-      "grams": 18.02,
-      "gcode_sha256": "24f7c343a9ea0a2d84949ef0669eff93a7e277c3806ff5395bc700833171717c"
+      "seconds": 5768,
+      "grams": 7.86,
+      "gcode_sha256": "64bff9ed8a36c8fc8264647e967f2dee9403eab395fbba7125ee00bf4b18f18d",
+      "reslice_commands_match": false,
+      "reslice_gcode_sha256": "6182fffa9bc522e3f6af3412aff1b943d7b583132d179a8b4591630ba54bd071",
+      "reslice_seconds": 5768
+    },
+    {
+      "project": "V6 PCB's.3mf",
+      "plate": 4,
+      "name": "MicroSD card gauge | 0.2 mm nozzles",
+      "instances": 1,
+      "nozzle_mm": 0.2,
+      "layer_mm": 0.08,
+      "seconds": 976,
+      "grams": 0.43,
+      "gcode_sha256": "e05f97084c2f19d55b548d461aa96d238e49b26b01cd63b32fc690638e094034",
+      "reslice_commands_match": true,
+      "reslice_gcode_sha256": "e05f97084c2f19d55b548d461aa96d238e49b26b01cd63b32fc690638e094034",
+      "reslice_seconds": 976
     },
     {
       "project": "V6 Mech.3mf",
@@ -92,7 +115,7 @@
     "V6 Rev 3 Mechanical.f3d": "8ba684edad675efd432f979f991df19f2e8ddee086b9a204ac37537e1b0ddcaf",
     "V6 Mech.3mf": "864a05a2a3ce79592362fa04b14a8e604aaae291aa107e11d6f965e65962cccc",
     "Verification/Results/Electrical evidence.zip": "4154154b39bd2863d00f1c26e4b0ac4f4420f8dcd2c5a8ce12266fc5689ebea5",
-    "V6 PCB's.3mf": "591598e04178520af7cbc9964527470db0b536924212c16821a93fae24efde59"
+    "V6 PCB's.3mf": "6ecc45b88366c53817ee20b4374751d0dab1f743271ec73630f3ce13c5f913ce"
   },
   "firmware_replay_sha256": "bc5dcf59fe4fc440d18609801fe4b53fab5789017208b8b117601a257a6c266c",
   "build_split_check_sha256": "709868d8b8d91e58682ed09e8b1ce3e311e9cf7dc7bba2450cf8b517a3d9264b",
@@ -103,9 +126,9 @@
   },
   "H2D_print_checks": {
     "studio_version": "2.9.2.62",
-    "independent_reslice_plates": 7,
+    "independent_reslice_plates": 8,
     "manifold_objects": {
-      "V6 PCB's.3mf": 3,
+      "V6 PCB's.3mf": 4,
       "V6 Mech.3mf": 29
     },
     "cassette_geometry": {
@@ -166,15 +189,16 @@
       }
     },
     "pcb_evidence_in_archive": "Auxiliaries/Others/Print checks.json",
-    "physical_print_completed": false
+    "physical_print_completed": false,
+    "pcb_reslice_comparison": "All four independently sliced plates passed registered geometry, bore, solder land, logo, tab and card travel checks. Plate 4 reproduced the same machine commands. Plates 1 to 3 had slicer path differences. Saved and repeat G-code hashes are recorded separately."
   },
   "current_workspace_check": {
     "date": "2026-12-01",
     "raw_reports": {
-      "check": ".tools/electrical/runs/20261201-154911-check-7a8737",
-      "simulate": ".tools/electrical/runs/20261201-155125-simulate-81cde8"
+      "check": ".tools/electrical/runs/20261201-165419-check-e4f1dc",
+      "simulate": ".tools/electrical/runs/20261201-170434-simulate-e46d39"
     },
-    "current_board_sources": ".tools/electrical/runs/20261201-154911-check-7a8737/sources.json",
+    "current_board_sources": ".tools/electrical/runs/20261201-165419-check-e4f1dc/sources.json",
     "native_net_groups": 184,
     "native_terminals": 780,
     "fabrication_files": 26,
@@ -187,7 +211,115 @@
       "lost": 48
     },
     "rejected_batch_retained_partial_event": true,
-    "saved_toolpaths_verified": 7,
+    "saved_toolpaths_verified": 8,
     "rev3_artifact_hashes_verified": 42
+  },
+  "print_recheck_2026_12_02": {
+    "projects": {
+      "V6 Mech.3mf": {
+        "sha256": "f5715a6ab0853fa6ebb37df9ba8144d16985c0b06472945725f4f1fb48daf972",
+        "independent_reslice": [
+          {
+            "plate": 1,
+            "identical_machine_commands": true,
+            "reslice_sha256": "688d0b9b6af8ed7f269a434d697cab7ebbd449a9695a7da21b268e10426819ff",
+            "seconds": 3325
+          },
+          {
+            "plate": 2,
+            "identical_machine_commands": false,
+            "reslice_sha256": "7b32f2234ce71e64c3a3dc9505fa6c0697574327a8e8d09bb797aadd059cb703",
+            "seconds": 3180
+          },
+          {
+            "plate": 3,
+            "identical_machine_commands": true,
+            "reslice_sha256": "5f96ed73c0462efd76270a0aad0aafbf7695806cc3eca73252345613c878369f",
+            "seconds": 989
+          },
+          {
+            "plate": 4,
+            "identical_machine_commands": false,
+            "reslice_sha256": "e11947f12d9070bea7b5762587ac7b95b569c9a2e9ee2866d71c8939bc62bd4a",
+            "seconds": 1915
+          }
+        ]
+      },
+      "V6 PCB's.3mf": {
+        "sha256": "613f5f90070af92698e977c8d5507c08f2d4d9eda2706544a7570cd3f07954c7",
+        "independent_reslice": [
+          {
+            "plate": 1,
+            "identical_machine_commands": false,
+            "reslice_sha256": "57c20bad67abe682d432a129d29603a750a9328b6e80bfc17f3211a362e8983b",
+            "seconds": 30401
+          },
+          {
+            "plate": 2,
+            "identical_machine_commands": false,
+            "reslice_sha256": "0a5913173dfa48e7853f435f9e284bb937717afbc74cbbd4437564fed614ec13",
+            "seconds": 14143
+          },
+          {
+            "plate": 3,
+            "identical_machine_commands": false,
+            "reslice_sha256": "0df8ad2df7e97e6a5fb162cbfe968471fd640e0354f7d93c3f3dcec45802ce13",
+            "seconds": 5768
+          },
+          {
+            "plate": 4,
+            "identical_machine_commands": true,
+            "reslice_sha256": "e05f97084c2f19d55b548d461aa96d238e49b26b01cd63b32fc690638e094034",
+            "seconds": 976
+          }
+        ]
+      }
+    },
+    "primary_mesh_and_toolpath_checks_match_previous_record": true,
+    "independently_resliced_boards_passed_fit_and_toolpath_checks": true,
+    "studio_console_tool_identifiers": [
+      "T1001",
+      "T65279",
+      "T65535"
+    ],
+    "physical_print_completed": false,
+    "pcb_fit": {
+      "saved": {
+        "matched_packages": {
+          "Motherboard": 224,
+          "Daughterboard": 29
+        },
+        "minimum_front_or_back_native_silk_coverage_percent": 97.8,
+        "minimum_coverage_of_support_under_rear_packages": 1.0,
+        "card_sweep": {
+          "Motherboard": {
+            "sampled_layers": 14,
+            "occupied_pixels": 0
+          },
+          "J4": {
+            "sampled_layers": 14,
+            "occupied_pixels": 0
+          }
+        }
+      },
+      "independent_reslice": {
+        "matched_packages": {
+          "Motherboard": 224,
+          "Daughterboard": 29
+        },
+        "minimum_front_or_back_native_silk_coverage_percent": 97.8,
+        "minimum_coverage_of_support_under_rear_packages": 1.0,
+        "card_sweep": {
+          "Motherboard": {
+            "sampled_layers": 14,
+            "occupied_pixels": 0
+          },
+          "J4": {
+            "sampled_layers": 14,
+            "occupied_pixels": 0
+          }
+        }
+      }
+    }
   }
 }

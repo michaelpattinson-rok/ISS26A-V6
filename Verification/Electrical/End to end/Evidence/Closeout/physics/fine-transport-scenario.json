@@ -1,0 +1,67 @@
+{
+  "seed": 2603,
+  "seconds": 4,
+  "guide_material": "Al",
+  "transport_pitch_mm": 1,
+  "temperature_C": 25,
+  "bits": 16,
+  "intensity_per_cm2_sr_s": 0.8,
+  "energy_MeV_per_nucleon": [
+    300,
+    10000
+  ],
+  "spectral_index": 2.2,
+  "species": [
+    [
+      "p",
+      1,
+      1,
+      0.88
+    ],
+    [
+      "He",
+      2,
+      4,
+      0.11
+    ],
+    [
+      "C",
+      6,
+      12,
+      0.01
+    ]
+  ],
+  "surrounding_al_g_cm2": 8,
+  "active_um_upper_lower": [
+    90,
+    30
+  ],
+  "collection_fraction": [
+    0.9,
+    0.9
+  ],
+  "external_field_V_m": 1,
+  "shield_voltage_fraction": 0.01,
+  "lead_effective_mm": [
+    22,
+    12.7
+  ],
+  "lead_stray_pF": 0.2,
+  "field_Hz": 3700,
+  "buck_fundamental_V": 6,
+  "write_scale": 1,
+  "write_Hz": 20,
+  "field_grid_mm": [
+    4,
+    2
+  ],
+  "detector_pF": [
+    24,
+    375
+  ],
+  "magnetic_uT": 0.05,
+  "loop_mm2": [
+    16,
+    8
+  ]
+}
