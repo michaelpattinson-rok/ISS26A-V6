@@ -25,6 +25,12 @@ void V6Acquisition::start(uint32_t run, uint64_t utc, uint32_t rate, const int32
     sequence = 1;
     events = refused = host_retries = 0;
     head = used = peak_queue = 0;
+    memset(crossings, 0, sizeof crossings);
+    memset(requested_by_cause, 0, sizeof requested_by_cause);
+    memset(refused_by_cause, 0, sizeof refused_by_cause);
+    memset(losses, 0, sizeof losses);
+    skipped_events = skipped_gap_rows = 0;
+    first_skipped = last_skipped = 0;
     next = 0;
     asserted = 0;
     open = true;
@@ -38,11 +44,24 @@ void V6Acquisition::start(uint32_t run, uint64_t utc, uint32_t rate, const int32
     enqueue('S', data, sizeof data);
 }
 void V6Acquisition::gap(uint32_t event, uint64_t frame, uint8_t why) {
+    if (event) {
+        assert(why >= V6_MISSING && why <= V6_UNCONFIRMED);
+        ++losses[why];
+        if (congested()) {
+            ++skipped_gap_rows;
+            return;
+        }
+    }
     uint8_t data[13];
     v6_le(data, event, 4);
     v6_le(data + 4, frame, 8);
     data[12] = why;
     enqueue('G', data, sizeof data);
+}
+static unsigned window_cause(uint8_t flags, uint8_t channel) {
+    if (flags & V6_MARK) return 0;
+    if (flags & V6_TIMED) return 1;
+    return channel & 0x55 ? 2 : 3;
 }
 void V6Acquisition::finish(uint64_t trigger) {
     Candidates &c = candidates[trigger % 32];
@@ -51,8 +70,10 @@ void V6Acquisition::finish(uint64_t trigger) {
         uint8_t channel = remaining & -remaining;
         remaining &= ~channel;
         uint32_t id = c.first + i;
-        uint8_t *record = v6_window_reserve();
+        bool priority = (channel & 0x55) || (c.causes & (V6_TIMED | V6_MARK));
+        uint8_t *record = v6_window_reserve_slots(priority ? 0 : 8);
         if (!record) {
+            ++refused_by_cause[window_cause(c.causes, channel)];
             ++refused;
             gap(id, trigger - V6_PRE, V6_QUEUE);
             continue;
@@ -63,6 +84,7 @@ void V6Acquisition::finish(uint64_t trigger) {
         memcpy(record + V6_HEADER + leading, history, V6_RAW - leading);
         unsigned bytes = v6_block(record, V6_RAW_KIND, run_id, id, trigger, V6_RAW);
         if (!v6_window_publish_trigger(bytes, {channel, c.crossings, c.causes})) {
+            ++refused_by_cause[window_cause(c.causes, channel)];
             ++refused;
             gap(id, trigger - V6_PRE, V6_QUEUE);
         }
@@ -70,7 +92,7 @@ void V6Acquisition::finish(uint64_t trigger) {
     c.count = 0;
 }
 bool V6Acquisition::sample(uint64_t frame, const int32_t values[8], bool marker) {
-    if (!open || frame != next || congested() || events > UINT32_MAX - 9 || sequence > UINT32_MAX - 1024)
+    if (!open || frame != next || events > UINT32_MAX - 9 || sequence > UINT32_MAX - 1024)
         return false;
     uint8_t crossing = 0, level = 0, causes = 0;
     for (unsigned ch = 0; ch < 8; ch++) {
@@ -135,7 +157,16 @@ bool V6Acquisition::sample(uint64_t frame, const int32_t values[8], bool marker)
                 v6_le(data + 12, (uint32_t)values[ch], 4);
                 data[16] = 1u << ch;
                 data[17] = causes;
-                enqueue('E', data, sizeof data);
+                ++requested_by_cause[window_cause(causes, 1u << ch)];
+                if (crossing)
+                    ++crossings[ch];
+                if (congested()) {
+                    if (!skipped_events) first_skipped = frame;
+                    last_skipped = frame;
+                    ++skipped_events;
+                } else {
+                    enqueue('E', data, sizeof data);
+                }
                 if (frame < V6_PRE)
                     gap(events, 0, V6_MISSING);
                 else
@@ -148,6 +179,17 @@ bool V6Acquisition::sample(uint64_t frame, const int32_t values[8], bool marker)
     return true;
 }
 void V6Acquisition::temperature(uint64_t frame, const int16_t values[3]) {
+    // During a prolonged provider outage retain the latest temperature triplet.
+    if (used >= 550) {
+        for (unsigned i = used; i > 0; --i) {
+            Row &old = rows[(head+i-1)%560];
+            if (old.tag == 'T') {
+                v6_le(old.body, frame, 8);
+                for (unsigned j=0; j<3; ++j) v6_le(old.body+8+2*j,(uint16_t)values[j],2);
+                return;
+            }
+        }
+    }
     uint8_t body[14];
     v6_le(body, frame, 8);
     for (unsigned i = 0; i < 3; i++)

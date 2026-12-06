@@ -103,6 +103,29 @@ def main():
             obj=tmp/(module+".o")
             subprocess.run(["cc","-std=c11",*flags,"-c",CAPTURE/(module+".c"),"-o",obj],check=True)
             objects.append(obj)
+        burst = tmp/"burst"
+        subprocess.run(["c++","-std=c++17",*flags,CAPTURE/"tests/check_burst.cpp",
+                        CAPTURE/"acquisition.cpp",CAPTURE/"context.cpp",*objects,"-o",burst],check=True)
+        parts = tmp/"counts.idx"
+        subprocess.run([burst,parts],check=True)
+        from recovery.reader import context as decode_context
+        data = parts.read_bytes()
+        chunks = []
+        while data:
+            size = 39 + data[6]
+            rec = decode_context(data[:size])
+            assert rec[2] == str(len(chunks))
+            chunks.append(rec[-1][14:])
+            data = data[size:]
+        payload = io.BytesIO(b"".join(chunks))
+        for channel in range(8):
+            n = shift = 0
+            while True:
+                digit, = payload.read(1)
+                n |= (digit & 127) << shift
+                if digit < 128: break
+                shift += 7
+            assert n == (1 << (7*channel)) + channel
         startup=tmp/"startup"
         subprocess.run(["c++","-std=c++17",*flags,"-I",str(CAPTURE/"tests"),CAPTURE/"acquisition.cpp",
                         CAPTURE/"tests/check_startup.cpp",CAPTURE/"context.cpp",*objects,"-o",startup],check=True)
@@ -124,6 +147,8 @@ def main():
         boots = {record[1].split('.')[0] for record in contexts}
         assert len(boots)==1 and len({r[1] for r in contexts})==7
         periodic = [r for r in contexts if r[1]==contexts[-1][1]]
+        assert any(r[2]=='0' and r[3]%3==2 for r in periodic)
+        periodic = [r for r in periodic if r[2] in ('A','C')]
         assert [r[2] for r in periodic]==['C','A','C','A']
         assert CONFIG.unpack(periodic[0][-1][4:])[2]==4000
         early=CLOCK.unpack(periodic[1][-1][4:])
@@ -169,7 +194,9 @@ def main():
         assert not result.bad_rows and quiet[0]==(64,0x40) and len(quiet)>=4
         assert all(120000<=b[0]-a[0]<360000 and b[1]==0x40 for a,b in zip(quiet,quiet[1:]))
         n,cut=result.host_ends[33]
-        assert n>100 and set(range(1,n+1))=={eid for run,eid in result.events if run==33}
+        assert cut == 2000 and n == 8000
+        detailed = sorted(eid for run,eid in result.events if run==33)
+        assert detailed == list(range(1, len(detailed)+1)) and 100 < len(detailed) < n
         assert result.gaps[33,0]==(cut,1)
         for bits in (16,24):
             for stall,scenario in [(5,0),(7,1),(5,2),(5,3)]:

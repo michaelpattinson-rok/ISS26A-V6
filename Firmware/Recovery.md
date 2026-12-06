@@ -1,5 +1,7 @@
 # Recover a V6 run
 
+The run summary reports the latest complete cumulative count snapshot for each medium, its exclusive frame and its capture or writer closure stage. For a consistent closed run, `crossings` uses the final cumulative count. `detailed_crossings` counts individually recovered crossings. Never add the two. A snapshot from an interrupted run certifies only its own prefix. A missing window, a missing individual host row and an ADC gap represent different losses. Older recordings keep their detail based interpretation. [Burst logging evidence](../Verification/Electrical/End%20to%20end/Burst%20logging.md)
+
 Use the original MicroLab CSV and the entire retrieved card directory. Either input is sufficient to recover the evidence it contains. The reader uses the Python standard library. It opens the exports read only and creates a new output directory.
 
 ```sh

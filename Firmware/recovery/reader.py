@@ -56,6 +56,12 @@ def context(raw):
                 'invalid clock anchor')
         # A paused consumer can observe another clock read at the same frame.
         key = mono
+    elif kind in '01234':
+        frame, stage, total = struct.unpack_from('<QBB', body)
+        require(kind.isdigit() and stage <= 2 and int(kind) < total <= 5
+                and 10 < len(body) <= 50 and (int(kind)+1 == total or len(body)==50)
+                and frame <= (MAX_INTEGER-2)//3, 'invalid burst snapshot fragment')
+        key = 3*frame + stage
     elif kind == 'W':
         key, frame, channel, mask, flags, crc = WINDOW.unpack(body)
         require(key and channel.bit_count() == 1 and (mask & channel if mask else channel == 1)
@@ -251,7 +257,7 @@ def split_rows(line):
     start = 0
     for m in re.finditer(rb',(E|T|G|Z|S|V6ctx),', line):
         tag = m[1]
-        sizes = ([CTX.size + size + 4 for size in (CONFIG.size, CLOCK.size)] if tag == b'V6ctx'
+        sizes = ([CTX.size + size + 4 for size in range(11, 51)] if tag == b'V6ctx'
                  else [12 + TYPES[tag].size * n for n in (range(1,4) if tag == b'E' else (1,))])
         for size in sizes:
             end = m.end() + (size*4+2)//3

@@ -181,7 +181,7 @@ import ast
 import re
 from pathlib import Path
 
-report = Path("../Session swarm/03 Detector noise and sensitivity.md")
+report = Path("../Engineering studies/03 Detector noise and sensitivity.md")
 pattern = r"<summary><code>([a-z][a-z0-9_]*\.py)</code></summary>\n\n```python\n(.*?)```\n"
 drivers = re.findall(pattern, report.read_text(), flags=re.S)
 assert len(drivers) == 12

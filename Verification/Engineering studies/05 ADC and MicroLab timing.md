@@ -204,7 +204,7 @@ The checks ran on macOS using Python 3.14.10, Apple Clang 21.0.0, KiCad 10.0.8 a
 Start from V6 and use a fresh disposable directory. Save the named snippets below at the corresponding paths. The downloaded archives are evidence inputs and need no installation. Use their recorded hashes, and remove the fresh scratch directory after the rerun.
 
 ```sh
-scratch=$(mktemp -d 'Verification/Session swarm/.05-recheck.XXXXXXXX')
+scratch=$(mktemp -d 'Verification/Engineering studies/.05-recheck.XXXXXXXX')
 mkdir -p "$scratch/inputs" "$scratch/vendor/library/src" "$scratch/mock/pico"
 mkdir -p "$scratch/kicad/config" "$scratch/kicad/cache"
 cp -p Firmware/replay.py 'Firmware/V5 ADC/r45_ads131.c' 'Firmware/V5 ADC/r45_ads131.h' "$scratch/inputs/"

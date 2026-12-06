@@ -16,6 +16,8 @@ Use the [coupled exposure and blank controls](Interference%20Physics%20Simulatio
 
 ### 2. Verify recovery on the real MicroLab
 
+Replay the matched noisy blank on the actual MicroLab and team card at 32 kS/s and 16 bits. Reconcile count snapshots and waveform losses on both retrieved media, then measure bytes per day including the new snapshots. Check the provider quota before adopting the 30 day mode. [Burst acceptance evidence](Verification/Electrical/End%20to%20end/Burst%20logging.md)
+
 The ground reader recovered the simulated month from the MicroLab CSV and card segments alone. It preserves source locations, signed samples and conflicting records. A pair needs two crossings at the same station, a calibrated interval and evidence covering both sides. Marker only windows and events on different stations passed separate regressions. Older waveforms without trigger evidence retain an unknown cause. [Recovery and commands](Firmware/Recovery.md)
 
 On the host, acquire known crossings and control windows, then restart, move the clock back and interrupt a write on expendable media. Retrieve the untouched provider CSV, all waveform segments and the companion index. Have the reader use only those exports. Score the result against the separate pulser and conversion counts. Check anchor timing, actual delivered bytes, lost records and the last supported frame after interruption. [Capture formats and controls](Firmware/Capture/README.md)

@@ -1,6 +1,6 @@
 # Thirty days of detector data
 
-Run `python3 Firmware/replay.py` from V6. It creates two disposable files inside Firmware, reopens them for recovery and removes them on exit. The replay uses decimal capacities of 2 GB on MicroLab and 256 GB on the motherboard. The usable MicroLab quota is still a provider question.
+Run `python3 Firmware/replay.py` from V6. It creates two disposable files inside Firmware, reopens them for recovery and removes them on exit. MicroLab has 32 GB onboard. The V6 replay used a conservative 2 GB host allowance and a 256 GB motherboard card. Those figures describe the historical test. Confirm the experiment’s actual storage allocation and provider throughput separately.
 
 ### What survived
 
@@ -22,6 +22,8 @@ The ISS300 application also sends readable configuration, startup, fault and sta
 A refused host batch stays pending for retry. Recovery tracks the two media’s final markers separately and checks each event batch before publishing any of its members. It recovers the following intact event at every byte cut of a one event row, including a missing newline. The 32 KiB case above remains the overload control. A second run reserved 51 raw window slots (79,713 payload and header bytes) and recovered every window across the same five second stall at 10/s, including the arrival on the resume boundary. DMA storage, filesystem buffers and allocation overhead are additional.
 
 ### Capacity and timing
+
+The following projection predates the cumulative count records. In the unrestricted burst replay, checksummed snapshot rows occupied 126 to 135 bytes each. One row per second at those sizes would add about 0.33 to 0.35 GB over 30 days. That exceeds the 211 MB margin quoted below when preserving a 20% reserve. Larger totals can require additional fragments. Use measured export growth, event batching and the actual provider quota before selecting the operating mode.
 
 At ten events/s for 30 days, batching three per row at a conservative 160 stored bytes per row uses **1.389 GB** for events, minute temperatures and run boundaries. A 20% reserve on the 2 GB host leaves another 211 MB for gaps, housekeeping and filesystem costs. This assumes the writer batches at that rate. Sending every event in its own 160 byte row would exceed 4.14 GB. The projected waveform total is **20.86 GB** for this synthetic mix and **40.52 GB** with raw fallback on every window. Both fit within 204.8 GB after a 20% card reserve. Continuous raw samples would occupy 1.99 TB. Event rate, real noise and the actual storage allocation determine flight capacity.
 

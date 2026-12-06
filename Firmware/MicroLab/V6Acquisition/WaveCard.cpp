@@ -190,15 +190,19 @@ static std::atomic<WaveReservation> reservation{WaveReservation::parked};
 static std::atomic<unsigned> ticket{0}, completed{0};
 static std::atomic<bool> closing{false}, conflict{false}, footer{false};
 static std::atomic<unsigned> written{0}, errors{0}, stalls{0}, longest{0}, stall_ms{0};
-static V6Context requested_config, contexts[8];
+// Core 0 queues at most five fragments at closure, even if the card worker is stalled.
+static constexpr unsigned ContextSlots = 16;
+static V6Context requested_config, contexts[ContextSlots];
 static std::atomic<unsigned> ctx_head{0}, ctx_tail{0}, ctx_refused{0}, ctx_lost{0}, ctx_errors{0};
 void wave_context(const V6Context &row) {
     unsigned h = ctx_head.load(std::memory_order_relaxed);
-    if (h - ctx_tail.load(std::memory_order_acquire) >= 8) {
+    bool closing_snapshot = row.capture_closed_fragment();
+    unsigned limit = closing_snapshot ? ContextSlots : 8;
+    if (h - ctx_tail.load(std::memory_order_acquire) >= limit) {
         ++ctx_refused;
         return;
     }
-    contexts[h % 8] = row;
+    contexts[h % ContextSlots] = row;
     ctx_head.store(h + 1, std::memory_order_release);
 }
 static uint32_t requested_run, requested_rate, end_count;
@@ -328,7 +332,7 @@ void loop1() {
     unsigned t = ctx_tail.load(std::memory_order_relaxed);
     unsigned h = ctx_head.load(std::memory_order_acquire);
     while (t != h) {
-        card.append(contexts[t++ % 8]);
+        card.append(contexts[t++ % ContextSlots]);
         ctx_tail.store(t, std::memory_order_release);
     }
     writer.poll(card, report_loss, abandon);

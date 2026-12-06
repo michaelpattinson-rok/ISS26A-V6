@@ -12,6 +12,10 @@ struct V6Context {
                uint64_t utc_us, uint32_t read_uncertainty_us, uint32_t events);
     void window(const V6Context &cfg, uint32_t id, uint64_t frame, uint8_t channel, uint8_t crossings,
                 uint8_t flags, uint32_t raw_block_crc);
+    bool capture_closed_fragment() const {
+        return size >= 50 && data[5] >= '0' && data[5] <= '4' && data[43] == 1;
+    }
+    friend struct BurstSnapshot;
     void encode(char out[126]) const;
   private:
     void begin(const V6Context &cfg, char type, unsigned body);

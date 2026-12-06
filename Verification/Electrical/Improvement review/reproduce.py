@@ -42,7 +42,7 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
               "channel_swap":{"crc_or_index_error":code,"first_bad":first_bad,"bytes_match_swapped":recovered==swapped,"bytes_match_original":recovered==raw}}
     (out/"recovery.json").write_text(json.dumps(result,indent=2)+"\n")
     # Use only the explicitly selected, deterministic numeric drivers from the historical study.
-    doc = (ROOT/"Verification/Session swarm/03 Detector noise and sensitivity.md").read_text()
+    doc = (ROOT/"Verification/Engineering studies/03 Detector noise and sensitivity.md").read_text()
     sources = dict(re.findall(r"<summary><code>([a-z_]+\.py)</code></summary>\n\n```python\n(.*?)```\n",doc,re.S))
     used = {}
     for name in ("independent.py","midpoint.py","coincidence_covariance.py"):

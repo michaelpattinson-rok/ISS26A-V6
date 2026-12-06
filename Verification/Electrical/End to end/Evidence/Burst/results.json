@@ -1,0 +1,177 @@
+{
+  "free": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1636,
+    "queue_losses": 0,
+    "losses_by_cause": {},
+    "detailed_events_omitted": 0,
+    "detailed_gap_ids_omitted": 0
+  },
+  "congested": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1636,
+    "queue_losses": 0,
+    "losses_by_cause": {},
+    "detailed_events_omitted": 284,
+    "detailed_gap_ids_omitted": 0
+  },
+  "stall5": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1270,
+    "queue_losses": 366,
+    "losses_by_cause": {
+      "lower": 366
+    },
+    "detailed_events_omitted": 0,
+    "detailed_gap_ids_omitted": 0
+  },
+  "stall7": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1119,
+    "queue_losses": 517,
+    "losses_by_cause": {
+      "lower": 517
+    },
+    "detailed_events_omitted": 0,
+    "detailed_gap_ids_omitted": 0
+  },
+  "both5": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1270,
+    "queue_losses": 366,
+    "losses_by_cause": {
+      "lower": 366
+    },
+    "detailed_events_omitted": 797,
+    "detailed_gap_ids_omitted": 222
+  },
+  "both7": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1119,
+    "queue_losses": 517,
+    "losses_by_cause": {
+      "lower": 517
+    },
+    "detailed_events_omitted": 879,
+    "detailed_gap_ids_omitted": 350
+  },
+  "outage": {
+    "frames": 640000,
+    "counts": [
+      0,
+      385,
+      0,
+      395,
+      0,
+      420,
+      0,
+      415
+    ],
+    "requested": 1636,
+    "saved": 1119,
+    "queue_losses": 517,
+    "losses_by_cause": {
+      "lower": 517
+    },
+    "detailed_events_omitted": 1020,
+    "detailed_gap_ids_omitted": 470
+  },
+  "interrupted": {
+    "last_saved_snapshots": {
+      "card": 288000,
+      "host": 288000
+    },
+    "recovered_windows": 808,
+    "unknown_tail": true
+  },
+  "tagged": {
+    "frames": 640000,
+    "counts": [
+      50,
+      385,
+      50,
+      395,
+      50,
+      420,
+      50,
+      415
+    ],
+    "requested": 1836,
+    "saved": 1250,
+    "queue_losses": 586,
+    "losses_by_cause": {
+      "lower": 521,
+      "upper": 59,
+      "marked": 6
+    },
+    "detailed_events_omitted": 1096,
+    "detailed_gap_ids_omitted": 426
+  },
+  "input_sha256": "afa669a5341c59ed382bc44d529a82976cf333467befb07e5bc6f339e7ac4bac"
+}

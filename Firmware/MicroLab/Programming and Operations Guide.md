@@ -1,5 +1,7 @@
 # MicroLab programming and operations guide
 
+MicroLab has 32 GB of onboard storage, per the team's December 3 hardware update. The experiment's usable allocation, sustained logging rate and retrieval behavior still need provider confirmation.
+
 **Summary:** These eight original provider tutorials explain the development path from simulator startup through Arduino upload, dashboard controls, stored data, flags and debug serial. This guide gives their reading order and clarifies the difference between ground development and scheduled flight communication. The PDFs are retained source instructions; this documentation update does not run examples, install dependencies, change a simulator or alter dashboard data.
 
 Updated **2026-10-20**. Hardware specifications and host pins are in the [electrical reference](../MicroLab%20Electrical%20and%20Pin%20Reference.md).

@@ -2,6 +2,16 @@
 
 Dates use local project time. Counts in earlier entries describe the board or cassette reviewed on that date.
 
+## December 5, 2026
+
+**Project index.** The index links directly to the burst logging results and the design rules. The mechanical section links to the Rev 3 Fusion assembly, both printer projects and the workshop fit checks.
+
+## December 3, 2026
+
+**MicroLab storage.** Updated the host reference and capacity notes to 32 GB onboard. The earlier 2 GB replay remains a historical test.
+
+**Acquisition under congestion.** The native recorder retained all 1,615 crossings through 640,000 simulated frames with provider congestion and card stalls. The combined seven second stall lost 517 rear waveform windows. Independent export checks reconciled every loss. Both ISS300 builds linked. Actual MicroLab timing and delivery are pending. [Burst results](Verification/Electrical/End%20to%20end/Burst%20logging.md)
+
 ## December 2, 2026
 
 **Board baseline and gain.** Retained both layouts and the installed gain. The schematic drawings identify the lower landing injection and upper headroom checks. The joined model favors the fitted gain for its greater large pulse headroom. [Receiver comparison](Verification/Electrical/Rear%20sensitivity/README.md)
@@ -48,8 +58,6 @@ Dates use local project time. Counts in earlier entries describe the board or ca
 
 **Detector sensitivity.** The receiver, noise and tolerance simulations passed on both current netlists. The first article keeps the fitted gain and 3 MΩ return. Even an idealized noiseless return leaves the modeled nominal 0.5 fC rear signal near unity signal to noise. The spare board midpoint capacitor trial depends on measured shared noise. [Rear receiver comparison](Verification/Electrical/Rear%20sensitivity/README.md)
 
-**Local Git exclusions.** The checkout keeps its ignore rules, including the local skills folders, in `.git/info/exclude`.
-
 **Electrical regressions.** Added `ee simulate --extended` for startup, SD writes, overload recovery, pickup and midpoint noise. The original suite and all four new studies passed from fresh schematic exports. Seven of eight early overload cases ran with the TI shaper. One warm case required the bounded alternative. A simulated 2 MΩ substitution for upright R103 failed the feedback gate. [Results and evidence](Verification/Electrical/Transient%20regressions/Results.md) · [Repeat the studies](Tools/Electrical/regression/README.md)
 
 **Motherboard logo and PCB prints.** The front logo grew 50% toward the top left. Both boards passed native checks and the 26 fabrication files matched the export. The print now exposes all 34 host lands. The new open socket accepts a removable card gauge on the fourth plate. The saved and independently resliced toolpaths passed the bore, host land, pocket and card travel checks. Physical card insertion and withdrawal remain first print checks. [Logo and fit prints](Mechanical/Fit/Board%20replicas/README.md)
@@ -60,7 +68,7 @@ The factory fits 223 parts on the motherboard top and 15 on the upright back. So
 
 **Drawings and receiver checks.** Each board gained an illustrated guide, an assembly locator and station links in its schematic PDF. All 80 internal links and four links between boards were exercised. The receiver simulation reproduced the signed waveform and lower detector sweeps. Independent detection at 0.5 fC still needs a bench measurement. [Board guides](README.md) · [Station 1 procedure](Verification/Electrical/Improvement%20review/Station%201%20bench.md)
 
-**Storage investigation.** Before the decoder repair, a torn record could hide the next intact event. Rejecting an invalid batch could leave a partial event. [Recovery tests](Verification/Session%20swarm/06%20Storage%20and%20data%20recovery.md)
+**Storage investigation.** Before the decoder repair, a torn record could hide the next intact event. Rejecting an invalid batch could leave a partial event. [Recovery tests](Verification/Engineering%20studies/06%20Storage%20and%20data%20recovery.md)
 
 **Fit prints.** The cassette review covered rigidity, mount access and assembly order. The combined print project was split to give the PCB replicas and cassette their own nozzle and layer settings. The three PCB plates use 0.2 mm nozzles, Snug supports, shorter rear packages and a keyed reader insert. The four black PLA cassette plates use 0.4 mm nozzles at 0.16 mm layers. All seven plates reopened and resliced. Their saved toolpaths matched the recorded checksums. [Plate setup](Mechanical/Fit/Board%20replicas/README.md) · [Checksums](Verification/Results/File%20checks.json)
 
@@ -76,7 +84,7 @@ The short cassette assembly sequence, December electrical check summaries and pr
 
 ## November 30, 2026
 
-**Detectors and geometry.** The review traced all three FDS100 leads from the upper can to the upright. Placing each upper detector over its coupon preserves paired trajectories and provides an arrival time for analyzing the lower waveform. The enclosed empty station gives a material control. A lateral offset changes the selected tracks. Earlier Rev 2 lead lengths belong to its original window orientation. The Rev 3 fit record gives the revised formed lengths. Guarded input copper is about 4.5 to 4.6 mm. Warm leakage, pickup and the practical threshold remain bench measurements. [Detector rationale](Everything.md#why-the-two-v6-boards-meet-at-the-first-amplifier-output) · [Noise study](Verification/Session%20swarm/03%20Detector%20noise%20and%20sensitivity.md)
+**Detectors and geometry.** The review traced all three FDS100 leads from the upper can to the upright. Placing each upper detector over its coupon preserves paired trajectories and provides an arrival time for analyzing the lower waveform. The enclosed empty station gives a material control. A lateral offset changes the selected tracks. Earlier Rev 2 lead lengths belong to its original window orientation. The Rev 3 fit record gives the revised formed lengths. Guarded input copper is about 4.5 to 4.6 mm. Warm leakage, pickup and the practical threshold remain bench measurements. [Detector rationale](Everything.md#why-the-two-v6-boards-meet-at-the-first-amplifier-output) · [Noise study](Verification/Engineering%20studies/03%20Detector%20noise%20and%20sensitivity.md)
 
 The earlier lot estimate for removing the upright was $91 delivered, or $99 to $118 with a lower only shaper redesign. The loss would be the upper timestamp and paired waveform at every station. At the 16.644 mm spacing assumed in the earlier geometry, lateral offsets of 2, 4 and 6 mm reduced the calculated pair rate to 97.8%, 91.5% and 82.1% of the centered value. Those relative rates describe geometric acceptance under the study assumptions.
 
@@ -86,7 +94,7 @@ The earlier lot estimate for removing the upright was $91 delivered, or $99 to $
 
 **Verification.** Eight reviews covered both boards, the cassette and host. Copper and artwork checks reconstructed 780 connections, detected deliberate opens and shorts, and compared drills, paste and connector orientation. The power study covered 540 steady loads and 3,888 cold starts.
 
-ADC and storage checks covered timing, fresh data after restart, missing records and interrupted writes. Assembly checks covered five drilled boards and coupons, both fixtures, iron access and placement errors. Each report retains its original part counts and test conditions. [Eight reports](Verification/Session%20swarm/) · [First article findings](Verification/Electrical/Improvement%20review/Findings.md)
+ADC and storage checks covered timing, fresh data after restart, missing records and interrupted writes. Assembly checks covered five drilled boards and coupons, both fixtures, iron access and placement errors. Each report retains its original part counts and test conditions. [Eight reports](Verification/Engineering%20studies/) · [First article findings](Verification/Electrical/Improvement%20review/Findings.md)
 
 **Tools and records.** The local KiCad 10.0.8 and ngspice 46 workflow gained isolated editing, circuit checks, assembly lookup and offline views. Deliberate route opens failed native checks on each board. The accepted examples and raw results remain available. The handbook traced the design to V3, V4, V5 and the Devboard recordings, keeping the pad and print tables in the appendices. [Electrical tools](Tools/Electrical/README.md) · [Dated electrical review](Verification/Electrical/README.md) · [Handbook](Everything.md)
 

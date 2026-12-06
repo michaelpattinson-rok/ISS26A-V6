@@ -44,7 +44,7 @@ def archive_member(archive,name,data):
     archive.writestr(info,data)
 
 
-def compile_fixture(d):
+def compile_fixture(d, *, burst=False):
     flags=['-O2','-Wall','-Wextra','-Werror','-fsanitize=undefined','-I',str(CAP)]
     objects=[]
     for module in ('frame','window_queue','records'):
@@ -52,7 +52,12 @@ def compile_fixture(d):
         subprocess.run(['cc','-std=c11',*flags,'-c',CAP/(module+'.c'),'-o',o],check=True)
         objects.append(o)
     exe=d/'capture_fixture'
-    subprocess.run(['c++','-std=c++17',*flags,'-I',str(CAP/'tests'),'-I',str(FW/'MicroLab/V6Acquisition'),
+    extras=[]
+    if burst:
+        provider=ROOT/'.tools/microlab/library/MicroLab/src'
+        (d/'Arduino.h').write_text('#include <cstdio>\n')
+        extras=['-DBURST_REPLAY','-I',str(d),'-I',str(provider),provider/'outbound_data_cache.cpp']
+    subprocess.run(['c++','-std=c++17',*flags,*extras,'-I',str(CAP/'tests'),'-I',str(FW/'MicroLab/V6Acquisition'),
                     HERE/'capture_fixture.cpp',CAP/'acquisition.cpp',CAP/'context.cpp',CAP/'storage.cpp',
                     *objects,'-o',exe],check=True)
     return exe

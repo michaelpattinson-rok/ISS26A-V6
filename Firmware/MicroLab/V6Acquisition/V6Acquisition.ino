@@ -15,6 +15,7 @@
 #include "adc_setup.h"
 #include "frame.h"
 #include "window_queue.h"
+#include "burst.h"
 #include "acquisition.h"
 #include "WaveCard.h"
 
@@ -157,9 +158,37 @@ static void clock_context(bool repeat_config) {
     wave_context(anchor);
     host_context_enqueue(anchor);
 }
+static BurstSender burst_sender;
+static uint64_t next_snapshot_frame;
+static void snapshot(unsigned stage) {
+    BurstSnapshot cut;
+    cut.take(acquisition, run_config, stage);
+    burst_sender.offer(cut);
+    if (stage != 2)
+        for (unsigned i=0; i<cut.size; ++i) wave_context(cut.parts[i]);
+}
 static void service_provider(uint32_t now) {
     if ((int32_t)(now - retry_provider_ms) < 0)
         return;
+    if (const auto *part = burst_sender.front()) {
+        char line[126];
+        part->encode(line);
+        bool ok = MicroLab.write("V6ctx", line);
+        if (ok) burst_sender.retire();
+        retry_provider_ms = millis() + (ok ? 2 : 10);
+        return;
+    }
+    if (context_count && acquisition.congested()) {
+        char line[126];
+        host_context[context_head].encode(line);
+        bool ok = MicroLab.write("V6ctx", line);
+        if (ok) {
+            context_head = (context_head + 1) % 6;
+            --context_count;
+        }
+        retry_provider_ms = millis() + (ok ? 2 : 10);
+        return;
+    }
     uint32_t before = acquisition.retries();
     bool sent = acquisition.service(submit, phase != Sampling || now - last_send_ms >= 1000);
     unsigned delay_ms = 2; // The provider stamps each accepted row in whole milliseconds.
@@ -206,6 +235,7 @@ static void end_run(const char *cause, uint8_t gap) {
     dma_completed = v6_capture_completions();
     ring_peak = v6_capture_high_water();
     acquisition.close(gap);
+    snapshot(1);
     wave_close(acquisition.count(), acquisition.next_frame());
     reason = cause;
     health_line = 0;
@@ -454,6 +484,7 @@ void loop() {
                 context_head = context_count = host_context_lost = 0;
                 host_context_enqueue(run_config);
                 first_clock = true;
+                next_snapshot_frame = hz;
                 next_context_ms = now;
                 config_line = 0;
                 health_line = 5;
@@ -467,8 +498,12 @@ void loop() {
             }
             bool marked = use_strobe ? rising : edge == dashboard_edge;
             if (!acquisition.sample(edge - first_ordinal, samples, marked)) {
-                end_run("provider pressure or discontinuity", V6_MISSING);
+                end_run("frame discontinuity or identifier exhausted", V6_MISSING);
                 return;
+            }
+            if (acquisition.next_frame() == next_snapshot_frame) {
+                snapshot(0);
+                next_snapshot_frame += hz;
             }
             accepted_strobes += rising;
             v6_capture_retire();
@@ -498,12 +533,13 @@ void loop() {
         while (wave_loss(id, f, why))
             acquisition.gap(id, f, why);
         if (done) {
+            snapshot(2);
             acquisition.footer();
             footer_queued = true;
             sleep_rails();
             phase = Flush;
         }
-    } else if (phase == Flush && footer_queued && !acquisition.pending() && !context_count && config_line == 2) {
+    } else if (phase == Flush && footer_queued && !acquisition.pending() && !context_count && !burst_sender.front() && config_line == 2) {
         if (health_line < health_count())
             return;
         MicroLab.flush();

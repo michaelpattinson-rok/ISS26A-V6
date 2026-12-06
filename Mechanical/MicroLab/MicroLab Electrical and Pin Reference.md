@@ -1,5 +1,7 @@
 # MicroLab electrical and pin reference
 
+MicroLab has 32 GB of onboard storage, per the team's December 3 hardware update. The experiment's usable allocation, sustained logging rate and retrieval behavior still need provider confirmation.
+
 **Summary:** This note records the shared MicroLab processor roles, documented electrical limits, complete original-number 34-contact header and the distinction between provider hardware and each experiment's custom wiring. It highlights the processor/connector source discrepancies, 3.3 V input requirements, shared power budget and programming/data-service limits. It is a reference guide, not a schematic, measured host specification or released V4 pin assignment.
 
 Updated **2026-10-20**. Start with the [library index](MicroLab%20Hardware%20and%20Interface%20References.md).

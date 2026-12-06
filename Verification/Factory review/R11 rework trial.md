@@ -42,7 +42,7 @@ Angles are elevation/yaw in degrees, in the installed cassette frame. Each paire
 | 17 | 20/4 | +0.506 / +0.506 | clear | 16.5/4 | +0.064 / +0.064 | clear |
 | 18 | 19/−20 | +0.367 / +0.367 | fillet 17 | 16.5/−4 | +0.185 / +0.185 | clear |
 
-The four new negative initial margins all belong to relocated R11. The old loaded direction at pin 2 also changes from +0.010 mm to −0.323 mm, and at pin 3 from −0.046 mm to −0.387 mm. Some loaded tower contacts are grazing. The intersection screen records contact and gives the same classification for grazing and deeper interference. Earlier independent Boolean tests quantified several of the larger frame contacts and the sensitivity to tip radius. [Mechanical comparison](../Session%20swarm/07%20Mechanical%20fit%20and%20assembly.md#independent-cross-check-with-the-assembly-review) · [Assembly comparison](../Session%20swarm/08%20Build%20and%20solder%20inspection.md#independent-mechanical-comparison)
+The four new negative initial margins all belong to relocated R11. The old loaded direction at pin 2 also changes from +0.010 mm to −0.323 mm, and at pin 3 from −0.046 mm to −0.387 mm. Some loaded tower contacts are grazing. The intersection screen records contact and gives the same classification for grazing and deeper interference. Earlier independent Boolean tests quantified several of the larger frame contacts and the sensitivity to tip radius. [Mechanical comparison](../Engineering%20studies/07%20Mechanical%20fit%20and%20assembly.md#independent-cross-check-with-the-assembly-review) · [Assembly comparison](../Engineering%20studies/08%20Build%20and%20solder%20inspection.md#independent-mechanical-comparison)
 
 ## Circuit and routing
 

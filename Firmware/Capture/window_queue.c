@@ -18,8 +18,14 @@ static unsigned next(unsigned index) {
 }
 
 uint8_t *v6_window_reserve(void) {
+    return v6_window_reserve_slots(0);
+}
+
+uint8_t *v6_window_reserve_slots(unsigned leave_free) {
     unsigned index = atomic_load_explicit(&head, memory_order_relaxed);
-    if (reserved || next(index) == atomic_load_explicit(&tail, memory_order_acquire))
+    unsigned consumer = atomic_load_explicit(&tail, memory_order_acquire);
+    unsigned occupied = (index + V6_QUEUE_CAPACITY + 1 - consumer) % (V6_QUEUE_CAPACITY + 1);
+    if (reserved || V6_QUEUE_CAPACITY - occupied <= leave_free)
         return NULL;
     reserved = true;
     return slots[index].bytes;

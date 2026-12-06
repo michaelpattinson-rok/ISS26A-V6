@@ -149,7 +149,9 @@ void wave_prepare(uint32_t run) {
 WaveReservation wave_reservation() {
     return reservation;
 }
-void wave_context(const V6Context &row) { assert(row.size && (row.data[5] == 'A' || row.data[5] == 'C')); }
+void wave_context(const V6Context &row) { assert(row.size && (row.data[5] == 'A' || row.data[5] == 'C' ||
+    (row.data[5] >= '0' && row.data[5] <= '4' && row.data[6] >= 11 &&
+     v6_crc32(row.data,row.size-4)==v6_get(row.data+row.size-4,4)))); }
 void wave_start(uint32_t id, uint64_t utc, uint32_t rate, const V6Context *config) {
     assert(config && config->data[5] == 'C');
     assert(id == reserved_id && (!utc || utc / 1000000 >= 1600000000) && rate == hz);

@@ -217,7 +217,7 @@ Run from the project root using a unique project scratch directory for board, pr
 ```sh
 cli=/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli
 ki_py=/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3
-work=$(mktemp -d 'Verification/Session swarm/.08-replay.XXXXXX')
+work=$(mktemp -d 'Verification/Engineering studies/.08-replay.XXXXXX')
 mkdir "$work/boards" "$work/gerbers" "$work/drills"
 mkdir "$work/gerbers/aux"
 cp -p 'Motherboard/Motherboard.kicad_pcb' 'Motherboard/Motherboard.kicad_sch' \

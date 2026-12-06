@@ -55,3 +55,41 @@ void V6Context::window(const V6Context &cfg, uint32_t id, uint64_t frame, uint8_
     seal();
 }
 void V6Context::encode(char out[126]) const { v6_base64(out, data, size); }
+
+#include "burst.h"
+#include <assert.h>
+
+void BurstSnapshot::take(const V6Acquisition &a, const V6Context &config, unsigned stage) {
+    uint8_t bytes[200];
+    unsigned length = 0;
+    auto append = [&](uint64_t value) {
+        do {
+            uint8_t digit = value & 127;
+            value >>= 7;
+            bytes[length++] = digit | (value ? 128 : 0);
+        } while (value);
+    };
+    for (uint64_t count : a.crossings) append(count);
+    append(a.count());
+    append(a.skipped_events);
+    append(a.skipped_gap_rows);
+    for (unsigned reason = 1; reason <= 5; ++reason) append(a.losses[reason]);
+    append(a.first_skipped);
+    append(a.last_skipped);
+    for (auto n : a.requested_by_cause) append(n);
+    for (auto n : a.refused_by_cause) append(n);
+    size = (length + 39) / 40;
+    assert(size <= 5);
+    for (unsigned i=0; i<size; ++i) {
+        auto &row = parts[i];
+        unsigned n = length - 40*i;
+        if (n > 40) n = 40;
+        row.begin(config, '0'+i, 10+n);
+        uint8_t *body = row.data + Header;
+        v6_le(body, a.next_frame(), 8);
+        body[8] = stage;
+        body[9] = size;
+        memcpy(body+10, bytes+40*i, n);
+        row.seal();
+    }
+}

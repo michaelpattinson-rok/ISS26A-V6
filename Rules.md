@@ -12,4 +12,4 @@ GP29 on MicroLab contact 26 stays spare in ordinary operation. The optional benc
 
 Station numbering uses the view from the end opposite the MicroLab module. Both detector windows face the lid. The Rev 3 frame supports the detector bodies while their leads are formed. The closed control station has the same optical enclosure as the three specimen stations. M1.4 hardware passes through the instrument PCBs. Cassette fasteners outside the PCBs are M2.5. [Assembly and fasteners](Mechanical/Rev%203/Fit%20record.md)
 
-Use the provider enclosure and card datums for fit. A modeled clearance, sliced path or simulated pulse is a design result. Physical fit, dark response, charge sensitivity and sustained acquisition require measurements. The [working instructions](AGENTS.md) cover project boundaries and session coordination.
+Use the provider enclosure and card datums for fit. A modeled clearance, sliced path or simulated pulse is a design result. Physical fit, dark response, charge sensitivity and sustained acquisition require measurements.

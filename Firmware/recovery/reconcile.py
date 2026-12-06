@@ -29,6 +29,7 @@ CREATE TABLE versions(scope TEXT, kind TEXT, k INTEGER, frame INTEGER, data BLOB
 INSERT INTO versions SELECT scope,kind,k,frame,data,count(*),min(suspect),
     max(files.medium='host'),max(files.medium!='host') FROM facts JOIN files ON facts.file=files.id
     GROUP BY scope,kind,k,frame,data;
+CREATE INDEX snapshot_order ON versions(scope,k DESC,kind) WHERE kind IN ('0','1','2','3','4');
 CREATE VIEW conflicts AS SELECT scope,kind,k,count(*) AS variants,max(suspect) AS disputed_packet
     FROM versions GROUP BY scope,kind,k HAVING count(*)>1 OR max(suspect)>0;
 CREATE VIEW duplicates AS SELECT scope,kind,k,frame,copies FROM versions WHERE copies>1;
@@ -50,6 +51,41 @@ CREATE VIEW provenance AS SELECT scope,kind,k AS record_key,frame,files.path,off
 CREATE TABLE time_issues(scope TEXT,frame INTEGER,issue TEXT);
 CREATE TABLE runs(scope TEXT PRIMARY KEY, summary TEXT);
 """
+
+
+def last_snapshot(db, scope, medium):
+    """Require all checksummed parts on this medium with the same boundary and configuration."""
+    rows = db.execute(f"""SELECT k,kind,data,suspect FROM versions WHERE scope=? AND {medium}=1
+                        AND kind IN ('0','1','2','3','4') ORDER BY k DESC,kind""", (scope,))
+    for key, group in groupby(rows, key=lambda row: row[0]):
+        parts = list(group)
+        first = parts[0][2]
+        total = first[13]
+        if (len(parts) != total or any(kind != str(i) or data[:14] != first[:14] or suspect
+                                       for i, (_, kind, data, suspect) in enumerate(parts))):
+            continue
+        values, value, shift = [], 0, 0
+        for digit in b''.join(p[2][14:] for p in parts):
+            value |= (digit & 127) << shift
+            if digit & 128:
+                shift += 7
+                if shift > 63: break
+            else:
+                values.append(value)
+                value = shift = 0
+        if shift or len(values) != 26 or max(values) >= 2**64:
+            continue
+        buckets = ('marked', 'timed', 'upper', 'lower')
+        if sum(values[18:22]) != values[8] or sum(values[22:26]) != values[13]:
+            continue
+        return dict(requested_by_cause=dict(zip(buckets, values[18:22])),
+                    refused_by_cause=dict(zip(buckets, values[22:26])), exclusive_frame=key//3, stage=('running','capture closed','writer closed')[key%3],
+                    channel_crossings=values[:8], requested_windows=values[8],
+                    suppressed_event_rows=values[9], suppressed_gap_rows=values[10],
+                    losses=dict(zip(('boundary','bad_adc','queue','unwritten','unconfirmed'),values[11:16])),
+                    first_suppressed_frame=values[16] if values[9] else None,
+                    last_suppressed_frame=values[17] if values[9] else None)
+    return None
 
 
 def event_rows(db, scope):
@@ -249,7 +285,7 @@ def evaluate(db, scope, radius, calibrated, pair_rate):
     identity_qualified = not scope.startswith('ambiguous.')
     if not identity_qualified or query('SELECT count(DISTINCT alias) FROM facts WHERE scope=?').fetchone()[0] > 1:
         problems.append('run identity ambiguous')
-    configs = query("SELECT count(DISTINCT substr(data,1,4)) FROM versions WHERE scope=? AND kind IN ('W','A','C')").fetchone()[0]
+    configs = query("SELECT count(DISTINCT substr(data,1,4)) FROM versions WHERE scope=? AND kind IN ('W','A','C','0','1','2','3','4')").fetchone()[0]
     if configs > 1:
         problems.append('configuration fingerprint disagreement')
     rate = next(iter(rates)) if len(rates)==1 and 'S conflict' not in problems and 'C conflict' not in problems else None
@@ -323,7 +359,25 @@ def evaluate(db, scope, radius, calibrated, pair_rate):
     if not identity_qualified:
         science_counts = dict.fromkeys(science_counts, None)
     conn = query("SELECT kind,sum(host),sum(card) FROM versions WHERE scope=? AND kind IN ('S','Z') GROUP BY kind")
-    return {'scope':scope,'pair_calibration_applicable':calibrated_here, 'pair_radius_frames_applied':radius if calibrated_here else 0,
+    snapshots = {medium: last_snapshot(db,scope,medium) for medium in ('host','card')}
+    closed = [s for s in snapshots.values() if s and s['stage'] != 'running' and
+              s['exclusive_frame'] == accepted and s['requested_windows'] == counts_final]
+    totals = {tuple(s['channel_crossings']) for s in closed}
+    has_snapshot = any(snapshots.values())
+    if any(s and s['exclusive_frame'] == accepted and s['stage'] != 'running'
+           and s['requested_windows'] != counts_final for s in snapshots.values()):
+        problems.append('snapshot and footer disagree on the number of requests')
+    if len(totals) > 1:
+        problems.append('disputed final crossing snapshots')
+    science_counts['detailed_crossings'] = science_counts['crossings']
+    science_counts['crossing_count_basis'] = 'retrieved detail'
+    if has_snapshot:
+        science_counts['crossings'] = None
+        science_counts['crossing_count_basis'] = 'open or disputed interval'
+    if identity_qualified and len(totals) == 1 and not problems:
+        science_counts['crossing_count_basis'] = 'closed cumulative snapshot'
+        science_counts['crossings'] = sum(next(iter(totals)))
+    return {'cumulative_snapshots': snapshots, 'scope':scope,'pair_calibration_applicable':calibrated_here, 'pair_radius_frames_applied':radius if calibrated_here else 0,
             'configuration':c,'sample_rate_hz':rate,'start_utc_us':fmt.START.unpack(start)[0] or None if start else None,
             'boundary_evidence':{k:{'host_versions':h,'card_versions':w} for k,h,w in conn},
             'recorded_event_count':counts_final,'observed_highest_id':maxid,'accepted_frames':accepted,

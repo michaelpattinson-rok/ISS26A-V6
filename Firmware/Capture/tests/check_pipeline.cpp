@@ -107,14 +107,14 @@ static void schedules_and_pressure(const char *path) {
     for (auto &threshold : levels)
         threshold = 200;
     capture.start(33, 1700000400123456ULL, 4000, levels);
-    for (unsigned i = 0;; i++) {
+    for (unsigned i = 0; i < 2000; i++) {
         for (auto &v : values)
             v = i % 2 ? 10000 : 0;
-        if (!capture.sample(i, values))
-            break;
-        assert(i < 1000);
+        assert(capture.sample(i, values));
     }
-    assert(capture.congested());
+    assert(capture.congested() && capture.skipped_events > 0);
+    for (auto n : capture.crossings) assert(n == 1000);
+    assert(!capture.sample(2001, values));
     capture.close(V6_MISSING);
     capture.footer();
     while (capture.service(admit)) {

@@ -10,6 +10,7 @@ enum { V6_WINDOW_BYTES = 1563, V6_QUEUE_CAPACITY = 51 };
 // One producer reserves space, encodes one complete framed window, then publishes.
 // A null reserve means full. Report the dropped ID through the event logger.
 uint8_t *v6_window_reserve(void);
+uint8_t *v6_window_reserve_slots(unsigned leave_free);
 typedef struct { uint8_t channel, crossings, causes; } v6_trigger;
 bool v6_window_publish(unsigned length);
 bool v6_window_publish_trigger(unsigned length, v6_trigger trigger);

@@ -14,6 +14,11 @@ class V6Acquisition {
     void close(uint8_t reason);
     void footer();
     bool service(Send send, bool flush_small_batch = true);
+    uint64_t crossings[8]{};
+    uint32_t losses[6]{}, skipped_events = 0, skipped_gap_rows = 0;
+    // Exclusive buckets: marked, timed, upper, lower. A multichannel crossing requests one ID per channel.
+    uint32_t requested_by_cause[4]{}, refused_by_cause[4]{};
+    uint64_t first_skipped = 0, last_skipped = 0;
     unsigned pending() const { return used; }
     bool congested() const { return used > 220; }
     uint32_t count() const { return events; }
